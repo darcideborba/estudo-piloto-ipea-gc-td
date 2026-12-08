@@ -7,8 +7,8 @@ Inventário do pacote `Piloto` (437 arquivos, cerca de 220 MB) e decisão sobre 
 | Grupo | Origem no pacote | Pasta no repositório | Observação |
 |---|---|---|---|
 | Documentação TED, versões inicial e final | `Apendices TED_documentação` | `A_` | Nomes de arquivo padronizados |
-| Documentação Estágio Probatório, versões inicial e final | `Apendices EP_documentação`; versão inicial do Guia em `.docx` (`Processos estudados/1-Estágio probatório/old`) | `B_` | Nome e e-mail do servidor responsável substituídos pela unidade (CODEP). O PDF "ambiente SEI" da v1 foi trocado pelo `.docx` equivalente para permitir a anonimização |
-| Entregas digitais (Apêndices A e B do relatório TD) | `Apêndice A`, `Apêndice B` | `C_`, `D_` | Acrescida versão PDF |
+| Documentação Estágio Probatório, versões inicial e final | `Apendices EP_documentação`; versão inicial do Guia em `.docx` (`Processos estudados/1-Estágio probatório/old`) | `B_` | Nome e e-mail do servidor responsável substituídos pela unidade (CODEP). O PDF "ambiente SEI" da v1 foi substituído pela versão gerada a partir do arquivo editável, já anonimizada |
+| Entregas digitais (Apêndices A e B do relatório TD) | `Apêndice A`, `Apêndice B` | `C_`, `D_` | Convertidos para PDF |
 | Integração TransfereGov-Superset (Apêndice C do relatório TD) | `Apêndice C`; `Ferramentas e modelos/Superset` | `E_` | **Acrescentados:** código de extração (notebook v2, sem saídas, e `.py`), CSVs públicos de exemplo e relato dos testes de integração |
 | Questionários | `Apêndice D`; `Apêndice_Questionário_Diagnostico` | `F_` | Instrumentos em branco |
 | Resultados do questionário de avaliação | `Apêndice E` | `G_` | **Anonimizado:** sem ID, data, semente, setor, papel ou respostas abertas; linhas embaralhadas; acrescidas tabelas de frequência |
@@ -45,3 +45,7 @@ Inventário do pacote `Piloto` (437 arquivos, cerca de 220 MB) e decisão sobre 
 - Exportação dos painéis do Superset (`dashboard_export.zip`), com dados de exemplo fictícios.
 - Prints dos painéis com dados anonimizados (os documentos C e D citam os prints, mas não os trazem como imagem).
 - Versão publicada do Guia de Estágio Probatório no SEI, depois de resolvidas as inconsistências sobre os ciclos do Fluxo A e a forma de publicação da homologação.
+
+## 5. Formato dos arquivos
+
+Para permitir a leitura direta no navegador, os documentos do repositório estão em PDF, e as tabelas, em CSV. Os arquivos editáveis originais (Word, PowerPoint e Excel) permanecem na pasta do projeto, sob guarda das equipes. Mantiveram-se os formatos nativos apenas onde são necessários à reutilização: fluxogramas do Bizagi (`.bpm`), código (`.py` e `.ipynb`), páginas HTML dos Guias para o SEI e dados em CSV.

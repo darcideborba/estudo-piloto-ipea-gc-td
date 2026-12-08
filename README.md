@@ -21,12 +21,16 @@ O relatório traz os resultados e as figuras explicativas, como os fluxogramas e
 | `D_Entregas_digitais_Controle_TED/` | Especificação dos alertas automáticos de vigência e fiscalização e do painel "TED - Planos, Metas e Produtos" | 5.3 |
 | `E_Integracao_TransfereGov_Superset/` | Arquitetura, entidades, visões SQL e regras de qualidade da integração; código de extração da API pública do TransfereGov (`codigo/`); dados públicos de exemplo extraídos em 11/09/2026 (`dados_exemplo/`); relato dos testes de integração entre Power Automate e Superset | 5.3 |
 | `F_Instrumentos_de_coleta/` | Questionário de diagnóstico preliminar "Processos Gerenciais e Maturidade Digital no Ipea" e questionário de avaliação do piloto (v3) | 4.3 |
-| `G_Resultados_questionario_avaliacao/` | Respostas anonimizadas às questões fechadas (7 respondentes) e tabelas de frequência por processo | 5.5, 6.5 e 7 |
+| `G_Resultados_questionario_avaliacao/` | Respostas anonimizadas às questões fechadas (7 respondentes) e tabelas de frequência por processo (CSV e PDF) | 5.5, 6.5 e 7 |
 | `H_Diagnostico_e_avaliacao_detalhados/` | Diagnóstico preliminar por dimensão e avaliação detalhada de cada processo | 5.1, 5.5, 6.1 e 6.5 |
 | `I_Plano_do_Piloto/` | Plano do Piloto Integrado (papéis, *sprints* e entregáveis) e proposta de agenda | 2 e 4 |
 | `J_Modelos_e_ferramentas/` | Modelos reutilizáveis: Canvas do Processo, Guia BC-SEI (inclusive código-fonte HTML para o SEI), ficha cadastral para BPMN e roteiro de avaliação de processos | 9.5 |
 | `Anexo_Normativos/` | Atos normativos públicos usados no mapeamento (estágio probatório e TED) | 3 e Referências |
 | `docs/` | Inventário do material e critérios de inclusão e exclusão | - |
+
+## Formato dos arquivos
+
+Os documentos estão em PDF, para leitura direta no navegador, e as tabelas, em CSV. Foram mantidos os formatos nativos dos fluxogramas do Bizagi (`.bpm`), do código e das páginas HTML dos Guias para o SEI.
 
 ## Proteção de dados
 
