@@ -5,11 +5,45 @@
   "language": "por",
   "license": "cc-by-4.0",
   "creators": [
-    {"name": "Santos, Jane Lucia Silva", "affiliation": "Instituto de Pesquisa Econômica Aplicada (Ipea)"},
-    {"name": "Giovanelli, Luiz Eduardo", "affiliation": "Instituto de Pesquisa Econômica Aplicada (Ipea)"},
-    {"name": "Santos Júnior, Darci de Borba", "affiliation": "Instituto de Pesquisa Econômica Aplicada (Ipea)", "orcid": "0000-0001-9851-5034"},
-    {"name": "Santos, Jhonathan Divino Ferreira dos", "affiliation": "Instituto de Pesquisa Econômica Aplicada (Ipea)"}
+    {
+      "name": "Santos, Jane Lucia Silva",
+      "affiliation": "Instituto de Pesquisa Econômica Aplicada (Ipea)"
+    },
+    {
+      "name": "Giovanelli, Luiz Eduardo",
+      "affiliation": "Instituto de Pesquisa Econômica Aplicada (Ipea)"
+    },
+    {
+      "name": "Santos Júnior, Darci de Borba",
+      "affiliation": "Instituto de Pesquisa Econômica Aplicada (Ipea)",
+      "orcid": "0000-0001-9851-5034"
+    },
+    {
+      "name": "Santos, Jhonathan Divino Ferreira dos",
+      "affiliation": "Instituto de Pesquisa Econômica Aplicada (Ipea)"
+    },
+    {
+      "name": "Mendes, Leonardo Enrico Marchioro",
+      "affiliation": "Instituto de Pesquisa Econômica Aplicada (Ipea)"
+    },
+    {
+      "name": "Sant'Ana, Diego André",
+      "affiliation": "Instituto de Pesquisa Econômica Aplicada (Ipea)"
+    },
+    {
+      "name": "Almeida, Wesley Marcos de",
+      "affiliation": "Instituto de Pesquisa Econômica Aplicada (Ipea)"
+    }
   ],
-  "keywords": ["gestão do conhecimento", "gestão de processos", "transformação digital", "administração pública", "termo de execução descentralizada", "estágio probatório", "BPMN", "Ipea"],
+  "keywords": [
+    "gestão do conhecimento",
+    "gestão de processos",
+    "transformação digital",
+    "administração pública",
+    "termo de execução descentralizada",
+    "estágio probatório",
+    "BPMN",
+    "Ipea"
+  ],
   "version": "1.0.0"
 }

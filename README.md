@@ -7,6 +7,8 @@ O piloto integrou dois projetos de pesquisa do Ipea:
 - *Gestão do Conhecimento nos Processos de Gestão Pública* (GC/GP), Meta 3 - Mapeamento e Diagnóstico;
 - *Transformação Digital na Administração Pública Federal: Automação de tarefas e business intelligence* (TD), Meta 5 - Implantação Piloto.
 
+**Equipes.** GC/GP: Jane Lucia Silva Santos, Luiz Eduardo Giovanelli, Darci de Borba Santos Júnior e Jhonathan Divino Ferreira dos Santos. TD: Darci de Borba Santos Júnior, Leonardo Enrico Marchioro Mendes, Diego André Sant'Ana e Wesley Marcos de Almeida.
+
 O relatório traz os resultados e as figuras explicativas, como os fluxogramas e os Canvas. Este repositório reúne a documentação completa dos processos, as especificações técnicas das soluções digitais, o código, os instrumentos de coleta, os resultados anonimizados e os normativos de referência.
 
 **DOI:** a atribuir pelo Zenodo no primeiro *release*.
