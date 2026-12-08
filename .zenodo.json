@@ -6,20 +6,24 @@
   "license": "cc-by-4.0",
   "creators": [
     {
-      "name": "Santos, Jane Lucia Silva",
-      "affiliation": "Instituto de Pesquisa Econômica Aplicada (Ipea)"
-    },
-    {
-      "name": "Giovanelli, Luiz Eduardo",
-      "affiliation": "Instituto de Pesquisa Econômica Aplicada (Ipea)"
-    },
-    {
       "name": "Santos Júnior, Darci de Borba",
       "affiliation": "Instituto de Pesquisa Econômica Aplicada (Ipea)",
       "orcid": "0000-0001-9851-5034"
     },
     {
+      "name": "Santos, Wagner Cardoso dos",
+      "affiliation": "Instituto de Pesquisa Econômica Aplicada (Ipea)"
+    },
+    {
       "name": "Santos, Jhonathan Divino Ferreira dos",
+      "affiliation": "Instituto de Pesquisa Econômica Aplicada (Ipea)"
+    },
+    {
+      "name": "Santos, Jane Lucia Silva",
+      "affiliation": "Instituto de Pesquisa Econômica Aplicada (Ipea)"
+    },
+    {
+      "name": "Giovanelli, Luiz Eduardo",
       "affiliation": "Instituto de Pesquisa Econômica Aplicada (Ipea)"
     },
     {
@@ -45,5 +49,13 @@
     "BPMN",
     "Ipea"
   ],
-  "version": "1.0.0"
+  "version": "1.0.0",
+  "related_identifiers": [
+    {
+      "identifier": "https://github.com/darcideborba/estudo-piloto-ipea-gc-td",
+      "relation": "isSupplementTo",
+      "scheme": "url"
+    }
+  ],
+  "notes": "Projetos PNPD/Ipea: Gestão do Conhecimento nos Processos de Gestão Pública (Chamada PNPD nº 021/2025) e Transformação Digital na Administração Pública Federal: Automação de tarefas e business intelligence (Chamada PNPD nº 028/2025)."
 }
