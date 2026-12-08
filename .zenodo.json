@@ -1,0 +1,15 @@
+{
+  "title": "Estudo Piloto Integrado no Ipea: apêndices e anexos (Gestão do Conhecimento, Gestão de Processos e Transformação Digital)",
+  "upload_type": "dataset",
+  "description": "<p>Material complementar do relatório <em>Estudo Piloto Integrado no Ipea: Gestão do Conhecimento, Gestão de Processos e Transformação Digital</em>, referente ao estudo piloto conduzido entre julho e outubro de 2026 nos processos de Gestão de Termos de Execução Descentralizada (TEDs) e de Avaliação de Estágio Probatório do Instituto de Pesquisa Econômica Aplicada (Ipea). Reúne a documentação dos processos (Canvas, fluxogramas BPMN e Guias de Processos na Base de Conhecimento do SEI, nas versões inicial e final), as especificações das soluções digitais (alertas no Power Automate e painéis no Apache Superset), o código de extração da API pública do TransfereGov, os instrumentos de coleta, os resultados anonimizados do questionário de avaliação, o diagnóstico e a avaliação detalhados por processo, o Plano do Piloto, modelos para replicação e os normativos de referência.</p>",
+  "language": "por",
+  "license": "cc-by-4.0",
+  "creators": [
+    {"name": "Santos, Jane Lucia Silva", "affiliation": "Instituto de Pesquisa Econômica Aplicada (Ipea)"},
+    {"name": "Giovanelli, Luiz Eduardo", "affiliation": "Instituto de Pesquisa Econômica Aplicada (Ipea)"},
+    {"name": "Santos Júnior, Darci de Borba", "affiliation": "Instituto de Pesquisa Econômica Aplicada (Ipea)", "orcid": "0000-0001-9851-5034"},
+    {"name": "Santos, Jhonathan Divino Ferreira dos", "affiliation": "Instituto de Pesquisa Econômica Aplicada (Ipea)"}
+  ],
+  "keywords": ["gestão do conhecimento", "gestão de processos", "transformação digital", "administração pública", "termo de execução descentralizada", "estágio probatório", "BPMN", "Ipea"],
+  "version": "1.0.0"
+}

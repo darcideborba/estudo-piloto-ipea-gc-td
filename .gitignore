@@ -1,0 +1,7 @@
+*.json
+!.zenodo.json
+~$*
+.DS_Store
+desktop.ini
+__pycache__/
+*.tmp

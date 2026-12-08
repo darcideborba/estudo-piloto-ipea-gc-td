@@ -1,0 +1,494 @@
+﻿id_plano_acao,id_parecer,tp_analise_parecer,resultado_parecer,tx_parecer,plano_acao_hist_fk,dt_data_parecer
+2750,4007,TECNICA,APROVADO,Conforme Nota Técnica SEI nº 1290/2024/MDIC (SEI nº 42781265),32054,2024-06-28T12:10:58.219529
+3771,5153,TECNICA,APROVADO,"Plano de ação condizente com o objetivo/objeto do TED, quais sejam: realizar ações de cooperação técnico-científica, intercâmbio de dados, conhecimentos, informações e experiências entre o Instituto de Pesquisa Econômica Aplicada e a Secretaria Nacional de Cuidados e Família do Ministério do Desenvolvimento e Assistência Social, Família e Combate à Fome que assegurem a realização de estudos e pesquisas e a produção de indicadores sobre as dimensões da organização social dos cuidados no Brasil, para subsidiar a implantação dos programas e ações da Política Nacional de Cuidados e a discussão e a elaboração de propostas para seu aprimoramento.",41330,2024-12-06T09:41:20.233448
+2710,4130,TECNICA,APROVADO,"Parecer: Dados Básicos e Plano de Trabalho compatíveis com o estabelecido pela área técnica na Nota Técnica reproduzida abaixo:
+Processo SEI nº 80000.000903/2024-13
+Nota Técnica 24 SEI nº 5006943
+
+ANÁLISE
+
+O Plano Nacional de Habitação é um instrumento essencial para estruturar e dar publicidade às políticas publicas sobre a temática habitacional.  A Secretaria Nacional de Habitação do Ministério das Cidades é responsável, desde 2003, por acompanhar e avaliar, além de formular e propor, os instrumentos para a implementação da Política Nacional de Habitação, em articulação com as demais políticas públicas e instituições voltadas ao desenvolvimento urbano, com o objetivo de promover a universalização do acesso à moradia.   
+
+A retomada do planejamento no setor habitacional, expressa na elaboração do primeiro Plano Nacional da Habitação (PlanHab 2009-2023), foi o ponto de partida para a formulação de uma estratégia de longo prazo para equacionar as necessidades habitacionais do país, direcionando os recursos existentes e a serem mobilizados, e apresentando estratégias para os eixos estruturadores da política habitacional. Considerando o final da vigência do primeiro plano e os desafios postos para o tratamento adequado das informações para a qualificação do planejamento habitacional do país, resta clara a necessidade da elaboração de um novo PlanHab, que dê continuidade ao planejamento de longo prazo da política habitacional federal.
+
+A elaboração do PlanHab 2024-2040, por parte da SNH, iniciou-se com  a aquisição de diferentes estudos técnicos temáticos e específicos que representam subsídios robustos à compreensão da problemática habitacional no país, bem como o recente desenvolvimento, através de termos de execução descentralizadas com a Universidade Federal Fluminense (UFF) e com a Escola Nacional de Administração Pública (ENAP), os quais tratam, respectivamente: a) Análise contextual histórica da Habitação no Brasil e  da Política Nacional de Habitação e a análise diagnóstica (ex-post); e b) Projeções, análise prognósticas (ex-ante) com a simulação de diferentes cenários possíveis. 
+
+A partir do conjunto de materiais desenvolvidos nestes estudos,  realizados nos últimos 3 anos, faz-se necessária a consolidação do conhecimento obtido em um documento conciso, para se constituir em base para a continuidade da elaboração do PlanHab. Dessa forma, o objeto do TED em análise se inicia com a consolidação das informações previamente produzidas para, então, juntamente com outros estudos, ser elaborado o Texto Técnico Referencial de Apoio (TTRA), visando a publicação do novo Plano Nacional de Habitação, além de prever o acompanhamento referente ao primeiro semestre de execução do plano.
+
+A proposição de seu desenvolvimento pelo Instituto de Pesquisas Econômicas Aplicadas (Ipea), vem do fato de sua experiência na temática habitacional, de suas anteriores contribuições bem-sucedidas à SNH e ao Ministério das Cidades e, ainda, de sua condição de instituto de pesquisa voltado especificamente para o subsídio de políticas públicas no âmbito da União, sendo, portanto, uma instituição hábil a produzir instrumentos adequados de gestão destas políticas. 
+
+Para a elaboração do trabalho, a proposta apresentada pelo Ipea, ora analisada, terá como metas:
+
+META 1 – ELABORAÇÃO DE PROJEÇÕES E CENÁRIOS PARA O PLANHAB 2040       
+
+1.1 Avaliação das projeções e cenários já realizadas e elaboração de nova metodologia;
+
+1.2 Atualização das projeções e cenários  para o horizonte 2024-2040;
+
+1.3 Disponibilização à SNH das Planilhas de cálculo das projeções e cenários.
+
+ 
+
+META 2 – CONSOLIDAÇÃO DE DIAGNÓSTICOS  E DOCUMENTAÇÃO DOS PROGRAMAS EXISTENTES
+
+2.1 Síntese dos estudos e fóruns já realizados para revisão do Planhab, em seus 5 eixos temáticos;
+
+2.2 Realização de Encontros Regionais: contextualização dos problemas habitacionais para cada região do país;
+
+2.3 Elaboração de estudo sobre o estado atual dos programas de locação social, e pagamentos de ‘vouchers’ de aluguel social, por estados e municípios;
+
+2.4  Coleta e organização da documentação das linhas programáticas do Ministério das Cidades e mapeamento das fontes de recursos.
+
+
+
+META 3 - ELABORAÇÃO DAS ESTRATÉGIAS PARA AS LINHAS PROGRAMÁTICAS DO PLANHAB 2040     
+
+3.1 Realização de Oficinas para Elaboração do Modelo Lógico do Plano Nacional de Habitação 2023-2040;
+
+3.2 Elaboração de Texto Técnico Referencial de Apoio, Parte 1: diagnóstico, linhas programáticas e estratégias do Planhab 2040;
+
+3.3 Elaboração de indicadores do Modelo Lógico Planhab;
+
+3.4 Elaboração de Texto Técnico Referencial de Apoio, Parte 2: Projeções, indicadores e Metas para o Planhab 2040.
+
+ 
+
+META 4 – CONSTRUÇÃO DE BASES DE DADOS PARA O SISTEMA DE INFORMAÇÃO, MONITORAMENTO E AVALIAÇÃO            
+
+4.1 Organização de banco de dados já disponíveis (Ministério das Cidades, Caixa, MDS, Fontes de finaciamento, IBGE, Bacen);
+
+4.2 Consolidação e revisão dos dados constantes no formulário PLHIS, mantidos pelo Ministério das Cidades;
+
+4.3  Elaboração de proposta para o monitoramento dos programas habitacionais do governo federal inseridos no Planhab e e acompanhamento referente ao primeiro semestre de execução do plano.
+
+ 
+
+META 5 – VALIDAÇÃO E CONSOLIDAÇÃO DOS RESULTADOS         
+
+5.1 Processo participativo online, alimentação da página web do Planhab, organização e gestão do TED:
+
+5.2 Consolidação do Texto Técnico Referencial de Apoio (partes 1 e 2) e publicação (livro) Planhab 2040.
+
+5.3 Acompanhamento do primeiro semestre de funcionamento para testagem, ajuste e validação do sistema de monitoramento.
+
+ 
+
+A metodologia proposta para a realização dos estudos se baseia na utilização do Modelo Lógico Ipea, que tem sido adotado pelo Ministério do Planejamento no âmbito dos programas do PPA, desde 2007, uma vez que serve ao propósito de organizar o desenho de programas ex-ante, visando a gestão e monitoramento, como também para construir os elementos necessários para a avaliação ex-post.
+
+Segundo as justificativas apresentadas, o Modelo Lógico Ipea é uma forma apresentar e compartilhar a compreensão das relações entre os recursos disponíveis para as ações programadas e as mudanças ou resultados que se espera alcançar. No caso do Planhab, o modelo lógico pode ser adaptado para organizar o conjunto de linhas programáticas referentes à habitação de interesse social do Ministério das Cidades e relacioná-los aos objetivos específicos ou as mudanças esperadas em cada problema identificado, assim como construir seus indicadores de desempenho.
+
+Em relação ao conteúdo apresentado para celebração TED (SEI 4881606) verifica-se que as metas e produtos descritos no Plano de Trabalho apresentado (SEI 5004710) encontram-se bem definidos, encadeados e apresentam as etapas necessárias para a consecução do objetivos acordados. Registra-se apenas que o documento sofreu alguns ajustes conforme pactuado entre as partes, registrado no Plano de Trabalho (SEI 4881699).
+
+Além disso, destaca-se que as metas apresentadas são compatíveis às diretrizes do Programa 2220 – Moradia Digna e da Ação 8873 - Apoio ao Fortalecimento Institucional dos Agentes Integrantes do Sistema Nacional de Habitação de Interesse Social (SNHIS),  constando a previsão do recurso conforme a Certificação Orçamentária DPP-MCID (SEI 5006758)
+
+O valor global do TED é de R$ 1.968.244,00 (um milhão, novecentos e sessenta e oito mil duzentos e quarenta e quatro reais), a serem pagos em três parcelas: a primeira parcela de R$ 688.885,40 (seiscentos e oitenta e oito mil oitocentos e oitenta e cinco reais e quarenta centavos) a ser paga em maio de 2024, representando 35% do valor global; a segunda parcela de R$ 688.885,40 (seiscentos e oitenta e oito mil oitocentos e oitenta e cinco reais e quarenta centavos) a ser paga em setembro de 2024; e a terceira parcela de R$ 590.473,20 (quinhentos e noventa mil quatrocentos e setenta e três reais e vinte centavos), a ser paga em março de 2025, representando os 30% restantes.
+
+Para comprovação de capacidade técnica da instituição na realização dos trabalhos, bem como da compatibilidade dos custos apresentados visando a formalização do TED, foram apresentadas pelo Ipea a Declaração de Capacidade Técnica (5012388) e Declaração de Compatibilidade de Custos (5012392).
+
+Com relação ao aspecto formal do TED,  o documento apensado  (SEI 4881606) corresponde integralmente ao modelo mencionado no art. 25 do Decreto nº 10.426, de 16 de julho de 2020, conforme os modelos constantes nos autos (5017984), e os produtos propostos são suficientes para o acompanhamento técnico do desenvolvimento das atividades estruturadas no Plano de Trabalho que complementa o TED (SEI 4881699).
+
+Dessa forma, considerando o disposto no art. 12 do Decreto nº 10.426, de 2020, que dispõe que ""na celebração de TED que utilize os modelos padronizados de que trata o art. 25, fica facultada a dispensa de análise jurídica"", entende-se que não se faz necessária manifestação da Consultoria jurídica desta pasta para a continuidade do processo para a celebração do TED, entendimento endossado no Parecer Referencial PGFN 10/2021 (5005620) e o Parecer Referencial 0003/2023 CGLIC/CONJUR/MGI-CGU-AGU (5005637).
+
+CONCLUSÃO
+
+Configuradas a motivação, a forma e a competência do ato e considerando que a parceria proposta envolve atividades de interesse recíproco e apresenta viabilidade, adequação ao programa e à ação orçamentária, custo e período de vigência em acordo com o fundamento jurídico vigente, opina-se favoravelmente à celebração do Temo de Execução Descentralizada (TED) (SEI 4881606) para execução do Plano de Trabalho (SEI 4881699), voltado à Consolidação de informações e elaboração de Texto Técnico Referencial de Apoio (TTRA) para publicação do novo Plano Nacional de Habitação, com vigência para o ciclo da política até o ano de 2040 (PlanHab 2040), e acompanhamento referente ao primeiro semestre de execução do plano.",33115,2024-07-16T12:51:42.330921
+2925,4262,TECNICA,APROVADO,"Consideramos adequada a proposta com o objetivo de realizar pesquisa visando apoiar o MMA no fortalecimento e aprimoramento do SISNAMA, um sistema complexo e abrangente, com uma ampla gama de responsabilidades e funções. Lembramos ainda que o SISNAMA enfrenta uma série de desafios, incluindo a falta de recursos, as discussões sobre competências, e a fragmentação institucional. A partir de uma instituição tradicional e com excelência na execução de suas competências como o IPEA, esperamos que o estudo resultante do TED proposto contribua com propostas para o fortalecimento e  aprimoramento do SISNAMA, tornando-o mais eficaz, eficiente e responsivo às necessidades do país, permitindo ainda que o sistema desempenhe um papel fundamental na proteção do meio ambiente e na promoção do desenvolvimento sustentável no Brasil, manifestando-nos favoráveis à celebração do TED proposto.",34193,2024-08-07T17:16:42.654153
+2934,3985,TECNICA,APROVADO,Manifesto minha aprovação e concordância com o Plano de Ação apresentado ,31889,2024-06-26T11:32:36.991689
+2762,3884,TECNICA,APROVADO,"Conforme Nota Técnica SEI Nº 2606/2024, propõe-se a aprovação do Plano de Trabalho e do Plano de Ação. Processo SEI nº 19964.203127/2023-13",31001,2024-06-05T18:16:57.521351
+128,178,TECNICA_FINANCEIRA,APROVADO,"O Instituto de Pesquisa Econômica Aplicada - IPEA, mediante Plano de Ação: 00030420220025-000128, apresenta pleito para CONTRATAÇÃO DE SERVIÇOS E MATERIAIS PERMANENTES, identificados e caracterizados conforme as especificações técnicas e estimativas de preço constantes no Plano de Ação, cujo objeto é assim descrito: Avaliação dos instrumentos de apoio ao desenvolvimento do Complexo Industrial da Saúde.
+
+Considerando o disposto no Decreto nº. 10.426, de 16 de julho de 2020, que dispõe sobre as normas relativas aos termos de execução descentralizada e o Parecer Referencial nº 32/2020/CONJUR-MS/CGU/AGU, o presente Plano de Ação obteve, preliminarmente, parecer técnico de mérito favorável, emitido pela Secretaria Finalística, com respectivos de acordo e homologação em 19/04/2022, para a descentralização de créditos orçamentários mediante termo de execução descentralizada.
+
+O acompanhamento da execução deste plano se dará por meio de monitoramento semestral da execução orçamentário-financeira de projetos prioritários e suas metas físicas, conforme plano de trabalho.
+
+O presente plano será devidamente provisionado com recursos capital/custeio na funcional programática 10.572.5020.20k7.0001 (Apoio ao Desenvolvimento e Modernização de Plataformas Tecnológicas para Fortalecimento do Complexo Industrial da Saúde) com o valor total de R$ 4.479.300,00 (quatro milhões, quatrocentos e setenta e nove mil e trezentos reais), com previsão de vigência até 28/10/2024. As descentralizações de créditos serão realizadas conforme a certificação da disponibilidade orçamentária, nos termos do art. 11, inciso III, do Decreto nº 10.426/2020, considerando as metas e etapas descritas no cronograma físico do plano de ação:
+
+As metas e etapas previstas na celebração incluem:
+
+1 - Precificação de tecnologias em saúde
+
+1.1 - Análise da formação de preços nos mercados internacionais de medicamentos e produtos de saúde, considerando o ciclo de vida dos produtos. R$ 199.140,00
+
+1.2 - Análise da literatura e de experiências internacionais na valoração e precificação de tecnologias em saúde e na estimação dos custos do desenvolvimento de novos produtos e das variações de preços ao longo do ciclo de vida do produto. R$ 199.140,00
+
+1.3 - Levantamento de informações necessárias e disponíveis para a valoração de tecnologias em saúde. R$ 199.140,00
+
+1.4 - Elaboração de proposta metodológica e de critérios de precificação de tecnologias em saúde no Brasil. R$ 199.140,00
+
+1.5 - Aplicação da metodologia/critérios levantados na etapa anterior para o caso de Parceria para o Desenvolvimento Produtivo - PDP no Brasil. R$ 199.140,00
+
+ 
+
+2 - Avaliação das Parceria para o Desenvolvimento Produtivo - PDP
+
+2.1 - Avaliação do diagnóstico do programa e de seus objetivos, à luz da experiência internacional. R$ 348.360,00
+
+2.2 - Análise do desenho e da implementação das PDP em relação à sua capacidade de alcançar os objetivos propostos. R$ 348.360,00
+
+2.3 - Levantamento e análise de indicadores e dados que possam ser utilizados para a avaliação dos impactos e resultados do programa. R$ 348.360,00
+
+2.4 - Avaliação de impacto das PDP sobre os indicadores propostos na etapa anterior. R$ 348.360,00
+
+2.5 - Relatório com avaliação final e sugestões de aprimoramento do programa. R$ 348.360,00
+
+ 
+
+3 - Avaliação do Programa para o Desenvolvimento do Complexo Industrial da Saúde
+
+3.1 - Avaliação do diagnóstico do programa e de seus objetivos, à luz da experiência internacional. R$ 348.360,00
+
+3.2 - Análise do desenho e da implementação do PROCIS em relação à sua capacidade de alcançar os objetivos propostos. R$ 348.360,00
+
+3.3 - Levantamento e análise de indicadores e dados que possam ser utilizados para a avaliação dos impactos e resultados do programa. R$ 348.360,00
+
+3.4 - Avaliação de impacto do Programa sobre a competitividade do Complexo Industrial de Saúde, com base nos indicadores propostos na etapa anterior. R$ 348.360,00
+
+3.5 - Relatório com avaliação final e sugestões de aprimoramento do programa. R$ 348.360,00
+
+ 
+
+ANÁLISE TÉCNICO-ECONÔMICO
+
+Este parecer técnico-econômico, em conformidade com as normas vigentes, avalia somente as solicitações constantes no Plano de Ação em tela.
+
+Diante das informações de Compatibilidade de Custos e de Custos indiretos apresentadas, o presente Plano de Ação, inserido pelo Instituto de Pesquisa Econômica Aplicada - IPEA na Plataforma +Brasil, contempla as exigências estabelecidas no art. 8º, §§ 2º e 3º, e no art. 11, inciso IV, do Decreto nº 10.426/2020.
+
+Declarações de Compatibilidade de Custos e de Custos indiretos (SEI 0026474866)
+
+Do ponto de vista técnico-econômico, não há objeção à aprovação do Plano de Ação. Ademais, ressalta-se que o gestor da cooperação a ser celebrada deverá zelar pelos gastos adequados, otimizando os recursos públicos e dando visibilidade à utilização dos recursos financeiros, respeitadas as normas estabelecidas para as contratações realizadas pela administração pública.
+
+Nestes termos, sob o ponto de vista exclusivamente técnico-econômico, restrito às informações e valores apresentados na aba Plano de Trabalho, esta área técnica manifesta-se FAVORÁVEL quanto à aprovação dos itens.
+
+ 
+
+CONSIDERAÇÕES E RECOMENDAÇÕES
+
+Este parecer não afasta a necessidade de cumprimento integral da Lei de Licitações e Contratos n.º 8.666/1993 (quando couber) e demais legislações aplicáveis e vigentes, como a apresentação do registro da Agência Nacional de Vigilância Sanitária - ANVISA, para os itens cujo registro é de caráter obrigatório.",864,2022-04-19T16:22:28.408532
+128,177,MERITO,APROVADO,"Consideram-se para a análise de mérito, os CRITÉRIOS E PARÂMETROS para o planejamento e programação de ações e serviços de saúde no âmbito do SUS, definidos na Portaria de Consolidação nº. 1, de 28 de setembro de 2017 - TÍTULO IV - DO PLANEJAMENTO - Artigos nº. 102 a 106, bem como, estabelecido no CAPÍTULO IV - DAS TECNOLOGIAS EM SAÚDE, Seção III - Do Programa para o Desenvolvimento do Complexo Industrial da Saúde (PROCIS) da Portaria de Consolidação nº 5, de 28 de setembro de 2017.
+
+O parecer de mérito compreende a análise da compatibilidade da proposta de parceria com o objeto e os objetivos apresentados, bem como com o problema a ser resolvido e os resultados esperados.
+
+Os dois Programas, Parcerias para o Desenvolvimento Produtivo (PDP) e PROCIS, objeto do estudo a ser conduzido pelo IPEA, foram instituídos em 2012 e nesses 10 anos de implementação não passaram por uma avaliação qualitativa, sistêmica quanto ao alcance dos objetivos previstos e dos resultados alcançados até o momento.
+
+O acompanhamento e monitoramento individual e permanente dos projetos implementados por meio desses programas vêm sendo realizados ao longo dos anos, de maneira operacional e com vistas ao controle, a transparência, a economicidade e a isonomia de tratamento.
+
+No entanto, após uma década de implementação, para avaliação sobre a importância e seu aperfeiçoamento, faz-se necessário a realização de um estudo aprofundado sobre o alcance dos objetivos e resultados da implementação da política pública para a correção de rumos.
+
+É importante para a gestão pública contar com evidências científicas para a tomada de decisão e para aperfeiçoamento de seus Programas e Políticas. Além disso, é uma boa prática a realização de análises e estudos técnicos sobre os instrumentos utilizados nas políticas públicas seguindo as recomendações dos guias de boas práticas de avaliação ex post e ex ant, formulados pela Casa Civil da Presidência da República, bem como a realização de análise de impacto regulatório das políticas públicas, conforme Decreto 10.411 de 30/06/2020.  
+
+A parceria com o IPEA visa possibilitar que essa boa prática seja implementada por meio de uma análise, não apenas multidisciplinar e qualificada, mas também isenta, considerando que formuladores e executores das Políticas não estarão diretamente envolvidos na pesquisa e análise.
+
+ 
+
+A.           Da caracterização do órgão ou entidade como integrante dos Orçamentos Fiscal e da Seguridade Social da União.
+
+O Instituto de Pesquisa Econômica Aplicada - IPEA, caracteriza-se como fundação pública instituída nos termos do art. 190, do Decreto-Lei n° 200, de 25 de fevereiro de 1967, com a redação dada pelo art. 15 da Lei n° 8.029, de 12 de abril de 1990, com sede e foro em Brasília, Distrito Federal, vinculada ao Ministério do Planejamento e Orçamento, de acordo com o Decreto n° 1.361, de 1° de janeiro de 1995, com prazo de duração indeterminado.
+
+Seu Estatuto Social estabelece em seu Art. 2º:
+
+“O IPEA tem por finalidades promover e realizar pesquisas e estudos sociais e econômicos e disseminar o conhecimento resultante, dar apoio técnico e institucional ao Governo na avaliação, formulação e acompanhamento de políticas públicas, planos e programas de desenvolvimento e oferecer à sociedade elementos para o conhecimento e solução de problemas e dos desafios do desenvolvimento brasileiro.”
+
+É, portanto, integrante dos Orçamentos Fiscal e da Seguridade Social da União e desempenha atividades diretamente vinculadas à proposta ora em análise.
+
+ 
+
+B.            Da viabilidade do objeto, motivação e do enquadramento em uma das finalidades do art. 3º, do Decreto 10.426/20
+
+O Plano de Ação do Termo de Execução Descentralizada, tem em seus objetivos e metas, vinculação direta com a missão institucional do IPEA, e se enquadra perfeitamente ao Art. 3º do Decreto 10.426/2020 que institui: ""(...) A descentralização de créditos orçamentários de que trata este Decreto será motivada e terá as seguintes finalidades: I - execução de programas, de projetos e de atividades de interesse recíproco, em regime de colaboração mútua"". Diante do exposto, a celebração deste TED está fundamentada no inciso I do artigo 3º, do Decreto nº 10.426/2020.
+
+ 
+
+C.            Do período de vigência
+
+A vigência proposta pela Instituto de Pesquisa Econômica Aplicada – IPEA está de acordo com o prazo previsto para a consecução do objeto de Avaliação dos instrumentos de apoio ao desenvolvimento do Complexo Industrial da Saúde e em conformidade com as metas estabelecidas e resultados esperados.
+
+ 
+
+D.           Da capacidade técnica do órgão ou entidade recebedora do recurso
+
+A Declaração de Capacidade Técnica apresentada, referente ao Plano de Ação 00030420220025-000128, inserido pelo Instituto de Pesquisa Econômica Aplicada – IPEA na Plataforma +Brasil, contempla a exigência estabelecida no art. 11, inciso V, do Decreto nº 10.426/2020.
+
+ 
+
+E.            Da existência de custos indiretos e seus limites
+
+Nos termos do Decreto nº 10.426/2020, considera-se custos indiretos os custos operacionais necessários à consecução do objeto do TED, tais como: aluguéis, manutenção e limpeza de imóveis, fornecimento de energia elétrica e de água, serviços de comunicação de dados e de telefonia, taxa de administração e consultoria técnica, contábil e jurídica. Nesse aspecto, o presente Plano de Ação, inserido pelo Instituto de Pesquisa Econômica Aplicada – IPEA na Plataforma +Brasil, conforme a Informação sobre Custos Indiretos apresentada, contempla a exigência estabelecida no art. 8º, § 2º, do Decreto nº 10.426/2020, de fixação de custos indiretos no plano de trabalho até o limite de vinte por cento (20%) do valor global pactuado.
+
+ 
+
+F.            Da disponibilidade orçamentária e adequação ao programa e ação orçamentários
+
+A presente proposta será devidamente provisionada na Lei Orçamentária Anual (LOA), com recursos do Programa para o Desenvolvimento do Complexo Industrial da Saúde - PROCIS na funcional programática 10.572.5020.20k7.0001/Ação 20K7 - Apoio ao desenvolvimento e modernização de plataformas tecnológicas para fortalecimento do Complexo Industrial da Saúde, na categoria econômica de despesa de capital e despesa corrente.
+
+Nesses termos, e restrito às informações contidas no Plano de Ação, considerando o objetivo geral de avaliar o desenvolvimento tecnológico e produtivo do complexo produtor de medicamentos e produtos de saúde no Brasil e os resultados das políticas adotadas nos últimos anos, e resultados esperados com a avaliação será de conhecer o impacto da Política e do Programa de desenvolvimento do CIS para ampliação do acesso aos produtos estratégicos para o SUS, dentro de uma visão sistêmica e intersetorial, verificando, também, em que medida estão sendo alcançados os objetivos, nos quais a entidade pretende alcançar, bem como coerência entre o solicitado e as políticas e programas prioritários do Ministério da Saúde, esta Área Técnica é FAVORÁVEL, sob o ponto de vista exclusivamente de mérito do Plano de Ação apresentado, nada tendo a se opor quanto aos itens constantes na proposta.
+
+ 
+Por fim, o presente caso concreto se amolda aos termos da manifestação referencial consubstanciada no Parecer Referencial nº 32/2020/CONJUR-MS/CGU/AGU, constante do processo 25000.003673/2020-02.",864,2022-04-19T16:14:55.777675
+269,320,MERITO,APROVADO,"-CONTEXTUALIZAÇÃO
+Trata-se do Plano de Ação 26374920220001-000269 do Instituto de Pesquisa Econômica Aplicada - IPEA na Plataforma +Brasil, cujo objetivo é a execução de estudos, pesquisas, avaliações e prestação de assessoramento governamental à Secretaria Nacional de Segurança Pública, com vistas à produção de informação, estruturação e divulgação de dados, em apoio à implementação do Sistema Único de Segurança Pública e ao Sistema Nacional de Informações de Segurança Pública, no valor de R$ 1.441.000,00 (um milhão, quatrocentos e quarenta e um mil reais), com o período de 30 (trinta) meses, com início previsto para 30/05/2022 e o término para 30/11/2024.
+O objetivo deste Parecer é demonstrar a presença dos requisitos necessários para a realização do procedimento de formalização do Termo de Execução Descentralizada – TED entre as partes envolvidas e analisar a conformidade do que foi apresentado.
+
+- DO OBJETO:
+O Plano de Ação tem por objeto a execução de estudos, pesquisas, avaliações e prestação de assessoramento governamental à Secretaria Nacional de Segurança Pública, com vistas à produção de informação, estruturação e divulgação de dados, em apoio à implementação do Sistema Único de Segurança Pública e ao Sistema Nacional de Informações de Segurança Pública.
+
+-DAS ENTIDADES ENVOLVIDAS:
+O Decreto nº 10.426, de 16 de julho de 2020, em seu art. 1º, assinalada a possibilidade  de descentralização de créditos entre órgãos e entidades da administração pública federal integrantes dos Orçamentos Fiscal e da Seguridade Social da União, por meio da celebração de termo de execução descentralizada - TED, com vistas à execução de ações de interesse recíproco ou de interesse da unidade descentralizadora.
+Ficou demonstrado no item 4, da NOTA TÉCNICA Nº 1/2022/DGI/SENASP/MJ (SEI 17788730), em anexo, que todas as instituições envolvidas são entidades da administração pública federal integrantes dos Orçamentos Fiscal e da Seguridade Social da União e que possuem finalidades institucionais que permitem, em conjunto, uma maior amplitude e eficácia na execução de estudos, pesquisas  e avaliações destinados ao desenvolvimento de políticas de segurança pública, objeto do Termo de Execução Descentralizada – TED pretendido.
+E, ainda, que o Instituto de Pesquisa Econômica Aplicada (Ipea) é uma fundação pública federal vinculada ao Ministério da Economia. Suas atividades de pesquisa fornecem suporte técnico e institucional às ações governamentais para a formulação e reformulação de políticas públicas e programas de desenvolvimento brasileiros.
+Observa-se que o objeto do TED integra as atividades finalísticas do Ipea, entidade a ser beneficiada com os recursos do MJSP, e que tem capacidade técnica e condições de executar adequadamente o objeto pactuado.
+Ressalta-se, ainda, que o Presidente do Ipea tem prerrogativa para firmar, em nome do IPEA, contratos, convênios, acordos, ajustes e outros instrumentos legais congêneres, de acordo com art. 17, inciso III, do Decreto nº 7.142, de 29 de março de 2010 (SEI 17976357).
+Dessa forma, todas as instituições envolvidas são entidades da administração pública federal integrantes dos Orçamentos Fiscal e da Seguridade Social da União e que possuem finalidades institucionais que permitem, em conjunto, uma maior amplitude e eficácia na execução de estudos, pesquisas  e avaliações destinados ao desenvolvimento de políticas de segurança pública, objeto do Termo de Execução Descentralizada – TED pretendido.
+No referido item 4, da referida Nota, observa-se que o objeto do TED integra as atividades finalísticas do Ipea, entidade a ser beneficiada com os recursos do MJSP, e que tem capacidade técnica e condições de executar adequadamente o objeto pactuado, e, ainda, conforme apresentação de Declaração de Capacidade Técnica (SEI 17990312) apresentada pelo IPEA.
+
+-JUSTIFICATIVA E MOTIVAÇÃO
+Ficou demonstrado no item 5, da Nota Técnica (SEI 17788730) que há o interesse recíproco entre as instituições envolvidas na execução do objeto do TED pretendido, não restando dúvidas quanto ao enquadramento do objeto do TED ao que preceitua o inciso I, art. 3º do do Decreto nº 10.426, de 16 de julho de 2020.
+Além da necessidade de cumprimento do estabelecido no artigo nº 36, inciso II da supracitada Lei, o qual prevê que o Sinesp tem como um dos objetivos ""disponibilizar estudos, estatísticas, indicadores e outras informações para auxiliar na formulação, implementação, execução, monitoramento e avaliação de políticas públicas"", a Secretaria Nacional de Segurança Pública - Senasp iniciou a organização para produção do Anuário Estatístico dos Dados Nacionais de Segurança Pública.
+
+-DA ANÁLISE DE CUSTOS
+A consecução do objeto pactuado, para execução de estudos, pesquisas, avaliações e prestação de assessoramento governamental à Secretaria Nacional de Segurança Pública, com vistas à produção de informação, estruturação e divulgação de dados, em apoio à implementação do Sistema Único de Segurança Pública e ao Sistema Nacional de Informações de Segurança Pública, dar-se-á conforme Metas e Etapas estabelecidas e Cronograma Físico. 
+As Metas, Etapas e o Cronograma Físico apresentadas estão em conformidade com objeto pactuado.
+Quanto aos custos foi realizada a Pesquisa de Mercado PESQUISA DE MERCADO Nº 01/2022/DGI/SENASP (SEI 18121768) no sentido de analisar os custos apresentados pelo IPEA no Plano de Trabalho. 
+O objetivo da Pesquisa de Mercado foi demonstrar a adequação dos valores a serem repassados ao Instituto de Pesquisa Econômica Aplicada - Ipea, discriminados no Plano de Trabalho, e confirmar se os gastos que serão empregados nos elementos de despesas para cumprimento do objeto estão em conformidade com a legislação vigente.
+A conclusão da análise na Pesquisa de Mercado foi: ""Dada a importância da realização de análise prévia de custos de forma detalhada dos itens previstos no Plano de Trabalho (SEI 18149494), e após verificação dos itens constantes, esta Secretaria valida o valor objeto da descentralização para a formalização do TED entre Secretaria Nacional de Segurança Pública, por intermédio do Fundo Nacional de Segurança Pública e o Instituto de Pesquisa Econômica Aplicada - IPEA, uma vez que os custos e despesas estão alinhados aos objetivos do TED, nos termos do entendimento exarado no Acórdão nº 3.664/2010 - 2ª Câmara TCU e no Acórdão nº 149/2019 – TCU – 1ª Câmara (item 1.7.2.2)""
+A pesquisa de mercado foi homologada pela autoridade competente da Senasp.
+
+-DA CONCLUSÃO
+Considerando que as Metas, Etapas e o Cronograma Físico apresentadas estão em conformidade com objeto pactuado.
+Considerando as manifestações favoráveis presentes na NOTA TÉCNICA Nº 1/2022/DGI/SENASP/MJ (SEI 17788730) e PESQUISA DE MERCADO Nº 01/2022/DGI/SENASP (SEI 18121768), aprovada pela autoridade competente, ambos documentos em anexo, esta área técnica manifesta-se FAVORÁVEL quanto à aprovação do Plano de Ação 26374920220001-000269.
+
+
+
+
+
+
+
+",1892,2022-06-01T17:47:27.574196
+2904,4111,TECNICA,APROVADO,Analise conforme Nota Técnica SEI nº 894/2024/MDIC,33005,2024-07-12T17:01:34.489876
+2904,4308,TECNICA,APROVADO,"Análise conforme Nota Técnica MDIC/SCPR/DEREG nº 894/2024/MDIC (SEI nº 41954474), Parecer Jurídico nº 307/2024 – CONJUR/MDIC/CGU/AGU (SEI nº 43736305), Parecer Jurídico nº 00079/2024 – Procuradoria/IPEA/AGU (SEI nº 44090485) e Plano de Trabalho do TED nº 7/2024 – Aprovado (SEI nº 44094671).",34771,2024-08-20T17:26:40.722778
+1942,2794,TECNICA_FINANCEIRA,APROVADO,"Tendo em vista a proposta apresentada, avalia-se a pertinência e importância de sua realização e a devidas competências e atribuições necessárias à plena realização da parceria, uma vez que o INSTITUTO DE PESQUISA ECONÔMICA APLICADA-IPEA​ detém expertise e experiência na realização de atividades que são essenciais à preservação do bem cultural tutelado. 
+
+Quanto aos custos apresentados, estão apresentados em conformidade com a disponibilidade orçamentária apresentada pelo Iphan para o desenvolvimento da parceria, conforme o que foi aprovado pela Diretoria Colegiada do Iphan com base no Plano de Ação 9054 - Apoio técnico especializado para a elaboração de modelagem programática das ações do Iphan em assistência técnica para habitação de interesse social por meio de parceria com o IPEA.
+
+Sua composição dos custos está, portanto, fundamentada na disponibilidade orçamentária originalmente apresentada pelo IPHAN. Assim sendo, os custos apresentados são, do ponto de vista técnico aqui expresso, suficientes e adequados para a execução do objeto desenhado na parceria proposta;
+
+Pelo exposto, RECOMENDO A APROVAÇÃO DA PROPOSTA.",21865,2023-12-07T17:55:11.914431
+1942,2834,TECNICA_FINANCEIRA,APROVADO,"A proposta ora em análise consubstancia-se através da  Minuta de Plano de Trabalho - IPEA e IPHAN Revisado (4949647), traz enquanto objeto: ""Modelagem programática das ações do IPHAN em assistência técnica para conservação do patrimônio cultural brasileiro e promoção do uso habitacional com produção de subsídios para a regulamentação do artigo 19 do Decreto Lei 25/37""
+
+o INSTITUTO DE PESQUISA ECONÔMICA APLICADA-IPEA​, apresenta-se devidamente apto enquanto executor da ação, por meio do encaminhamento da Declaração de Capacidade Técnica - IPEA (4932229) e da Declaração de Compatibilidade de Custos - IPEA (4932231).
+
+Tendo sido construídas conjuntamente e pactuadas com esta CGCO - Coordenação Geral de Conservação do DEPAM, as ações e metas propostas para serem desenvolvidas no âmbito do TED - Termo de Execução Descentralizada em tela, o INSTITUTO DE PESQUISA ECONÔMICA APLICADA-IPEA​ apresenta:
+
+""META 1 – SISTEMATIZAÇÃO DAS AÇÕES RELATIVAS À IMPLANTAÇÃO DOS CANTEIROS MODELO 1.1 RELATÓRIO parcial de revisão e aprimoramento da pesquisa perfil socioeconômico e levantamentos bibliográficos 1.2 RELATÓRIO DE SEMINÁRIO a ser realizado em conjunto pelo IPHAN e IPEA para a troca de experiências e informações entre todos os Canteiros Modelo nas suas diversas fases de implementação. 1.3 RELATÓRIO parcial de sistematização das experiências e metodologias
+
+META 2 – SISTEMATIZAÇÃO E ANÁLISE DE LEGISLAÇÃO E PROGRAMAS RELATIVOS À PRESERVAÇÃO DO PATRIMÔNIO CULTURAL E A PROGRAMAS FEDERAIS DE HABITAÇÃO
+
+2.1 RELATÓRIO DE MAPEAMENTO das redes locais de assessoria técnica baseada nos estudos realizados pelo IPEA nas parcerias com o CAU BR
+
+2.2 RELATÓRIO DE PESQUISA analisando a legislação e programas relativos à preservação do patrimônio cultural
+
+2.3 NOTA TÉCNICA Sobre qual hipossuficiência o IPHAN deve se responsabilizar? Considerações e análises da aplicabilidade do artigo 19
+
+META 3 – ESTRUTURA PROGRAMÁTICA DO CANTEIRO MODELO
+
+3.1 RELATÓRIO de apresentação da Estrutura Programática do Canteiro Modelo
+
+META 4 – CONSTRUÇÃO DOS INDICADORES
+
+4.1 RELATÓRIO relativo a construção dos indicadores de avaliação com fichas técnicas
+
+4.2 GUIA DE PESQUISA de campo com questionário a ser aplicado nos perímetros delimitados
+
+4.3 RELATÓRIO de coordenação e avaliação de aplicação experimental de pesquisa de campo para definição de linha de base de avaliação em 02 (dois) sítios pré-definidos. A equipe de campo será composta por técnicos do IPHAN, Canteiros Modelo ou parceiros locais designados pelo IPHAN.
+
+META 5 – DIFUSÃO E DIVULGAÇÃO DO CONHECIMENTO
+
+5.1 RELATÓRIO FINAL DE PESQUISA e RELATORIA do Seminário realizado em conjunto por IPHAN e IPEA com vistas a avaliação final e divulgação dos resultados do trabalho realizado no âmbito deste TED""
+
+ 
+
+Enquanto justificativas e motivações para a celebração do instrumento, o INSTITUTO DE PESQUISA ECONÔMICA APLICADA-IPEA  vem trabalhando nos últimos dois anos no desenvolvimento de uma estruturação programática para a efetivação desta legislação e efetivação de um programa nacional de melhorias habitacionais, conforme previsto no novo Programa Minha Casa Minha Vida - MCMV (Lei 14.620/2023)
+
+Os conhecimentos adquiridos até o momento já possibilitaram a publicação de um relatório de pesquisa, duas notas técnicas e várias manifestações em congressos, seminários e fóruns públicos sobre o tema. Em outubro último foi realizado no IPEA, em parceria com o CAU/BR o seminário “Melhorias Habitacionais, da Saúde do Habitat à Economia Popular”, onde ficou clara a intersecção de diversas políticas públicas para a efetivação e entrega dessas melhorias. Particularmente, em áreas tombadas essa complexidade se acentua, como revelou a participação do IPHAN e da experiência do Canteiro Modelo de Igatú no referido seminário. As diretrizes definidas pelo IPEA e CAU/BR para a estruturação de uma política de melhorias habitacionais são funcionais ao IPHAN, bem como a própria estruturação genérica produzida até o momento. Entretanto, elementos próprios e específicos da ação em áreas tombadas ainda se encontram dispersos, bem como há ainda maior defasagem de dados e informações para estruturar indicadores de definição, avaliação e monitoramento de uma ação neste sentido.
+
+A estruturação programática da ação do IPHAN ainda deve ser adaptada a modelagem pré-existente dos Canteiros Modelos devendo os mesmos serem potencializados e estruturados como permanentes nos territórios, visto inclusive que as melhorias habitacionais são como já assinalado pelo IPEA processos contínuos e incrementais. Ademais, como revelado nas pesquisas já realizadas tanto pelo IPEA quanto pelo IPHAN, e que devem ser aprofundadas, a vulnerabilidade social e a renda da maior parcela das famílias moradores em áreas históricas necessita ser qualificada em evidências, dados e informações de fontes primarias e secundárias.
+
+A  propositura do Cronograma Físico-Financeiro, Cronograma de Desembolso, Plano de Aplicação Consolidado - PAD bem como o Quadro Resumo das Despesas do Projeto ora analisados estão propostos conforme construção prévia em conjunto com esta área técnica.",22185,2023-12-08T16:59:24.770322
+1942,2835,TECNICA_FINANCEIRA,APROVADO,"Tendo em vista a proposta apresentada, avalia-se a pertinência e importância de sua realização e a devidas competências e atribuições necessárias à plena realização da parceria, uma vez que o INSTITUTO DE PESQUISA ECONÔMICA APLICADA-IPEA​ detém expertise e experiência na realização de atividades que são essenciais à preservação do bem cultural tutelado. 
+
+Quanto aos custos apresentados, estão apresentados em conformidade com a disponibilidade orçamentária apresentada pelo Iphan para o desenvolvimento da parceria, conforme o que foi aprovado pela Diretoria Colegiada do Iphan com base no Plano de Ação 9054 - Apoio técnico especializado para a elaboração de modelagem programática das ações do Iphan em assistência técnica para habitação de interesse social por meio de parceria com o IPEA.
+
+Sua composição dos custos está, portanto, fundamentada na disponibilidade orçamentária originalmente apresentada pelo IPHAN. Assim sendo, os custos apresentados são, do ponto de vista técnico aqui expresso, suficientes e adequados para a execução do objeto desenhado na parceria proposta;
+
+Pelo exposto, RECOMENDO A APROVAÇÃO DA PROPOSTA.",22185,2023-12-08T17:02:42.592244
+1376,1751,TECNICA,APROVADO,"Recomenda aprovação do Plano de Trabalho, conforme Parecer anexo",13468,2023-09-14T07:59:19.531181
+2204,2971,MERITO,APROVADO,Plano de Ação/Trabalho aprovado conforme Parecer Técnico nº 148/2023/SEI/CGAP.SNDH/GAB.SNDH/SNDH/MDHC,22934,2023-12-11T18:52:14.493602
+1390,2118,TECNICA,APROVADO,Aprova o Plano de Ação conforme Nota Técnica Nº. 06/2023/CGDTUR/DPLANT/SNPTUR/MTUR.,16411,2023-10-31T15:00:10.895542
+2684,3797,TECNICA_FINANCEIRA,APROVADO,"Tendo em vista a justificativa encaminha, e considerando a importância do referido estudo para avaliação e acompanhamento da execução do Programa Cidades Melhores, baseado na análise técnica, somos favoráveis à aprovação da presente descentralização de crédito em comento.",30188,2024-05-10T08:34:57.901685
+2684,3772,TECNICA_FINANCEIRA,COMPLEMENTACAO,"Prezados,
+Solicitamos que sejam alterados os seguintes ajustes:
+- Na TRANSFEREGOV: 
+*Ajustas o PLANO DE AÇÃO, de acordo com as alterações realizadas na MINUTA PLANO DE TRABALHO, referente aos novos valores;
+* No PLANO DE APLICAÇÃO CONSOLIDADO, separar os valores referentes aos custos indiretos do restante dos Serviços de Pessoa Jurídica,  conforme acordado;
+*Alterar o CRONOGRAMA, registrando todo o valor para o exércicio de 2024;
+- Na MINUTA PLANO DE TRABALHO:
+* registrar no item 11. PLANO DE APLICAÇÃO CONSOLIDADO, o quantitativo e o valor unitário de cada item registrado (Bolsas de pesquisa; Passagens e Diárias)",29813,2024-05-06T11:53:26.100486
+2684,3939,TECNICA,COMPLEMENTACAO,"Para alteração do cronograma, conforme solicitação do proponente.",31472,2024-06-17T17:20:24.169757
+2684,3941,TECNICA,APROVADO,"Tendo em vista os ajustes realizados no cronograma que viabiliza a execução do objeto, baseado na análise técnica, somos favoráveis à aprovação da presente descentralização de crédito em comento.",31483,2024-06-18T10:08:28.97816
+3493,5020,TECNICA_FINANCEIRA,APROVADO,"No transcorrer do processo foram analisados os documentos constantes dos autos, à luz do Parecer Referencial nº 00001/2020/CONJUR-MJSP/CGU/AGU (29381411), elaborado pela Consultoria Jurídica da Advocacia-Geral da União no MJSP, bem como das observações exaradas pela Assessoria Especial de Controle Interno deste órgão em processos similares para celebração de TED´s.
+Neste sentido, conclui-se que, foram observados todos os trâmites necessários à celebração do TED entre a Senasp/MJSP e o IPEA, e que o Plano de Ação está em consonância com a execução do objeto.
+Nesse sentido, do ponto da equipe técnica, conforme Nota Técnica nº 51/2024/RENAESP/CGP-DEP/DEP/SENASP/MJ (Sei MJSP 29393804), entende-se que não há óbices à Celebração do Termo de Execução Descentralizada da forma proposta neste plano de ação e no processo 08020.006271/2024-28. ",39959,2024-11-25T09:39:28.036545
+3761,5176,MERITO,APROVADO,"DADOS GERAIS
+O Instituto de Pesquisa Econômica Aplicada - IPEA, apresenta pleito para construção de uma metodologia de avaliação padronizada de políticas públicas (MAPP), para fortalecer a capacidade de avaliação de políticas públicas da Secretaria de Monitoramento e Avaliação de Políticas Públicas e Assuntos Econômicos (SMA/MPO) e do Conselho de Monitoramento e Avaliação de Políticas Públicas (CMAP) para o ciclo 2025.
+PROGRAMA: 30880420240005 - Construção de uma metodologia de avaliação padronizada de políticas públicas (MAPP)
+PLANO DE AÇÃO: CÓDIGO TRANSFEREGOV 30880420240005-003761 (SEI 46671927)
+AÇÃO 21FK - Aprimoramento de Planejamento Nacional, Orçamento Federal, Avaliação de Políticas Públicas e de Revisão de Gastos e de Articulação Internacional
+TIPO DE RECURSO: serviço / custeio
+
+Diretriz Programa: Construção de uma metodologia de avaliação padronizada de políticas públicas (MAPP), por meio da aplicação em larga escala que permitirá melhor calibragem de parâmetros.
+
+Público-alvo: Gestores das políticas públicas, equipe de avaliadores, gestores da Secretaria de Monitoramento e Avaliação e Assuntos Econômicos.
+
+Problema a ser resolvido: Baixa escala e padronização das avaliações realizadas pelo governo federal.
+
+Resultado Esperado: Os dois resultados esperados com a parceria são: 1) um conjunto de itens da MAPP adequado, isto é: (i) que capturem informações úteis para medir as dimensões (ou constructos) que queremos medir, e (ii) que possuam redação robusta o suficiente para minimizar problemas de invariância de medida e; 2) calibragem mais robusta da estrutura de pesos da MAPP.
+Espera-se que esses resultados levem a uma ferramenta robusta que irá ampliar exponencialmente a capacidade de escalar e padronizar avaliações no governo federal.
+
+ANÁLISE
+A. Da caracterização do órgão ou entidade como integrante dos Orçamentos Fiscal e da Seguridade Social da União.
+O Instituto de Pesquisa Econômica Aplicada (IPEA) é fundação pública que tem, entre suas finalidades estatutárias, segundo o Decreto 11.194/2022, que aprova o Estatuto do IPEA, “prestar apoio técnico e institucional aos órgãos e entidades da administração pública federal na avaliação, formulação e acompanhamento de políticas públicas, planos e programas de desenvolvimento” e, entre suas competências, “(...) prestar assessoria técnica aos órgãos e entidades da administração pública federal, a fim de contribuir para a avaliação e o monitoramento de políticas públicas e programas governamentais (...)”. Além disso, destaca-se que o IPEA tem amplo histórico no desenvolvimento e aplicação de metodologias de avaliação de políticas públicas, e tem participado das atividades do CMAP desde sua concepção, tanto como executor e coordenador de avaliações quanto contribuindo para a estruturação metodológica e normativa.
+Ante o exposto, observa-se a compatibilidade na missão institucional do Ministério do Planejamento e orçamento com uma das atividades do IPEA.
+
+B. Da viabilidade do objeto, motivação e do enquadramento em uma das finalidades do art. 3º, do Decreto 10.426/20
+As atividades propostas no Plano de Trabalho elaborado pelo IPEA contribuirão para o fortalecimento da capacidade de avaliação de políticas públicas. Ademais, as atividades se justificam pela necessidade de padronizar as metodologias de diagnóstico e desenho das políticas públicas avaliadas. A parceria ora formalizada envolve a cooperação entre instituições públicas interessadas em promover a avaliação e monitoramento de políticas públicas, garantindo maior eficiência na utilização dos recursos públicos. Diante da baixa capacidade estatal instalada para execução do proposto, bem como da especialização técnica necessária, faz-se necessária a contratação de serviços especializados.
+Diante do exposto, a celebração deste TED está fundamentada no inciso I – “execução de programas, de projetos e de atividades de interesse recíproco, em regime de colaboração mútua”, do artigo 3º, do Decreto nº 10.426/2020 ""execução de programas, projetos e atividades de interesse recíproco, em regime de mútua colaboração"". 
+
+C. Do período de vigência
+O período será de 12 (doze) meses para a conclusão de 5 metas, contados a partir da data de assinatura, conforme estabelecidas no plano de trabalho registrado. Ante o exposto a vigência proposta está de acordo com o prazo previsto para a consecução do objeto e em função das metas estabelecidas e produtos esperados.
+
+D. Da capacidade técnica do órgão ou entidade recebedora do recurso
+Diante da Declaração de Capacidade Técnica apresentada, e considerando estar conforme o plano de ação, o presente plano de ação, inserido pelo IPEA, no Módulo de Termo de Execução Descentralizada – TED no Transferegov, contempla a exigência estabelecida no art. 11, inciso V, do Decreto nº 10.426/2020. 
+
+E. Da existência de custos indiretos e seus limites
+Nos termos do Decreto nº 10.426/2020, considera-se custos indiretos os custos operacionais necessários à consecução do objeto do TED, tais como: aluguéis, manutenção e limpeza de imóveis, fornecimento de energia elétrica e de água, serviços de comunicação de dados e de telefonia, taxa de administração e consultoria técnica, contábil e jurídica. Nesse aspecto, o presente plano de ação, inserido pelo IPEA, no Módulo de Termo de Execução Descentralizada – TED no Transferegov, conforme a Declaração de Custos Indiretos apresentada, não contempla custos indiretos, nos termos do Decreto nº 10.426/2020.
+
+F. Da disponibilidade orçamentária e adequação ao programa e ação orçamentários
+O presente plano de ação será devidamente provisionado na Lei Orçamentária Anual (LOA), com recursos de custeio na funcional programática na funcional programática da SMA/MPO.
+Nesses termos, e restrito às informações contidas no plano de ação, considerando o objetivo: construção de uma MAPP, para fortalecer a capacidade de avaliação de políticas públicas da SMA e do CMAP para o ciclo 2025 e resultados esperados:
+1) um conjunto de itens da MAPP adequado, isto é: (i) que capturem informações úteis para medir as dimensões (ou constructos) que queremos medir, e (ii) que possuam redação robusta o suficiente para minimizar problemas de invariância de medida e;
+2) calibragem mais robusta da estrutura de pesos da MAPP.
+Espera-se que esses resultados levem a uma ferramenta robusta que irá ampliar exponencialmente a capacidade de escalar e padronizar avaliações no governo federal, nos quais a entidade pretende alcançar, bem como coerência entre o solicitado e as políticas e programas prioritários do Ministério do Planejamento e Orçamento, esta Área Técnica é FAVORÁVEL, sob o ponto de vista exclusivamente do mérito do plano de aplicação apresentando no Módulo de Termo de Execução Descentralizada – TED no Transferegov, nada tendo a se opor quanto ao(s) item(s) constante(s) como aprovado(s) no plano de ação.
+
+CONSIDERAÇÕES E RECOMENDAÇÕES
+O acompanhamento da execução deste projeto se dará através do monitoramento semestral da execução orçamentário-financeira de projetos prioritários e suas metas físicas, conforme plano de trabalho.
+Ressalta-se que o plano de ação será submetido à análise técnica e econômica, com apreciação do custo/valor apresentado, valendo-se, entre outros aspectos, dos valores de mercado da região de inserção da unidade requerente, podendo ocorrer ajustes.
+Salienta-se que compete à instituição solicitante garantir os recursos humanos e de infraestrutura necessários à execução do objeto, de forma a permitir o alcance dos objetivos propostos, em conformidade com a legislação vigente e compromissado assumido no plano de ação e em seus anexos:
+ 
+Declaração de Capacidade Técnica (SEI 46073200)
+Declaração de Custos Indiretos (SEI 46073146)
+Declaração de Compatibilidade de Custos (SEI 46073329)
+Declaração de Forma de Execução (SEI 46073496)
+
+Referência normativa: Decreto nº. 10.426/2020, que dispõe sobre as normas relativas aos termos de execução descentralizada.",41546,2024-12-06T17:19:38.194847
+3761,5179,TECNICA_FINANCEIRA,APROVADO,"DADOS GERAIS
+
+O Instituto de Pesquisa Econômica Aplicada - IPEA, apresenta pleito para construção de uma metodologia de avaliação padronizada de políticas públicas (MAPP), para fortalecer a capacidade de avaliação de políticas públicas da Secretaria de Monitoramento e Avaliação de Políticas Públicas e Assuntos Econômicos (SMA/MPO) e do Conselho de Monitoramento e Avaliação de Políticas Públicas (CMAP) para o ciclo 2025.
+
+PROGRAMA: 30880420240005 - Construção de uma metodologia de avaliação padronizada de políticas públicas (MAPP)
+
+PLANO DE AÇÃO: CÓDIGO TRANSFEREGOV 30880420240005-003761 (SEI 46671927)
+
+AÇÃO: 21FK - Aprimoramento de Planejamento Nacional, Orçamento Federal, Avaliação de Políticas Públicas e de Revisão de Gastos e de Articulação Internacional
+
+TIPO DE RECURSO: serviço / custeio
+
+ 
+
+O Instituto de Pesquisa Econômica Aplicada (IPEA), mediante o Plano de Ação CÓDIGO TRANSFEREGOV 30880420240005-003761 (SEI 46671927), apresenta pleito cujo objeto é assim descrito: construção de uma metodologia de avaliação padronizada de políticas públicas (MAPP), para fortalecer a capacidade de avaliação de políticas públicas da Secretaria de Monitoramento e Avaliação de Políticas Públicas e Assuntos Econômicos (SMA/MPO) e do Conselho de Monitoramento e Avaliação de Políticas Públicas (CMAP) para o ciclo 2025, identificados e caracterizados conforme as especificações técnicas e estimativas de preço constantes no Plano de Trabalho,
+
+Considerando o disposto no Decreto nº. 10.426, de 16 de julho de 2020, que dispõe sobre as normas relativas aos termos de execução descentralizada, a presente Proposta obteve preliminarmente, parecer técnico de mérito favorável, com respectivos de acordo e homologação em 06/12/2024, para a descentralização de créditos orçamentários mediante termo de execução descentralizada.
+
+O acompanhamento da execução deste projeto se dará através monitoramento semestral da execução orçamentário-financeira de projetos prioritários e suas metas físicas, conforme plano de trabalho.
+
+A presente proposta será devidamente provisionada com recursos de serviço/custeio na funcional programática 21FK - Aprimoramento de Planejamento Nacional, Orçamento Federal, Avaliação de Políticas Públicas e de Revisão de Gastos e de Articulação Internacional com o valor total de R$ 235.200,00 (duzentos e trinta e cinco mil e duzentos reais), com previsão de vigência de 12 meses. As descentralizações de créditos serão realizadas conforme a certificação da disponibilidade orçamentária, nos termos do art. 11, inciso III, do Decreto nº 10.426/2020, considerando a(s) meta(s) e etapa(s) descrita(s) no cronograma físico plano de ação:
+
+ 
+
+O Projeto apresentado pelo IPEA intitulado: Construção de uma metodologia de avaliação padronizada de políticas públicas (MAPP).
+
+Os produtos previstos na celebração incluem, conforme a(s) meta(s) e etapa(s) descrita(s) no plano de ação cadastrado no Módulo de Termo de Execução Descentralizada no Transferegov:
+
+a) Meta 1 - Desenvolver versão inicial de itens e estrutura de pontuação para escalabilidade da MAPP, totalizando R$ 0,00 (zero real).
+
+- Etapa 1.1 - Revisar os cerca de 120 itens da MAPP
+
+- Etapa 1.2 - Consolidar formulário eletrônico revisado para preenchimento da MAPP
+
+- Etapa 1.3 - Revisar, de maneira crítica, a estrutura de pontuação da MAPP
+
+- Etapa 1.4 - Consolidar código em R para leitura e pontuação das respostas da MAPP
+
+b) Meta 2 - Desenvolver Glossário, FAQ, Guia de Uso e apresentações para orientar aplicadores da MAPP, totalizando R$ 0,00 (zero real).
+
+- Etapa 2.1 - Desenvolver Glossário
+
+- Etapa 2.2 - Desenvolver FAQ
+
+- Etapa 2.3 - Desenvolver Guia de Uso da MAPP
+
+c) Meta 3 - Constituir equipe treinada de 10 aplicadores da MAPP, totalizando R$ 33.600,00 (trinta e três mil e seiscentos reais).
+
+- Etapa 3.1 - Definir perfil adequado de aplicadores para a MAPP
+
+- Etapa 3.2 - Selecionar e contratar aplicadores da MAPP
+
+- Etapa 3.3 - Treinar aplicadores contratados
+
+c) Meta 4 - Aplicar a MAPP em larga escala, totalizando R$ 201.600,00 (duzentos e um mil e seiscentos reais).
+
+- Etapa 4.1 - Identificar conjunto de políticas 120 em que a MAPP será aplicada
+
+- Etapa 4.2 - Realizar pesquisa inicial de normativos, relatórios de governo e literatura acadêmica com evidências a respeito do funcionamento e resultados das políticas selecionadas
+
+- Etapa 4.3 - Realizar 240 aplicações da MAPP dentro desse conjunto selecionado de políticas
+
+- Etapa 4.4 - Buscar validação das aplicações junto aos ministérios gestores das políticas
+
+- Etapa 4.5 - Consolidar base de dados com resultados validados das aplicações da MAPP
+
+c) Meta 5 - Divulgar versão final da MAPP, após aprendizado por meio da aplicação em larga escala, totalizando R$ 0,00 (zero real).
+
+- Etapa 5.1 - Desenvolver e aplicar análise quantitativa de consistência dos itens
+
+- Etapa 5.2 - Revisar formulário eletrônico para preenchimento dos itens da MAPP
+
+- Etapa 5.3 - Desenvolver e aplicar análise quantitativa para consolidar de estrutura de pontuação da MAPP
+
+- Etapa 5.4 - Revisar código em R para leitura e pontuação das respostas da MAPP
+
+- Etapa 5.5 - Aplicar estrutura final de pontuação da MAPP na base de dados das aplicações
+
+- Etapa 5.6 - Elaborar texto para discussão, nota técnica ou relatório de desenvolvimento (RELATÓRIO) que consolide a trajetória de desenvolvimento da MAPP, incluindo motivações, justificativas técnicas para estrutura proposta, resultados preliminares obtidos (sem identificação individual de políticas avaliadas) e reflexões sobre o uso adequado da MAPP dentro do Sistema de Monitoramento e Avaliação do Governo Federal
+
+- Etapa 5.7 - Divulgar em site do MPO e do IPEA o RELATÓRIO e demais materiais (FAQ, Guia de Uso, formulário eletrônico e código em R) para uso da MAPP para uso da MAPP pelos ministérios finalísticos.
+
+ANÁLISE TÉCNICO ECONÔMICO
+Este parecer técnico-econômico, em conformidade com as normas vigentes, avalia somente as solicitações constantes no projeto em tela.
+
+Diante das Declarações de Compatibilidade de Custos e de Custos indiretos apresentadas, a presente proposta de projeto, inserida pelo IPEA módulo TED do Transferegov e anexada a este NUP (SEI 03101.002979/2024-96), contempla as exigências estabelecidas no art. 8º, §§ 2º e 3º, e no art. 11, inciso IV, do Decreto nº 10.426/2020.
+
+Do ponto de vista técnico-econômico, não há nenhuma objeção à aprovação do projeto. Ademais, ressalta-se que o gestor da cooperação a ser celebrada deverá zelar pelos gastos adequados, otimizando os recursos públicos e dando visibilidade à utilização dos recursos financeiros, respeitadas as normas estabelecidas para as contratações realizadas pela administração pública.
+
+Nestes termos, sob o ponto de vista exclusivamente técnico-econômico, restrito às informações e valores apresentados na aba Plano de Aplicação Detalhado, esta área técnica manifesta-se FAVORÁVEL quanto à aprovação dos itens.",41546,2024-12-06T17:22:51.990869
+4713,6279,TECNICA_FINANCEIRA,APROVADO,Plano de ação aprovado conforme Parecer Técnico nº 7/2025-CGFAP/SAPS/MS.,51599,2025-10-10T15:17:44.983127
+4713,6280,MERITO,APROVADO,Plano de Ação aprovado conforme PARECER DE MÉRITO Nº 276/2025-CGFAP/SAPS/MS em anexo. ,51731,2025-10-10T15:22:59.323889
+4713,6340,TECNICA_FINANCEIRA,APROVADO,Plano de Ação aprovado como demonstra parecer em anexo: PARECER TÉCNICO Nº 9/2025-CGFAP/SAPS/MS e PARECER DE MÉRITO Nº 278/2025-CGFAP/SAPS/MS,52022,2025-10-14T17:59:56.527808
+4713,6339,MERITO,APROVADO,Plano de Ação Aprovado como consta no PARECER DE MÉRITO Nº 278/2025-CGFAP/SAPS/MS e PARECER TÉCNICO Nº 9/2025-CGFAP/SAPS/MS anexos a este processo,52022,2025-10-14T17:50:22.034787
+4713,6778,TECNICA_FINANCEIRA,APROVADO,"Trata-se de Despacho para Retificação do PARECER TÉCNICO Nº 9/2025-CGFAP/SAPS/MS e PARECER DE MÉRITO Nº 278/2025-CGFAP/SAPS/MS, plano de ação aprovado como demonstrado nos pareceres e despacho em anexo.",54535,2025-11-24T11:59:04.210216
+4713,6774,MERITO,APROVADO,"Trata-se de Despacho para Retificação do PARECER TÉCNICO Nº 9/2025-CGFAP/SAPS/MS e PARECER DE MÉRITO Nº 278/2025-CGFAP/SAPS/MS, plano de ação aprovado como demonstrado nos pareceres e despacho em anexo.",54535,2025-11-24T09:55:57.004038
+4491,6081,TECNICA_FINANCEIRA,APROVADO,"Diante dos registros efetuados, e considerando o interesse mútuo entre as partes, esta área técnica manifesta-se FAVORÁVEL À APROVAÇÃO da proposta de celebração do Termo de Execução Descentralizada e do respectivo plano de trabalho.
+",49843,2025-09-08T21:34:55.705507
+4260,6058,TECNICA_FINANCEIRA,APROVADO,"Aprovado conforme Parecer n° 7/2025/CGAT/SE/SG/PR, em anexo.",49659,2025-09-04T09:51:02.40942
+2245,3377,TECNICA_FINANCEIRA,APROVADO,O parecer encontra-se em anexo,26293,2023-12-22T11:14:45.205865
+2522,3593,TECNICA_FINANCEIRA,APROVADO,"O plano apresentado está alinhado às competências do Instituto de Pesquisa Econômica Aplicada - IPEA; (ii) o plano de trabalho contém os elementos necessários tal como elencados no artigo 8º do Decreto 10.426/2020; (iii) há compatibilidade do objeto do projeto com a missão institucional dos órgãos envolvidos; 
+Dessa forma, este parecer é FAVORÁVEL à aprovação do Plano de Trabalho do termo de execução descentralizada - TED entre IPEA e a Universidade de Brasília.
+",28374,2024-01-25T16:35:18.243218

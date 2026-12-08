@@ -1,0 +1,414 @@
+﻿id_etapa,id_meta,nr_numero_etapa,tx_nome_etapa,tx_descricao_etapa,nr_quantidade_etapa,vl_valor_unitario_etapa,dt_inicio_vigencia_etapa,dt_fim_vigencia_etapa,unidade_medida_etapa
+29378,14095,1,Estudo 2.1,Estudo - Criação e fechamento de empresas no Brasil e sues impactos sobre a produtividade.,1,86910.59,2024-06-01,2025-12-31,UNIDADE
+29379,14095,2,Estudo 2.2,Estudo - Missalocation na economia brasileira: causas e consequências.,1,86910.59,2024-06-01,2025-12-31,UNIDADE
+30073,14095,3,Estudo 2.3,Estudo - Custos de insumos e de energia na indústria brasileira.,1,86910.59,2024-06-01,2025-12-31,UNIDADE
+30074,14095,4,Estudo 2.4,Estudo - Complexidade tributária e custos de compliance.,1,86910.58,2024-06-01,2025-12-31,UNIDADE
+29361,14094,1,Estudo 1.1,Estudo - Análise institucional: estudo descritivo dos aspectos formais das emendas parlamentares.,1,86910.59,2024-06-01,2024-12-31,UNIDADE
+29365,14094,5,Estudo 1.5,Estudo - Análise de perfil: estudo quantitativo descritivos do perfil dos gastos públicos derivados de emendas parlamentares em programas de geração de emprego e renda.,1,86910.59,2024-06-01,2024-12-31,UNIDADE
+29362,14094,2,Estudo 1.2,Estudo - Mapeamento do estado da arte: revisão dos estudos sobre gastos públicos derivados de emendas parlamentares no Brasil.,1,86910.59,2024-06-01,2025-12-31,UNIDADE
+29363,14094,3,Estudo 1.3,Estudo - Análise de perfil: estudo quantitativo descritivos do perfil dos gastos públicos derivados de emendas parlamentares em políticas de saúde.,1,86910.59,2024-06-01,2024-12-31,UNIDADE
+29364,14094,4,Estudo 1.4,Estudo - Análise de perfil: estudo quantitativo descritivos do perfil dos gastos públicos derivados de emendas parlamentares em políticas de educação.,1,86910.59,2024-06-01,2024-12-31,UNIDADE
+29366,14094,6,Estudo 1.6,Estudo - Análise de impacto: estudo do impacto dos gastos públicos derivados de emendas parlamentares em políticas de saúde.,1,86910.59,2024-06-01,2025-12-31,UNIDADE
+29367,14094,7,Estudo 1.7,Estudo - Análise de impacto: estudos do impacto dos gastos públicos derivados de emendas parlamentares de educação.,1,86910.59,2024-06-01,2025-12-31,UNIDADE
+29368,14094,8,Estudo 1.8,Estudo - Análise de impacto: estudos do impacto dos gastos públicos derivados de emendas parlamentares em programas de geração de emprego e renda.,1,86910.59,2024-06-01,2025-12-31,UNIDADE
+29369,14094,9,Estudo 1.9,Estudo - Proposição de diretrizes: documento para subsidiar eventual revisão do processo de alocação de recursos via emendas parlamentares.,1,86910.59,2024-06-01,2025-12-31,UNIDADE
+30082,14403,1,Estudo 3.1,Estudo - Avaliação de qualidade regulatória e mensuração de custos regulatórios: análise internacional comparada.,1,86910.58,2024-06-01,2025-12-31,UNIDADE
+30083,14403,2,Estudo 3.2,Estudo - Experiências de regulação contratual flexível (smart regulation),1,86910.58,2024-06-01,2025-12-31,UNIDADE
+30084,14403,3,Estudo 3.3,"Estudo - Regulação da concorrência, inovação e competitividade.",1,86910.58,2024-06-01,2025-12-31,UNIDADE
+30085,14403,4,Estudo 3.4,Estudo - Riscos climáticos e regulação prudencial.,1,86910.58,2024-06-01,2025-12-31,UNIDADE
+30086,14404,1,Livro 4.1,"Livro ""Ambiente de negócios"".",1,0.01,2026-01-01,2026-05-29,UNIDADE
+30087,14404,2,Livro 4.2,"Livro ""Emendas Parlamentares"".",1,0.01,2026-01-01,2026-05-29,UNIDADE
+40415,18232,1,1 -Apresentação de resultados,"Apresentação de resultados, inclusive preliminares e/ou intermediários, em reunião ou outro tipo de evento organizado pela SNCF/MDS, com ou sem participantes externos; ou, havendo o interesse recíproco da SNCF e do Ipea, em eventos organizados por outras instituições.",8,1934.21,2024-12-06,2026-12-06,UNIDADE
+40416,18232,2,2 - Relatório de pesquisa ,Relatório de pesquisa contendo revisão da bibliografia de avaliações do impacto de políticas públicas e seus programas e ações em indicadores relacionados à dimensão social do cuidado.,1,105487.2,2024-12-06,2026-03-07,UNIDADE
+40417,18232,3,3 - Relatório de pesquisa,Relatório de pesquisa contendo: mapeamento e identificação dos principais programas e ações do Plano Nacional de Cuidados; análise da viabilidade da execução de avaliações com métodos adequados e rigorosos destes programas e ações; análise das lacunas de informação para a realização de avaliações destes; propostas para o aperfeiçoamento das fontes de dados para possibilitar as avaliações ou planos para a realização das avaliações possíveis.,1,105487.2,2024-12-06,2026-03-07,UNIDADE
+40418,18232,4,4 - Texto para Discussão,"Texto para Discussão do Ipea (em publicação preliminar) resumindo os relatórios de pesquisa para disseminação do conhecimento, com ênfase nas sugestões para aperfeiçoar as fontes de dados para possibilitar avaliações dos programas e ações do Plano Nacional de Cuidados ou descrições gerais dos planos para avaliação dos programas e ações que a permitem.",1,126584.57,2026-03-08,2026-12-06,UNIDADE
+40369,18214,1,1- Apresentação de resultados,"Apresentação de resultados, inclusive preliminares e/ou intermediários, em reunião ou outro tipo de evento organizado pela SNCF/MDS, com ou sem participantes externos; ou, havendo o interesse recíproco da SNCF e do Ipea, em eventos organizados por outras instituições.",8,466.44,2024-12-06,2026-12-06,UNIDADE
+40370,18214,2,2- Relatório de pesquisa,Relatório de pesquisa contendo revisão da bibliografia sobre o cuidado na rua e a destituição do poder familiar com ênfase no direito de cuidar.,1,68566.68,2024-12-06,2025-09-05,UNIDADE
+40371,18214,3,3- Questionário semiestruturado,"Questionário semiestruturado para famílias em situação de rua e serviços pertinentes (saúde, educação, socioassistencial, defensoria) e seleção de municípios para a pesquisa sobre o direito de cuidar.",1,22855.56,2025-09-06,2025-12-06,UNIDADE
+40372,18214,4,4- Levantamento de dados,Levantamento de dados com aplicação do questionário semi-estruturado em 5 municípios selecionados.,1,76963.29,2025-12-07,2026-02-05,UNIDADE
+40373,18214,5,5 - Relatório de pesquisa,Relatório de pesquisa contendo os resultados do levantamento de dados.,1,30474.08,2026-02-06,2026-06-07,UNIDADE
+40374,18214,6,6- Texto para Discussão do Ipea,"Texto para Discussão do Ipea (em publicação preliminar), incorporando as sugestões da SNCF/MDS e de especialistas, com os resultados completos e a descrição do método e do levantamento de dados da pesquisa sobre o direito de cuidar.",1,45711.12,2026-06-08,2026-12-06,UNIDADE
+40408,18229,5,5 - Seminário em Brasília,Seminário em Brasília para a apresentação e discussão dos resultados da pesquisa.,1,28971.38,2026-06-07,2026-06-07,UNIDADE
+40407,18229,4,4- Relatório final de pesquisa,"Relatório final de pesquisa sobre a política de atendimento em serviços de acolhimento de Instituições de Acolhimento de crianças, adolescentes, idosos e pessoas com deficiência, integrando a revisão e análise do reordenamento jurídico e das normas de funcionamento à análise quantitativa do banco de dados consolidado.",1,100212.84,2025-12-07,2026-06-07,UNIDADE
+40404,18229,1,1- Apresentação de resultados,"Apresentação de resultados, inclusive preliminares e/ou intermediários, em reunião ou outro tipo de evento organizado pela SNCF/MDS, com ou sem participantes externos; ou, havendo o interesse recíproco da SNCF e do Ipea, em eventos organizados por outras instituições.",8,4843.69,2024-12-06,2026-12-06,UNIDADE
+40405,18229,2,2- Relatório de pesquisa,"Relatório de pesquisa contendo revisão e análise da legislação sobre o reordenamento das Instituições de Acolhimento de crianças, adolescentes, idosos e pessoas com deficiência, com ênfase nos parâmetros de funcionamento.",1,100212.84,2024-12-06,2025-12-06,UNIDADE
+40406,18229,3,3 - Banco de dados,"Banco de dados consolidado sobre os serviços das Instituições de Acolhimento de crianças, adolescentes, idosos e pessoas com deficiência, construído a partir do Censo SUAS, abrangendo as dimensões: cobertura dos serviços; distribuição regional; modalidades de acolhimento; capacidade de atendimento; nível de lotação; características do ambiente físico; características dos cuidadores (recursos humanos).",1,100212.84,2024-12-06,2025-12-06,UNIDADE
+40409,18230,1,1 - Apresentação de resultados,"Apresentação de resultados, inclusive preliminares e/ou intermediários, em reunião ou outro tipo de evento organizado pela SNCF/MDS, com ou sem participantes externos; ou, havendo o interesse recíproco da SNCF e do Ipea, em eventos organizados por outras instituições.",8,897,2024-12-06,2026-12-06,UNIDADE
+40410,18230,2,2 - Texto para Discussão,"Texto para Discussão do Ipea (em publicação preliminar) sobre a oferta de benefícios monetários e não monetários (serviços e bens) relacionados à Política Nacional de Cuidados pelo governo federal nas áreas de saúde, assistência social e previdência social.",1,87906,2024-12-06,2025-12-06,UNIDADE
+40411,18230,3,3 - Relatório de pesquisa,Relatório de pesquisa contendo: mapeamento de fontes de de dados; proposta de novos indicadores relacionados à Política Nacional de Cuidados para o Beneficiômetro da Seguridade Social do Ipea; análise das lacunas de informação para a construção de indicadores relativos ao tema cuidados.,1,175812,2024-12-06,2026-06-06,UNIDADE
+40412,18230,4,4 - Atualização do Beneficiômetro da Seguridade Social,Atualização do Beneficiômetro da Seguridade Social do Ipea com novos indicadores relacionados à Política Nacional de Cuidados e conteúdo descritivo dos mesmos.,1,87906,2026-06-07,2026-12-06,UNIDADE
+40413,18230,5,5 - Seminário em Brasília,Seminário em Brasília sobre o uso do Beneficiômetro da Seguridade Social no monitoramento da Política Nacional de Cuidados.,1,46140.88,2026-06-07,2026-12-06,UNIDADE
+40365,18213,1,1- Apresentação de resultados.,"Apresentação de resultados, inclusive preliminares e/ou intermediários, em reunião ou outro tipo de evento organizado pela SNCF/MDS, com ou sem participantes externos; ou, havendo o interesse recíproco da SNCF e do Ipea, em eventos organizados por outras instituições.",8,3504.17,2024-12-06,2026-12-06,UNIDADE
+40366,18213,2,2- Relatório de pesquisa.,"Relatório de pesquisa contendo revisão da bibliografia sobre o uso do tempo no Brasil, com ênfase na metodologia das pesquisas qualitativas e quantitativas",1,159329.63,2024-12-06,2026-03-07,UNIDADE
+40367,18213,3,3- Relatório de pesquisa,"Relatório de pesquisa para ser validado em reunião com a SNCF/MDS e especialistas contendo versão preliminar de Texto para Discussão com recomendações para a coleta de dados sobre o uso do tempo e instrumentos de referência para pesquisas, como componentes para manuais de treinamento, para questionários e roteiros de observação.",1,159329.63,2024-12-06,2026-03-07,UNIDADE
+40368,18213,4,4 - Texto para Discussão,"Texto para Discussão do Ipea (em publicação preliminar), incorporando as sugestões da SNCF/MDS e de especialistas, com recomendações para a coleta de dados sobre o uso do tempo e instrumentos de referência para pesquisas, como componentes para manuais de treinamento, para questionários e roteiros de observação.",1,68566.68,2026-03-08,2026-12-06,UNIDADE
+29026,13974,1,Etapa 1.1,Avaliação das projeções e cenários já realizadas e elaboração de nova metodologia,2,21580,2024-06-07,2024-07-31,UNIDADE
+29027,13974,2,Etapa 1.2,Atualização das projeções e cenários para o horizonte 2024-2040,2,93531.25,2024-08-01,2025-05-31,UNIDADE
+29028,13974,3,Etapa 1.3,Disponibilização à SNH das planilhas de cálculo das projeções e cenários,2,93531.25,2024-08-01,2025-05-31,UNIDADE
+29046,13980,1,Etapa 4.1,"Organização de banco de dados já disponíveis (Ministério das Cidades, Caixa, MDS, Fontes de finaciamento, IBGE, Bacen)",3,89440,2024-06-07,2025-05-31,UNIDADE
+29047,13980,2,Etapa 4.2,"Consolidação e revisão dos dados constantes no formulario PLHIS, mantidos pelo Ministério das Cidades ",1,48360,2024-06-07,2025-05-31,UNIDADE
+29048,13980,3,Etapa 4.3,"Elaboração de proposta para o monitoramento dos programas habitacionais do governo
+federal inseridos no Planhab",1,157285,2024-06-07,2025-11-30,UNIDADE
+29043,13979,4,Etapa 3.2,"Elaboração de texto técnico referencial de apoio, Parte 1: diagnóstico, linhas
+programáticas e estratégias do Planhab 2040",1,79820,2024-11-01,2024-12-31,UNIDADE
+29044,13979,5,Etapa 3.3,Elaboração de indicadores do Modelo Lógico Planhab,1,90465,2025-01-01,2025-02-28,UNIDADE
+29045,13979,6,Etapa 3.4,"Elaboração de Texto Técnico Referencial de Apoio, parte II: Projeções, indicadores e
+Metas para o Planhab 2040",1,101010,2025-03-01,2025-05-31,UNIDADE
+29040,13979,1,Etapa 3.1.1,"Realização de Oficinas para Elaboração do Modelo Lógico do Plano Nacional de
+Habitação 2024-2040. (1)",1,31113.33,2024-09-01,2024-10-31,UNIDADE
+29041,13979,2,Etapa 3.1.2,"Realização de Oficinas para Elaboração do Modelo Lógico do Plano Nacional de
+Habitação 2024-2040. (2)",1,31113.33,2024-09-01,2024-10-31,UNIDADE
+29042,13979,3,Etapa 3.1.3,"Realização de Oficinas para Elaboração do Modelo Lógico do Plano Nacional de
+Habitação 2024-2040. (3)",1,31113.34,2024-09-01,2024-10-31,UNIDADE
+29049,13981,1,Etapa 5.1,"Processo participativo online, alimentação da página web do Planhab, organização e
+gestão do TED",1,104780,2024-11-01,2025-11-30,UNIDADE
+29050,13981,2,Etapa 5.2,"Consolidação do Texto Técnico Referencial de Apoio (partes 1 e 2) e publicação (livro)
+Planhab 2040",1,108160,2025-08-01,2025-11-30,UNIDADE
+29039,13978,4,Etapa 2.4,"Coleta e organização da documentação das linhas programáticas do Ministério das
+Cidades e mapeamento das fontes de recursos",1,36270,2024-06-07,2024-08-31,UNIDADE
+29036,13978,1,Etapa 2.1,"Síntese dos estudos e fóruns já realizados para revisão do Planhab, em seus 5 eixos
+temáticos",5,24258,2024-06-07,2024-08-31,UNIDADE
+29037,13978,2,Etapa 2.2,"Realização de Encontros Regionais: contextualização dos problemas habitacionais para
+cada região do país",5,42475.8,2024-06-07,2024-10-31,UNIDADE
+29038,13978,3,Etapa 2.3,"Elaboração de estudo sobre o estado atual dos programas de locação social, e pagamentos
+de ‘vouchers’ de “aluguél social”, por estados e municípios",2,64740,2024-06-07,2025-05-31,UNIDADE
+31147,14775,1,Produto 2.1,"Proposta preliminar de ações prioritárias para Plano de Governança Ambiental, considerando-se discussão com atores-chave",1,55000,2025-08-10,2025-10-31,UNIDADE
+33622,14775,2,Produto 2.2,"Consolidação dos principais achados, análises e conclusões da pesquisa: diagnóstico e propostas para Plano de Governança Ambiental para fortalecimento do Sisnama",1,55000,2025-11-01,2026-01-31,UNIDADE
+31145,14774,1,Produto 1.1,Levantamento de literatura sobre o Sisnama,1,55000,2024-08-12,2024-10-30,UNIDADE
+31146,14774,2,Produto 1.2,Entrevistas com atores-chave e pesquisa baseada em questionários (survey) aplicados a gestores das diversas instâncias do Sisnama,1,109560,2024-11-01,2025-04-30,UNIDADE
+33621,14774,3,Produto 1.3,Diagnóstico atual do Sisnama,1,55000,2025-05-01,2025-07-31,UNIDADE
+24876,12052,1,Relatório,Relatório final das matrículas processadas.,1,76250,2024-02-05,2024-02-29,UNIDADE
+24878,12054,1,Relatório,"Relatório de conclusão do PRIMEIRO
+trimestre, atestadas por meio de boletim
+escolar com comprovação de presença e
+aproveitamento dos servidores.",1,76250,2024-04-16,2024-07-15,UNIDADE
+24877,12053,1,Relatório,Relatório final presença dos matriculados.,1,76250,2024-03-01,2024-03-30,UNIDADE
+24879,12055,1,Relatório,"Relatório de conclusão do SEGUNDO
+trimestre, atestadas por meio de boletim
+escolar com comprovação de presença e
+aproveitamento dos servidores.",1,76250,2024-08-16,2024-11-15,UNIDADE
+24880,12056,1,Relatório ,"Relatório de conclusão do TERCEIRO
+trimestre, atestadas por meio de boletim
+escolar com comprovação de presença e
+aproveitamento dos servidores.",1,76250,2025-01-16,2025-04-15,UNIDADE
+24881,12057,1,Relatório ,"Relatório de conclusão do QUARTO
+trimestre, atestadas por meio de boletim
+escolar com comprovação de presença e
+aproveitamento dos servidores.
+",1,76250,2025-04-16,2025-07-15,UNIDADE
+24882,12058,1,Relatório ,"Relatório de conclusão do QUINTO
+trimestre, atestadas por meio de boletim
+escolar com comprovação de presença e
+aproveitamento dos servidores.",1,76250,2025-08-16,2025-12-15,UNIDADE
+24883,12059,1,Relatório,"Relatório de conclusão do SEXTO trimestre, atestadas por meio de relatório de aproveitamento dos servidores.",1,76250,2026-01-16,2026-04-15,UNIDADE
+31328,14811,1,Guias de orientação,Análise de práticas atuais de conselhos e conferências,3,64600,2025-01-01,2025-12-31,UNIDADE
+31330,14813,1,Guia sobre função de ASPAD,"Balanço da experiência em torno das Assessorias de Participação Social e Diversidade, apontando limitações, entraves, potencialidades e boas práticas",1,188430,2025-01-01,2026-12-31,UNIDADE
+31326,14809,1,Banco de dados,Atualização de banco de dados sobre colegiados nacionais,1,76320,2024-07-01,2024-12-31,UNIDADE
+31327,14810,1,Relatos sobre conferências,Atualização de acervo sobre conferências nacionais,1,95670,2024-07-01,2026-06-30,UNIDADE
+31329,14812,1,Propostas,Desenho de metodologias de monitoramento e avaliação,2,69790,2025-07-01,2026-06-30,UNIDADE
+29527,14153,1,Etapa 3.2,"Relatório de pesquisa - Estudo sobre conceitos da economia popular e solidária e suas interfaces com as “novas economias”: caracterização das diferentes perspectivas, com identificação de convergências e divergências.",1,32240,2024-06-07,2026-06-06,UNIDADE
+29526,14153,1,Etapa 3.1,"Relatório de pesquisa - Estudo sobre as experiências de cooperativismo de plataforma no Brasil, analisando-as em comparação com o cenário internacional e mapeando seus principais atores, entidades, instituições e órgãos públicos.",1,32240,2024-06-07,2026-06-06,UNIDADE
+29528,14153,3,Etapa 3.3,"Relatório de pesquisa - Estudo de sistematização das experiências de apoio e fomento ao empreendedorismo e associativismo no âmbito do Bloco de Fomento do Fundo de Amparo ao Trabalhador, identificando os pontos de contato com a economia solidária.",1,32240,2024-06-07,2026-06-06,UNIDADE
+29537,14156,1,Etapa 6.1,Base de dados - Apoio à implementação da base de dados da RAIS em Sistema Gerenciador de Bancos de Dados Relacionais para consulta com Standard Query Language (SQL).,1,81120,2024-06-07,2026-06-06,UNIDADE
+29539,14156,2,Etapa 6.2,"Base de dados - Montagem da base de dados RAIS 50 anos, empregando dados já extraídos e disponibilizados para o IPEA.",1,81120,2024-06-07,2026-06-06,UNIDADE
+29502,14149,1,Etapa 1.2 ,Planilha - Análise trimestral de conjuntura do mercado de trabalho no Brasil - produção de planilhas com indicadores trimestrais de mercado de trabalho no Brasil a partir da PNAD Contínua,8,10080,2024-06-07,2026-06-06,UNIDADE
+29501,14149,2,Etapa 1.1 ,"Boletim publicado - Edições 77 a 80 do boletim “Mercado de Trabalho: conjuntura e análise”, publicação semestral com análise de conjuntura do mercado de trabalho incluindo no mínimo 6 (seis) textos por edição dedicados a temas específicos como: características do mercado de trabalho; estatísticas de emprego; políticas de trabalho e renda; agricultura familiar e desenvolvimento rural; e economia solidária.",4,40560,2024-06-07,2026-06-06,UNIDADE
+29517,14149,3,Etapa 1.3,Nota técnica - Análise trimestral de conjuntura do mercado de trabalho no Brasil - produção de notas técnicas trimestrais de acompanhamento e análise dos principais indicadores do mercado de trabalho brasileiro partir da PNAD Contínua,8,12090,2024-06-07,2026-06-06,UNIDADE
+29518,14149,4,Etapa 1.4,"Capítulo - Capítulo de acompanhamento e análise das políticas de trabalho e renda no Brasil para o boletim ""Políticas Sociais: Acompanhamento e Análise"", publicação anual dedicada ao conjunto da política social.",2,48360,2024-06-07,2026-06-06,UNIDADE
+29519,14149,5,Etapa 1.5,Apresentação em seminário - Apresentação em seminário para a Rede de Observatórios do Trabalho visando à disseminação de informações sobre mercado de trabalho e políticas de trabalho e renda produzidas pelo Ipea,8,15960,2024-06-07,2026-06-06,UNIDADE
+29520,14152,1,Etapa 2.1,"Estudo com propostas de aperfeiçoamento de benefícios sociais via o Sistema Público de Emprego, Trabalho e Renda",1,32240,2024-06-07,2026-06-06,UNIDADE
+29540,14152,2,Etapa 2.4,"Relatório de pesquisa - Estudo com utilização de modelos de equilíbrio-geral para estimação do impacto potencial das políticas de crédito com recursos do Fundo de Amparo ao Trabalhador.
+",1,32240,2024-06-07,2026-06-06,UNIDADE
+29541,14152,3,Etapa 2.5,Relatório de pesquisa - Estudo dos impactos socioeconômicos dos programas de microcrédito no Brasil.,1,32240,2024-06-07,2026-06-06,UNIDADE
+29521,14152,4,Etapa 2.2,Relatório de pesquisa - Estudo sobre o potencial do Fundo de Garantia do Tempo de Serviço para o financiamento de programas sociais,1,32240,2024-06-07,2026-06-06,UNIDADE
+29522,14152,5,Etapa 2.3,Nota técnica - Estudo do desempenho da rede SINE considerando os dados disponíveis sobre intermediação e comparando os indicadores de avaliação e modelo de custo de unidade de atendimento da rede SINE conforme porte e serviços ofertados.,1,32240,2024-06-07,2026-06-06,UNIDADE
+29542,14152,6,Etapa 2.6,Relatório de pesquisa - Estudo com atualização das estimativas da parcela da renda despendida em impostos pelos trabalhadores com remuneração próxima ao salário mínimo.,1,32240,2024-06-07,2026-06-06,UNIDADE
+29529,14154,1,Etapa 4.1,Relatório de pesquisa - Estudo sobre a caracterização e a evolução da estrutura ocupacional no Brasil nas duas últimas décadas - 2002 a 2022.,1,12420,2024-06-07,2026-06-06,UNIDADE
+29530,14154,2,Etapa 4.2,"Relatório de pesquisa - Estudo sobre a desigualdade de oportunidades no mercado de trabalho brasileiro em suas múltiplas dimensões (gênero, raça, geração, capacidades etc.) com base em dados domiciliares e em registros administrativos, incluindo análise de consistência das declarações de raça/etnia nas bases de dados derivadas do eSocial (RAIS e CAGED).",1,12420,2024-06-07,2026-06-06,UNIDADE
+29531,14154,3,Etapa 4.3,Nota técnica - Estudo sobre políticas e programas governamentais de promoção da igualdade de oportunidades e combate à discriminação e à vulnerabilidade de grupos sociais específicos no mercado de trabalho brasileiro,1,12420,2024-06-07,2026-06-06,UNIDADE
+29533,14154,5,Etapa 4.5,"Relatório de pesquisa - Estudo sobre a evolução, perfil e grau de proteção social, trabalhista e previdenciária dos trabalhadores com contrato intermitente no Brasil desde a introdução dessa modalidade contratual pela Reforma Trabalhista (Lei nº 13.467/2017).",1,12420,2024-06-07,2026-06-06,UNIDADE
+29532,14154,4,Etapa 4.4,Relatório de pesquisa - Estudo delineador do perfil e do grau de proteção social dos trabalhadores por plataforma no Brasil.,1,12420,2024-06-07,2026-06-06,UNIDADE
+29534,14155,1,Etapa 5.1,Relatório de pesquisa - Estudo sobre o marco conceitual da informalidade e sua validade analítica no mercado de trabalho contemporâneo,1,12420,2024-06-07,2026-06-06,UNIDADE
+29535,14155,2,Etapa 5.2 ,Relatório de pesquisa - Estudo sobre a resiliência da taxa de informalidade em contexto de redução do desemprego.,1,12420,2024-06-07,2026-06-06,UNIDADE
+29536,14155,3,Etapa 5.3,Relatório de pesquisa - Estudo sobre a demanda de qualificação dos trabalhadores brasileiros com base no Quadro Brasileiro de Qualificações.,1,12420,2024-06-07,2026-06-06,UNIDADE
+970,502,5,Relatório com avaliação final e sugestões de aprimoramento do programa,"Sistematização dos resultados obtidos pelos produtos anteriores 
+Elaboração de relatório final 
+",1,348360,2023-04-28,2024-10-28,UNIDADE
+993,502,2,Análise do desenho e da implementação das PDP em relação à sua capacidade de alcançar os objetivos propostos,"Revisão da literatura 
+Análise de documentos do programa 
+Análise das ações realizadas pelo programa ao longo dos últimos anos, a partir de informações provenientes do Ministério da Saúde
+",1,348360,2023-04-28,2024-10-28,UNIDADE
+992,502,3,Levantamento e análise de indicadores e dados que possam ser utilizados para a avaliação dos impactos e resultados do programa,"Levantamento de dados e informações disponíveis 
+Tabulação, sistematização e análise dessas informações 
+",1,348360,2023-04-28,2024-10-28,UNIDADE
+991,502,4,Avaliação de impacto das PDP sobre os indicadores propostos na etapa anterior ,"Revisão da literatura sobre avaliação de impacto 
+Estimação de modelos metodologicamente adequados para a análise de impacto 
+Entrevistas com o público-alvo do programa no Brasil, a fim de qualificar os resultados obtidos
+",1,348360,2023-04-28,2024-10-28,UNIDADE
+994,502,1,"Avaliação do diagnóstico do programa e de seus objetivos, à luz da experiência internacional ","Revisão da literatura 
+Entrevistas (online e presenciais) com instituições responsáveis por políticas públicas na saúde no Brasil e em países selecionados 
+",1,348360,2023-04-28,2024-10-28,UNIDADE
+986,501,5,Aplicação da metodologia/critérios levantados na etapa anterior para o caso de Parceria para o Desenvolvimento Produtivo - PDP no Brasil ,Sistematização e tabulação de informações aplicadas a PDP. ,1,199140,2022-04-28,2023-04-28,UNIDADE
+987,501,2,Elaboração de proposta metodológica e de critérios de precificação de tecnologias em saúde no Brasil ,"Revisão de literatura 
+Levantamento e sistematização de informações e critérios relevantes 
+",1,199140,2022-04-28,2023-04-28,UNIDADE
+988,501,3,Levantamento de informações necessárias e disponíveis para a valoração de tecnologias em saúde ,"Análise de levantamento de informações 
+Coleta de dados suplementares (quando necessário) 
+",1,199140,2022-04-28,2023-04-28,UNIDADE
+989,501,4,Análise da literatura e de experiências internacionais na valoração e precificação de tecnologias em saúde e na estimação dos custos do desenvolvimento de novos produtos e das variações de preços ao longo do ciclo de vida do produto.,"Revisão da literatura sobre o tema 
+Visitas e entrevistas com instituições que fazem esse tipo de avaliação em países selecionados
+",1,199140,2022-04-28,2023-04-28,UNIDADE
+990,501,5,"Análise da formação de preços nos mercados internacionais de medicamentos e produtos de saúde, considerando o ciclo de vida dos produtos.","Revisão de literatura 
+Entrevistas (online e presenciais) com agentes econômicos e representantes de governo no Brasil e em países selecionados 
+",1,199140,2022-04-28,2023-04-28,UNIDADE
+976,503,1,Relatório com avaliação final e sugestões de aprimoramento do programa ,"Sistematização dos resultados obtidos pelos produtos anteriores 
+Elaboração de relatório final 
+",1,348360,2023-12-01,2024-10-28,UNIDADE
+995,503,2,"Avaliação de impacto do Programa sobre a competitividade do Complexo Industrial de Saúde, com base nos indicadores propostos na etapa anterior","Revisão da literatura sobre avaliação de impacto 
+Estimação de modelos metodologicamente adequados para a análise de impacto 
+Entrevistas com o público-alvo do programa no Brasil, a fim de qualificar os resultados obtidos
+",1,348360,2023-12-01,2024-10-28,UNIDADE
+996,503,3,Levantamento e análise de indicadores e dados que possam ser utilizados para a avaliação dos impactos e resultados do programa,"Levantamento de dados e informações disponíveis 
+Tabulação, sistematização e análise dessas informações 
+",1,348360,2023-12-01,2024-10-28,UNIDADE
+997,503,4,Análise do desenho e da implementação do PROCIS em relação à sua capacidade de alcançar os objetivos propostos,"Revisão da literatura 
+Análise de documentos do programa 
+Análise das ações realizadas pelo programa ao longo dos últimos anos, a partir de informações provenientes do Ministério da Saúde
+",1,348360,2023-12-01,2024-10-28,UNIDADE
+998,503,5,"Avaliação do diagnóstico do programa e de seus objetivos, à luz da experiência internacional ","Revisão da literatura 
+Entrevistas (online e presenciais) com instituições responsáveis por políticas públicas na saúde no Brasil e em países selecionados 
+",1,348360,2023-12-01,2024-10-28,UNIDADE
+2520,1223,1,Anuário 2024,"Atividades de elaboração do anuário, com base nos dados nacionais de segurança pública de 2023.",3,152334,2023-12-01,2024-11-30,UNIDADE
+2517,1220,1,Anuário 2022,Estruturação e publicação dos dados nacionais de segurança pública de 2021.,2,228500,2022-05-30,2022-11-30,UNIDADE
+2518,1221,1,Anuário 2023,Estruturação e publicação dos dados nacionais de segurança pública de 2022.,3,175666,2022-12-01,2023-11-30,UNIDADE
+30939,14692,1,Produto 1,"Objetivos associados a esta meta: realizar estudos avaliativos e prospectivos, além de teoricamente sólidos e empiricamente embasados, a respeito da estrutura e desempenho da função regulatória do Estado brasileiro. São produtos específicos desta meta: 1.1. Estudo sobre regulação e desenvolvimento socioeconômico no Brasil recente. 1.2. Estudo sobre o Estado Regulador brasileiro comparativamente, à luz da experiência latino-americana.
+1.3. Estudo sobre o aprofundamento da participação cidadã na regulação.
+1.4. Estudo sobre regulação, desigualdade e performance regulatória.
+1.5. Estudo sobre regulação, inovação e política industrial.
+1.6. Estudo sobre regulação, gênero e raça.
+1.7. Estudo sobre regulação, sustentabilidade e transição verde.
+
+Também estão previstos estudos adicionais sem custo para o projeto, quais sejam: 1.8. Estudo sobre a construção de capacidades e coordenação regulatória no Brasil (a cargo do MDIC). 1.9. Estudo sobre regulação, democracia e autoritarismo no Brasil (a cargo do Ipea). 1.10. Estudo sobre a mensuração do resultado da regulação (a cargo do Ipea). 1.11. Estudo sobre regulação baseada em evidências e evidências baseadas na regulação (a cargo do Ipea).",7,40560,2024-10-31,2025-03-31,UNIDADE
+30940,14692,2,Produto 2,"Objetivo associado a esta meta: assistência de pesquisa. Produto desta meta: assistência por pesquisador em nível de mestrado para auxílio na implementação do projeto de pesquisa e condução de ações ordinárias para o andamento do projeto, em suporte ao coordenador.",1,48359.99,2024-10-31,2025-09-30,UNIDADE
+30941,14693,1,"Produto 1
+","Objetivo associado a esta meta: dar publicidade aos estudo a respeito da estrutura e desempenho da função regulatória do Estado brasileiro. Produto desta meta: publicação, nos formatos PDF e e-book, do Livro “O Estado Regulador Brasileiro: três décadas de reformas e agencificação (1996-2026)”.",1,0.01,2024-06-28,2025-02-28,UNIDADE
+9904,5724,2,Produto 2 ,Seminário Meta 1,1,13146,2023-06-30,2023-12-31,UNIDADE
+9903,5724,1,Produto 1,Relatório Parcial Meta 1,1,20000,2023-06-30,2023-12-31,UNIDADE
+9905,5724,3,Produto 3,Relatório 1 Meta 1,1,40000,2023-06-30,2024-06-30,UNIDADE
+9906,5724,4,Produto 4,Seminário e Oficina de Capacitação Meta 1,1,14088,2023-06-30,2024-06-30,UNIDADE
+9907,5725,1,Produto 5,Seminário Meta 2,1,14088,2023-06-30,2024-06-30,UNIDADE
+9908,5725,2,Produto 6,Relatório 2,1,60000,2023-06-30,2024-06-30,UNIDADE
+9909,5725,3,Produto 7,Seminário e oficina de Capacitação de resultados,1,14088,2023-06-30,2024-06-30,UNIDADE
+20407,10207,1,Etapa 2.1,RELATÓRIO DE MAPEAMENTO das redes locais de assessoria técnica baseada nos estudos realizados pelo IPEA e nas parceriais com CAU BR,1,17462,2024-04-01,2024-04-30,UNIDADE
+20430,10207,2,Etapa 2.2,RELATÓRIO DE PESQUISA analisando a legislação e programas relativos à preservação do patrimônio cultural  ,1,32282,2024-05-01,2024-06-30,UNIDADE
+20431,10207,3,Etapa 2.3,NOTA TÉCNICA Sobre qual hipossuficiência o IPHAN deve se responsabilizar? Considerações e análises da aplicabilidade do artigo 19,1,17462,2024-06-01,2024-07-31,UNIDADE
+20434,10211,1,Etapa 5.1,RELATÓRIO FINAL DE PESQUISA e RELATORIA do Seminário realizado em conjunto por IPHAN e IPEA com vistas a avaliação final e divulgação dos resultados do trabalho realizado no âmbito deste TED,1,36248,2025-04-01,2025-12-20,UNIDADE
+20432,10209,1,Etapa 3.1,RELATÓRIO de apresentação da Estrutura Programática do Canteiro Modelo,1,47102,2024-07-01,2024-10-31,UNIDADE
+20435,10210,2,Etapa 4.2,GUIA DE PESQUISA de campo com questionário a ser aplicado nos perímetros delimitados,1,32282,2024-12-01,2025-01-31,UNIDADE
+20433,10210,1,Etapa 4.1,RELATÓRIO relativo a construção dos indicadores de avaliação com fichas técnicas,1,17462,2024-10-01,2024-11-30,UNIDADE
+20436,10210,3,Etapa 4.3,"RELATÓRIO de coordenação e avaliação de aplicação experimental de pesquisa de campo para definição de linha de base de avaliação em 02 (dois) sítios pré-definidos. A equipe de campo será composta por técnicos do IPHAN, Canteiros Modelo ou parceiros locais designados pelo IPHAN",1,32282,2025-02-01,2025-03-31,UNIDADE
+20406,10183,3,Etapa 1.3,RELATÓRIO parcial de sistematização das experiências e metodologias,1,17462,2024-02-01,2024-03-31,UNIDADE
+20272,10183,2,Etapa 1.1 ,RELATÓRIO parcial de revisão e aprimoramento da pesquisa perfil socioeconômico e levantamentos bibliográficos.,1,32282,2023-12-20,2024-02-28,UNIDADE
+20382,10183,3,Etapa 1.2,RELATORIA DE SEMINÁRIO a ser realizado em conjunto pelo IPHAN e IPEA para a troca de experiências e informações entre todos os Canteiros Modelo nas suas diversas fases de implementação,1,17462,2024-03-01,2024-03-31,UNIDADE
+14310,7664,1,Etapa 1 - Bapi - Políticas Antidiscriminatórias ,Publicação sobre o tema “Composição por Cor e Políticas Antidiscriminatórias para o Setor Público” (Edição do Boletim de Análise Político-Institucional – Bapi/Diest),12,9350,2023-11-01,2024-10-31,MÊS/MESES
+14311,7664,2,Etapa 2 - Bapi -Gestão de Pessoas ,Publicação sobre o tema “Gestão de Pessoas no Setor Público” (Edição do Bapi/Diest),12,9350,2024-11-01,2025-10-31,UNIDADE
+14312,7664,3,Etapa 3 - Bapi Desigualdades,Publicação sobre o tema “Desigualdades no Setor Público” (Edição do Bapi/Diest),12,9350,2025-11-01,2026-10-31,MÊS/MESES
+14438,7721,1,Etapa 1 - Módulo voltado à gestão e inovação de serviços públicos,Módulo voltado à gestão e inovação de serviços públicos no Catálogo das Políticas Públicas,11,5320,2023-11-01,2024-09-01,MÊS/MESES
+14439,7721,1,Etapa 2 - Estudo do potencial de transversalização do MGI ,Realização de estudo do potencial de transversalização do MGI na Administração Pública Federal,11,5320,2024-09-01,2025-08-01,MÊS/MESES
+14436,7717,1,Etapa 1 - Estudo sobre o impacto social com a implantação de governo digital,Realização de estudo sobre o impacto social com a implantação de governo digital,20,4030,2023-11-01,2025-05-01,MÊS/MESES
+14440,7717,2,Etapa 2 - Estudo sobre o impacto social com a implantação de governo digital,Realização de estudo sobre o impacto social com a implantação de governo digital,22,5320,2023-11-01,2025-09-01,MÊS/MESES
+14313,7665,1,Etapa 1- Modelo de Governança ,Modelo de Governança para compartilhamento de dados para fins de pesquisa.,4,6240,2023-11-01,2024-03-01,MÊS/MESES
+14314,7665,2,Etapa 2- Dicionário,Dicionário das bases de dados,4,6240,2024-03-01,2024-07-01,MÊS/MESES
+14315,7665,3,Etapa 3 - Indicadores,Construção e documentação de indicadores.,5,6240,2024-07-01,2024-12-01,MÊS/MESES
+14316,7665,4,Etapa 4 -Base de dados,Base de dados de pessoal sem identificação,5,6240,2024-12-01,2025-05-01,MÊS/MESES
+14421,7711,1,Estudo sobre a política de cotas,Realização de estudo sobre a política de cotas para negros na administração pública federal,5,6240,2025-05-01,2025-10-01,MÊS/MESES
+14437,7720,1,Etapa 1 - Estudos sobre transferências intergovernamentais no âmbito do federalismo brasileiro,Realização de estudo sobre transferências intergovernamentais no âmbito do federalismo brasileiro,20,4030,2024-03-01,2025-10-01,MÊS/MESES
+14434,7716,1,Etapa 2 - Disponibilização de novas informações e análises ,informações e análises sobre pessoal ocupado no setor público federal no Atlas do Estado Brasileiro e no Observatório de Pessoal,4,6240,2026-01-01,2026-05-01,MÊS/MESES
+14433,7716,2,Etapa 1 - Disponibilização de novas informações e análises ,Informações e análises sobre pessoal ocupado no setor público federal no Atlas do Estado Brasileiro e no Observatório de Pessoal,4,6240,2025-10-01,2026-01-01,MÊS/MESES
+14435,7716,3,Etapa 3 - Disponibilização de novas informações e análises ,informações e análises sobre pessoal ocupado no setor público federal no Atlas do Estado Brasileiro e no Observatório de Pessoal,5,6240,2026-05-01,2026-10-01,MÊS/MESES
+13473,7334,1,Relatório de Pesquisa 1,"Pesquisa sobre questões raciais envolvendo os aplicativos (plataformas) de intermediação de trabalho de cuidadores de idosos, empregadas domésticas e babás",24,6760,2023-10-16,2025-09-15,MÊS/MESES
+13474,7334,2,Relatório de Pesquisa 2,Estimativa do custo econômico da desigualdade racial,24,6760,2024-04-01,2026-03-01,MÊS/MESES
+13475,7334,3,Relatório de Pesquisa 3,Estudo sobre a demografia da escravidão no Brasil,24,4030,2024-04-01,2026-03-01,MÊS/MESES
+13476,7334,4,Relatório de Pesquisa 4,Estudo sobre a desigualdade racial na precarização e nos acidentes de trabalho,24,5320,2024-04-01,2026-03-01,MÊS/MESES
+13477,7335,1,Disseminação de conhecimentos: Seminário 135 anos da Abolição,"Seminário com o propósito de conduzir reflexões sobre os desafios para promoção da igualdade racial após 135 da Abolição, dando sequência às análises sobre essa trajetória já conduzidas pelo Ipea, com destaque para publicação anterior (Theodoro, Mario. “As políticas públicas e a desigualdade racial no Brasil – 120 anos após a abolição”. Brasília: Ipea, 2008). Seminário conjunto entre Ipea, Ministério da Igualdade Racial e convidados.",1,30573.68,2023-11-20,2023-11-20,DIA
+13469,7333,1,Planilhas com indicadores trimestrais de mercado de trabalho desagregados enviadas ao MIR,Indicadores de mercado de trabalho desagregados por cor ou raça produzidos trimestralmente a partir da PNADC; orientação editorial de consideração dos indicadores nos textos analíticos quando houver evolução,36,4030,2023-10-16,2026-09-16,MÊS/MESES
+13470,7333,2,Nova versão do site em 2024; atualizações em 2025 e 2026,Atualização dos indicadores e análises do Retratos da Desigualdade de Gênero e Raça - com possibilidade de inclusão de temas discutidos com o MIR para as atualizações de 2025 e de 2026	,36,5320,2023-10-16,2026-09-16,MÊS/MESES
+13472,7333,4,Dados e análises disponibilizados no relatório anual Atlas da Violência,"Dados e análises sobre violência, em dimensões e aspectos variados, com recorte de sexo e cor/raça",36,4030,2023-10-16,2026-09-16,MÊS/MESES
+13471,7333,3,Planilhas de indicadores e Notas analíticas disponibilizadas no Atlas do Estado brasileiro,"Dados e análises de sexo e cor/raça (com imputação do quesito racial) a partir da Rais Identificada e do Siape (por setor público e privado, carreiras profissionais e setores econômicos)",36,6240,2023-10-16,2026-09-16,MÊS/MESES
+24056,11628,1,Etapa 1 ,"Elaborar nota metodológica contendo
+revisão da literatura, hipóteses de pesquisa e estratégias de campo.",1,106162,2023-12-11,2024-03-11,UNIDADE
+24058,11630,1,Etapa 3 ,Elaborar relatório preliminar da estimativa de custo na Cidade 1.,1,247713,2024-07-11,2025-01-11,UNIDADE
+24059,11631,1,Etapa 4,Elaborar relatório preliminar da estimativa de custo nas Cidades 2 e 3.,1,247713,2025-02-11,2025-08-11,UNIDADE
+24060,11632,1,Etapa 5,Elaborar relatório final da pesquisa.,1,106162,2025-08-11,2025-10-11,UNIDADE
+24057,11629,1,Etapa 2 ,Elaborar relatório preliminar da pesquisa qualitativa. ,1,212325,2024-03-11,2024-07-11,UNIDADE
+24061,11633,1,Etapa 6,Realizar evento de disseminação do conhecimento.,1,106165,2025-11-11,2026-01-11,UNIDADE
+13715,7445,1,Etapa 1 - Tabela em formato excel/CSV com a identificação dos municípios e suas respectivas classificações.,"1.1 - Levantamento dos dados e construção de banco dedados.
+
+1.2 - Apresentação dos dados da Categorização e as novas tipologias dos municípios turísticos.
+",1,82160,2023-11-03,2023-12-30,UNIDADE
+15907,8400,1,´Produto 3 - Relatório contendo as metodologias utilizadas para a geração da taxionomia dos municípios brasileiros.,3.1 - Relatório Parcial. 3.2 - Versão final da plataforma digital. 3.3 - Relatório final.,1,82160,2024-03-10,2024-11-03,UNIDADE
+15906,8399,1,"Produto 2 - Painéis em dashboard, alimentado com conjunto de informações geradas a partir do estudo da taxionomia dos municípios brasileiros","2.1 - Construção de nova plataforma para visualização dos dados (1ª.Versão)
+
+2.2 - Validação1ª. Versão da plataforma.
+
+2.3. Revisão da 1ª versão da plataforma.",1,82160,2023-12-30,2024-03-10,UNIDADE
+28774,13864,1,2.1,Revisão da literatura nacional e internacional sobre intervenções urbanas integradas e sobre seu monitoramento e sua avaliação,1,44460,2024-06-20,2024-10-20,UNIDADE
+28775,13864,2,2.2,"Levantamento de referências aplicáveis ao caso brasileiro, incluindo identificação de particularidades de acordo com a posição na hierarquia de cidades ",1,44460,2024-10-20,2025-01-20,UNIDADE
+28776,13865,4,3.1,Coleta e organização da documentação das linhas programáticas e mapeamento das fontes de recursos referentes às ações de Reabilitação de Áreas Urbanas (Intervenções Urbanas Integradas) e Modernização Tecnológica Urbana,1,29640,2025-01-20,2025-03-20,UNIDADE
+28777,13865,1,3.2,Entrevistas com formuladores dos programas e projetos de intervenção,1,29640,2025-03-20,2025-05-20,UNIDADE
+28778,13865,2,3.3,"Realização de oficinas com gestores do Ministério das Cidades e convidados, para Elaboração do Modelo Lógico do Programa Cidades Melhores",1,29640,2025-05-20,2025-07-20,UNIDADE
+28779,13865,3,3.4,"Relatório síntese do modelo lógico, contendo a consolidação das linhas programáticas, organizadas de forma a destacar os encadeamentos entre recursos, ações e resultados esperados",1,29640,2025-07-20,2025-09-20,UNIDADE
+28780,13866,1,4.1,"Elaboração de proposta de indicadores para o Programa Cidades Melhores, considerando interfaces com indicadores propostos no PPA 2024-2027",1,73478.48,2025-09-20,2025-11-20,UNIDADE
+29196,13866,4,4.4,Mensuração dos indicadores propostos em amostra de aproximadamente 10% do universo de análise da pesquisa como estudo piloto distribuídos por porte populacional,1,56060,2026-04-20,2026-06-20,UNIDADE
+28781,13866,2,4.2,Mapeamento e consolidação de possíveis fontes de dados para mensuração de indicadores propostos a partir do modelo lógico,1,73478.48,2025-11-20,2026-01-20,UNIDADE
+28782,13866,3,4.3,4.3. Definição de metodologia de mensuração dos indicadores propostos a partir do modelo lógico ,1,116328.48,2026-01-20,2026-06-20,UNIDADE
+28773,13863,1,1.5,Implementação de visualizador/dashboard/PowerBI ou similar para os resultados,1,150800,2025-09-20,2026-06-20,UNIDADE
+28772,13863,1,1.4,Síntese dos principais achados,1,88610,2025-05-20,2025-09-20,UNIDADE
+28769,13863,3,1.1,Definição do universo de análise e dos perímetros das áreas centrais de municípios médios e grandes (aproximadamente 320),1,119238.48,2024-06-20,2024-11-20,UNIDADE
+28770,13863,4,1.2,"Análise de Dados do Censo 2022: agregados por setor censitário, resultados para cada município analisado",1,100388.48,2024-11-20,2025-05-20,UNIDADE
+28771,13863,5,1.3,Análise de Dados da RAIS georeferenciada: resultados para cada município analisado,1,100388.48,2024-11-20,2025-05-20,UNIDADE
+15859,8369,1,"PRODUTO 8.1 - Relatório
+","Produzir relatório investigando a situação social de jovens e adolescentes de baixa renda a partir do Cadastro Único, com desagregações por raça e gênero.
+",1,74880,2023-10-25,2025-03-24,UNIDADE
+15860,8370,1,"PRODUTO 9.1 - Nota Técnica
+",Produzir nota técnica identificando vazios de proteção social: localizações geográficas onde há baixo acesso a equipamentos de assistência social através do Projeto Acesso a Oportunidades.,2,112320,2023-10-25,2026-09-24,UNIDADE
+15837,8353,1,Produto 3.1,Apoiar SAGICAD na elaboração de proposta de aperfeiçoamento dos formulários de cadastramento do Cadastro Único,9,0.01,2023-10-25,2026-09-24,UNIDADE
+15842,8358,1,Produto 5.1 - Nota Técnica,"Produzir nota técnica com metodologia para aferição da volatilidade da renda e
+dimensionamento do público-alvo do PBF a partir de dados da PNADC.",2,24180,2023-10-25,2025-05-24,UNIDADE
+15843,8358,2,"PRODUTO 5.2 - Nota Técnica
+",Produzir nota técnica com metodologia para municipalização/regionalização das estimativas de público-alvo do PBF a partir de dados do Censo de 2022 e da PNADC.,2,40560,2023-10-25,2026-09-24,UNIDADE
+15844,8358,3,"PRODUTO 5.3 - Nota Técnica.
+",Produzir nota técnica com revisão da literatura sobre captação de rendimentos informais em dados administrativos da proteção social não contributiva e em pesquisas domiciliares na América Latina.,1,59280,2023-10-25,2024-09-24,UNIDADE
+15845,8358,4,"PRODUTO 5.4 - Nota Técnica
+","Produzir nota técnica com sugestões para
+captação de rendimentos informais no
+formulário do Cadastro Único.
+",1,59280,2023-10-25,2025-09-24,UNIDADE
+15836,8352,1,Produto 2.2 - Bolsas,"Produzir a recomposição de vínculos familiares das pessoas inscritas no Cadastro Único por meio de dados de outros registros administrativos (por
+exemplo, Tarifa Social de Energia Elétrica, dados da Saúde, do INEP).",2,149760,2023-10-25,2025-09-24,UNIDADE
+15835,8352,2,PRODUTO 2.1,"Produzir a recomposição de vínculos familiares das pessoas inscritas no Cadastro Único por meio de dados de outros registros administrativos (por
+exemplo, Tarifa Social de Energia Elétrica, dados da Saúde, do INEP).
+",3,399999.96,2023-10-25,2026-09-24,UNIDADE
+15847,8359,3,PRODUTO 6.2 - Base de Dados,"Entrega da amostra identificada e não
+identificada extraída do Cadastro Único para fins de validação e experimentação da metodologia aplicada.
+",1,799999.96,2023-10-25,2025-09-24,UNIDADE
+15846,8359,1,"PRODUTO 6.1 - Nota Técnica
+","Produção de nota técnica descritiva da
+metodologia que propicie compor e
+desidentificar amostra estatística 
+ e presentativa de famílias e indivíduos do Cadastro Único para formação de painel longitudinal do período de 2012 a 2022 (incluir sintaxe na nota técnica).
+",1,48360,2023-10-25,2025-09-24,UNIDADE
+15850,8359,2,Produto 6.3 - Bolsas,"Entrega da amostra identificada e não
+identificada extraída do Cadastro Único para fins de validação e experimentação da metodologia aplicada.
+",1,48360,2023-10-25,2024-10-24,UNIDADE
+15861,8371,1,PRODUTO 10.1 - Relatório,Produzir relatório investigando características da população em situação de rua a partir das informações coletadas pelo Cadastro Único,1,0.01,2023-10-25,2025-05-24,UNIDADE
+15862,8372,1,"PRODUTO 11.1 - Nota Técnica
+","Produção de nota técnica descritiva da
+metodologia de integração da Base de
+Informações Sociais com a Relação Anual de Informações Sociais (RAIS).",1,0.01,2024-04-02,2025-03-02,UNIDADE
+15684,8309,1,Produto 1.1 -Produzir nota técnica sobre a evolução recente das famílias unipessoais na PNADC.,1.1. Produzir nota técnica sobre a evolução recente das famílias unipessoais na PNADC e no Cadastro Único (famílias PAB/PBF e não PAB/PBF),1,0.01,2023-10-25,2024-05-24,UNIDADE
+15840,8357,2,PRODUTO 4.3 - Relatório ,Produzir avaliação sobre focalização e efetividade do novo desenho do PBF sugerida pelo item 4.1.,1,48360,2024-10-25,2025-09-24,UNIDADE
+15839,8357,3,"PRODUTO 4.2 - Projeto de Pesquisa
+","Produzir projeto de avaliação sobre impactos do novo desenho do PBF, recriado em março de 2023, sobre indicadores de saúde, educação e afins, com atenção especial a impactos na primeira infância e a desagregações por raça e gênero.
+",2,40560,2024-04-25,2025-09-24,UNIDADE
+15838,8357,1,"PRODUTO 4.1 - Projeto de Pesquisa
+","4.1. Produzir projeto de avaliação sobre evolução da focalização e efetividade contra a pobreza do novo desenho do PBF, recriado em março de 2023, contendo sugestões de metodologia e de bases de dados, bem como sugestões de análises por raça e gênero.",1,0.01,2023-10-25,2025-03-24,UNIDADE
+15841,8357,4,PRODUTO 4.4 - Relatório,"Produzir estudo sobre a eficácia do novo esquema de benefícios do Programa Bolsa Família, contendo sugestões de aprimoramentos.",1,0.01,2024-04-25,2025-03-24,UNIDADE
+15848,8360,1,"PRODUTO 7.1 - Projeto de pesquisa
+","Produzir projeto de avaliação sobre impactos do novo desenho do PBF, recriado em março de 2023, sobre predisposição dos adultos das
+famílias beneficiárias a ingressar no mercado formal de trabalho, com desagregações por raça e gênero.",2,40560,2024-04-02,2025-09-02,UNIDADE
+15849,8360,2,PRODUTO 7.2 - Relatório,"Elaboração de proposta de integração do
+Programa de Aprendizagem com o Bolsa Família",1,0.02,2023-10-25,2025-03-24,UNIDADE
+37321,16975,1,Produto- Relatório ,1 relatório final,1,462885.39,2024-11-29,2025-09-30,UNIDADE
+37320,16974,1,Produto - Relatório,5 relatórios parciais e 1 relatório consolidado,6,123825,2024-11-29,2026-06-29,UNIDADE
+40672,18304,1,Etapa 1 - Construir equipe treinada de 10 aplicadores da MAPP.,"Definir perfil adequado de aplicadores da MAPP. Selecionar, contratar e treinar aplicadores.",10,3360,2024-12-05,2025-01-30,UNIDADE
+40673,18305,1,Etapa 2,"Aplicações por mestrandos, equivalente a Assistente de Pesquisa II",240,840,2025-02-01,2025-08-01,UNIDADE
+50436,22106,1,Etapa 6.1,desenvolver e expandir a plataforma para receber o IVS+A,1,56450,2025-11-01,2028-10-31,UNIDADE
+50406,22084,1,Etapa 1.3,"Desenvolver ‘Plataforma UDH+APS’ para revisão, desenho e validação das UDH (novas e existentes) e internalização de bases de dados funcionais",1,196801.07,2026-04-01,2026-10-31,UNIDADE
+50407,22084,2,Etapa 1.4,Desenvolver material metodológico para uso dos Pontos Focais com definição das etapas de validação do desenho de novas UDH e inclusão na ‘Plataforma UDH+APS’.,1,51022.5,2026-10-01,2026-11-30,UNIDADE
+50408,22084,3,Etapa 1.5,Realizar 27 oficinas estaduais online ou híbridas de apresentação e pactuação realizadas com a presença de integrantes do IPEA + Ministério da Saúde + Pontos Focais + equipes de saúde.,1,127816.07,2026-02-01,2026-10-31,UNIDADE
+50409,22084,4,Etapa 1.6,Revisar e validar as UDH teóricas pré-existentes e novas na ‘Plataforma UDH+APS.,1,306135,2026-11-01,2027-02-28,UNIDADE
+50410,22084,5,Etapa 1.7,: Compatibilizar UDH da ‘Plataforma UDH+APS’ com bases do IBGE e exportar para a Plataforma IVS,1,306135,2026-02-01,2027-05-31,UNIDADE
+50385,22084,6,Etapa 1.1 ,"Dimensionar universo da pesquisa de campo (novas/revisão UDH), definir princípios técnico-metodológicos e validar a metodologia. ",1,145778.57,2026-04-01,2026-08-31,UNIDADE
+50405,22084,7,Etapa 1.2,Realizar pesquisa documental (banco de dados) para subsidiar a revisão das UDH existentes e para propor o desenho de novas UDH a serem validadas no território.,1,123911.79,2026-05-01,2026-09-30,UNIDADE
+50421,22096,4,Etapa 2.4,Universalizar o cálculo do IVS para toda a área de cobertura da PNAD-C,1,253660.95,2026-02-01,2028-10-31,UNIDADE
+50420,22096,3,Etapa 2.3,Atualizar IVS Censo 2022 - escala UDH pré-existentes em 21 RM e 3 RIDE e escala novas UDH,1,11142.86,2027-01-01,2027-02-28,UNIDADE
+50418,22096,1,Etapa 2.1,Atualizar IVS dados 2000 e 2010 de acordo com metodologia de 2022.,1,10400,2026-02-01,2026-02-28,UNIDADE
+50419,22096,2,Etapa 2.2,Atualizar IVS Censo 2022 - escala municipal,1,12133.33,2026-03-01,2026-04-30,UNIDADE
+50424,22099,3,Etapa 3.1,Estabelecer parceria com IBGE para acesso à sala sigilo – reterritorialização.,1,243260.95,2026-03-01,2028-10-31,UNIDADE
+50425,22099,1,Etapa 3.2,"Estabelecer parceria com o CAU/BR para selecionar e realizar atividades de orientação técnica de Pontos Focais, incluindo realizar uma oficina híbrida com a Câmara Temática de Política de Habitação de Interesse Social",1,94369.76,2026-02-01,2026-11-30,UNIDADE
+50426,22099,2,Etapa 3.3,"Estabelecer parceria com CONASS e CONASEMS para apoio às atividades de campo e realização de oficinas híbridas estaduais de apresentação do IVS, IVS+A e das inadequações habitacionais",1,263592.62,2026-04-01,2028-10-31,UNIDADE
+50427,22100,1,Etapa 4.1,"Produzir material de orientação técnica para revisão e desenho das UDH, identificação de inadequações habitacionais e uso dos indicadores IVS e IVS+A",1,11142.86,2026-04-01,2026-06-30,UNIDADE
+50428,22101,1,Etapa 5.1,Desenvolver e divulgar metodologia de constituição do IVS+A com definição das bases e fontes de dados.,1,87211.43,2025-11-01,2026-10-31,UNIDADE
+50430,22101,2,Etapa 5.3,Promover oficina junto ao MS para aprimorar a proposta da dimensão ambiental e de seu uso na política de saúde.,1,31215,2027-02-01,2027-02-28,UNIDADE
+50431,22101,3,Etapa 5.4,"Obter acesso e executar tratamento de bases de dados da atenção básica à saúde e ambientais (Ministério da Saúde e demais bases), calcular indicadores e divulgar na Plataforma IVS",1,178236.19,2027-01-01,2028-10-31,UNIDADE
+50429,22101,4,Etapa 5.2,"Desenvolver e divulgar metodologia de mensuração das inadequações habitacionais a partir do CadÚnico e das fichas de cadastro domiciliar e territorial, incluindo possíveis propostas de seu aprimoramento.",1,44224.76,2026-08-01,2027-02-28,UNIDADE
+50441,22108,1,Etapa 7.1,Elaborar publicações e materiais de divulgação,1,11345,2028-02-01,2028-04-30,UNIDADE
+50443,22108,2,Etapa 7.3,Realizar eventos e estratégias de divulgação da parceria e seus resultados.,1,54080,2027-02-01,2027-04-30,UNIDADE
+50442,22108,3,Etapa 7.2,"Apresentar/divulgar as atividades em eventos técnicos, políticos e acadêmicos",1,26940,2025-11-01,2025-12-31,UNIDADE
+50452,22109,3,Etapa 8.3,Levantar áreas de atuação das UBS não georreferenciadas e integrar com as bases existentes na ‘Plataforma UDH-APS' .,1,93825,2027-08-01,2028-03-31,UNIDADE
+50453,22109,4,Etapa 8.4,"Analisar o território e os indicadores dos determinantes sociais e espaciais da saúde da área-piloto, com base nas áreas de atuação georreferenciadas.",1,159279.76,2028-04-01,2028-08-31,UNIDADE
+50444,22109,1,Etapa 8.1,Tratar bases de dados da Atenção Básica (Mapa das Unidades Básicas de Saúde da APS e Base do Cadastro de Atenção Básica) e ambientais e estruturar um sistema de informação geográfica experimental integrando dados do Ministério da Saúde e IVS.,1,55516.2,2026-12-01,2027-07-31,UNIDADE
+50445,22109,2,Etapa 8.2,"Definir município e área-piloto para aplicação metodológica, com articulação junto às equipes municipais de saúde.",1,44373.33,2027-04-01,2027-07-31,UNIDADE
+48201,21254,1,PRODUTO 2.1,Guia INCLUA – Igualdade Racial,1,90000,2025-09-01,2025-12-31,UNIDADE
+48202,21254,2,PRODUTO 2.2,Ferramenta de diagnóstico online.,1,60000,2025-11-01,2026-02-27,UNIDADE
+48203,21255,1,PRODUTO 3.1,Área de formação com cursos e tutoriais online,1,80000,2026-01-01,2026-06-30,UNIDADE
+48204,21256,1,PRODUTO 4.1,Funcionalidades de Inteligência Artificial para  elaboração de planos de ação.,1,150000,2026-02-01,2026-07-31,UNIDADE
+48205,21257,1,PRODUTO 5.1,Elaboração do Programa de Assessoramento Técnico.,1,25000,2026-02-01,2026-06-30,UNIDADE
+48206,21257,2,PRODUTO 5.2,Execução do Programa de Assessoramento Técnico.,10,48000,2026-07-01,2027-06-30,UNIDADE
+48200,21253,2,PRODUTO 1.2,Atualização do repositório digital,1,50000,2026-02-01,2026-06-30,UNIDADE
+48199,21253,1,PRODUTO 1.1,"Criação de coleção no repositório digital, com materiais voltados à gestão pública antirracista.",1,70000,2025-08-25,2025-11-30,UNIDADE
+49199,21606,1,"PRODUTO
+6.1","Relatórios de
+acompanhamento
+e avaliação",10,38958,2026-07-01,2028-07-30,UNIDADE
+49200,21607,1,"PRODUTO
+7.1",Relatórios de pesquisa ,2,50000,2026-02-01,2028-07-30,UNIDADE
+48659,21411,1,PRODUTO 1,"Será produzido um Relatório de atividades de manutenção, preservação digital e documentação da infraestrutura do Mapa das Organizações da Sociedade Civil.",1,197600,2025-09-01,2026-10-31,UNIDADE
+48660,21412,1,PRODUTO 2,Serão produzidos: (1) Relatório de aperfeiçoamento do algoritmo de identificação das Organizações da Sociedade Civil; e (2) Relatório de pesquisa sobre financiamento das OSCs.,1,165800,2025-09-01,2026-10-31,UNIDADE
+48661,21413,1,PRODUTO 3,Será produzido o Relatório de execução de relatórios tecnológicos e de formatação da ferramenta de organização de dados.,1,224640,2025-09-01,2026-10-31,UNIDADE
+48662,21414,1,PRODUTO 4,Serão produzidos: (1) Relatório de consolidação das atividades de publicização de informações; e (2) Relatório sobre a execução da Datathon Mapa das OSCs.,1,191000,2025-09-01,2026-10-31,UNIDADE
+48663,21415,1,PRODUTO 5,Será produzido o Relatório de pesquisa sobre as abordagens de autodeclaração das OSCs sobre suas áreas de atividade.,1,112320,2025-09-01,2026-10-31,UNIDADE
+68514,28711,1,Apoio administrativo,apoio administrativo,1,78925.5,2026-08-03,2027-07-31,UNIDADE
+68506,28709,1,Relatório parcial,Relatório metodológico com as técnicas estatísticas e econométricas da análise,1,164260,2026-08-03,2026-12-07,UNIDADE
+68507,28709,2,Seminário,Seminário para apresentação de resultados metodológicos.,1,9050,2027-04-13,2027-04-13,UNIDADE
+68508,28709,3,Relatório.,Relatório final para apresentação dos resultados.,1,320320,2027-01-04,2027-07-31,UNIDADE
+68509,28709,4,Seminário.,Seminário para apresentação dos resultados.,1,27825,2027-02-01,2027-07-31,UNIDADE
+68505,28708,1,Seminário.,Seminário final para apresentação dos resultados.,1,27825,2027-02-01,2027-07-31,UNIDADE
+68502,28708,2,Relatório Parcial.,Relatório parcial da revisão de literatura.,1,74300,2026-08-03,2026-12-07,UNIDADE
+68504,28708,3,Relatório,Relatório final com proposta de projeto básico.,1,140400,2027-01-04,2027-07-31,UNIDADE
+68503,28708,4,Seminário.,Seminário para apresentação de instrumentos e contraparitidas - boas práticas e avaliações. Missão ao exterior pra coleta de informações sobre boas práticas.,1,25275,2027-04-14,2027-04-14,UNIDADE
+24356,11794,1,A01,Relatório técnico da EAP,2,19354.29,2023-12-20,2024-02-20,MÊS/MESES
+24357,11795,1,A02, Minuta do artigo de revisão da literatura ,2,19354.29,2023-12-20,2024-02-20,MÊS/MESES
+24358,11796,1,A03,"Relatório técnico sobre Think Tanks em planejamento estratégico.
+",2,19354.29,2023-12-20,2024-02-20,MÊS/MESES
+24359,11797,1,A04,Relatório técnico com o escopo dos macroprocessos do Ipea,2,19354.29,2023-12-20,2024-02-20,MÊS/MESES
+24360,11798,1,A05,Relatório Técnico contendo análise de conteúdo das entrevistas,1,38708.57,2024-03-20,2024-04-20,MÊS/MESES
+24361,11799,1,A06,Relatório técnico contendo o QTD (quadro de distribuição de tarefas),4,9677.14,2024-04-20,2024-08-20,MÊS/MESES
+24362,11800,1,A07,Relatório técnico com os mapas dos processos do Ipea (fluxogramas) ,4,9677.14,2024-04-20,2024-08-20,MÊS/MESES
+24363,11801,1,A08,"Relatório técnico contendo análise de causa e efeito 
+",2,19354.29,2024-06-20,2024-08-20,MÊS/MESES
+24364,11802,1,A09,Relatório o mapa de integração de processos,1,38708.55,2024-07-20,2024-08-20,MÊS/MESES
+24365,11803,1,A10,Relatório técnico contendo a documentação padronizada dos processos mapeados. ,2,19354.29,2024-08-20,2024-10-20,MÊS/MESES
+24366,11804,1,A11,Oficina metodológica,2,19354.29,2024-08-20,2024-10-20,MÊS/MESES
+24367,11805,1,A12,"Planilha contendo o cálculo da capacidade produtiva 
+",2,19354.29,2024-10-20,2024-12-20,MÊS/MESES
+24368,11806,1,A13,Relatório técnico contendo o material final do mapeamento de processos,4,9677.14,2024-11-20,2025-02-20,MÊS/MESES
+24369,11807,1,A14,Relatório técnico contendo o ciclo PDCA ,4,9677.14,2024-11-20,2025-02-20,MÊS/MESES
+27370,13257,1,Workshop de facilitação sobre a gestão de dados no IPEA,Workshop de facilitação sobre a gestão de dados no IPEA,1,69415,2024-03-01,2024-03-31,MÊS/MESES
+27371,13257,2,Diagnóstico dos Sistemas Estruturantes empregados e outros sistemas na DIDES/IPEA.,Diagnóstico dos Sistemas Estruturantes empregados e outros sistemas na DIDES/IPEA.,1,69415,2024-02-01,2024-02-29,MÊS/MESES
+27372,13258,1,Benchmarking de arquiteturas e tecnologias aplicáveis ao desenvolvimento da solução,Benchmarking de arquiteturas e tecnologias aplicáveis ao desenvolvimento da solução,1,69415,2024-04-01,2024-04-30,MÊS/MESES
+27373,13258,2,"Requisitos, fluxo dos macroprocessos, modelo de arquitetura e protótipo de interfaces com usuários da solução","Requisitos, fluxo dos macroprocessos, modelo de arquitetura e protótipo de interfaces com usuários da solução",1,69415,2024-05-01,2024-05-31,MÊS/MESES
+27374,13258,3,Experimentos e proposta de mecanismos de integração de dados entre sistemas internos e sistemas estruturantes.,Experimentos e proposta de mecanismos de integração de dados entre sistemas internos e sistemas estruturantes.,1,69415,2024-06-01,2024-06-30,MÊS/MESES
+27380,13259,6,Relatório de execução da meta,Relatório com síntese da execução da meta;,1,69415,2024-12-01,2024-12-31,MÊS/MESES
+27375,13259,1,Desenvolvimento da solução;,"Implementação da solução de software: 
+Configuração de ambiente de desenvolvimento da solução de software; Implementação iterativa de software, seguindo os princípios das metodologias ágeis;",1,69415,2024-07-01,2024-07-31,MÊS/MESES
+27376,13259,2,Dashboards para visualização de dados em tempo real e geração automatizada de relatórios disponível;,Dashboards para visualização de dados em tempo real e geração automatizada de relatórios disponível;,1,69415,2024-08-01,2024-08-31,MÊS/MESES
+27377,13259,3,Testes e implantação da solução;,"Validação de funcionalidades com a DIDES/IPEA;
+Desenvolvimento e análise da solução garantindo a segurança da informação;
+Validação do desenvolvimento da solução em software com bases de dados dos sistemas estruturantes da DIDES/IPEA;
+Construção e realização de testes unitários de software;",1,69415,2024-09-01,2024-09-30,MÊS/MESES
+27378,13259,4,Instalação da solução de software em ambiente para homologação;,Instalação da solução de software em ambiente para homologação;,1,69415,2024-10-01,2024-10-31,MÊS/MESES
+27379,13259,5,"Repositório da solução, com código fonte e documentação técnica, para automação da extração, processamento e integração dos dados dos sistemas escolhidos","Repositório da solução, com código fonte e documentação técnica, para automação da extração, processamento e integração dos dados dos sistemas escolhidos",1,69415,2024-11-01,2024-11-30,MÊS/MESES
+27382,13260,2,Workshops para transferência de tecnologia e uso da plataforma,Workshops para transferência de tecnologia e uso da plataforma,1,69420,2025-01-01,2025-01-31,MÊS/MESES
+27381,13260,1,Relatório final do projeto e repositório de código-fonte,Relatório final do projeto e repositório de código-fonte,1,69415,2025-01-01,2025-01-31,MÊS/MESES
