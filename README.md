@@ -11,7 +11,9 @@ O piloto integrou dois projetos de pesquisa do Ipea:
 
 O relatório traz os resultados e as figuras explicativas, como os fluxogramas e os Canvas. Este repositório reúne a documentação completa dos processos, as especificações técnicas das soluções digitais, o código, os instrumentos de coleta, os resultados anonimizados e os normativos de referência.
 
-**DOI:** a atribuir pelo Zenodo no primeiro *release*.
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25014812.svg)](https://doi.org/10.5281/zenodo.25014812)
+
+**DOI:** [10.5281/zenodo.25014812](https://doi.org/10.5281/zenodo.25014812)
 
 ## Conteúdo
 
@@ -49,7 +51,9 @@ O script consulta a API pública `https://api.transferegov.gestao.gov.br/ted`, f
 
 ## Como citar
 
-Consulte `CITATION.cff` ou o registro no Zenodo.
+SANTOS JÚNIOR, Darci de Borba *et al*. *Estudo Piloto Integrado no Ipea*: apêndices e anexos (Gestão do Conhecimento, Gestão de Processos e Transformação Digital). Versão 1.0.1. Zenodo, 2026. DOI: https://doi.org/10.5281/zenodo.25014812.
+
+Ver também `CITATION.cff`.
 
 ## Licenças
 

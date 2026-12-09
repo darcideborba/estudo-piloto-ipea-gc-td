@@ -5,6 +5,7 @@ title: "Estudo Piloto Integrado no Ipea: apêndices e anexos (Gestão do Conheci
 version: "1.0.1"
 date-released: "2026-12-08"
 license: CC-BY-4.0
+doi: "10.5281/zenodo.25014812"
 repository-code: "https://github.com/darcideborba/estudo-piloto-ipea-gc-td"
 authors:
   - family-names: "Santos Júnior"
