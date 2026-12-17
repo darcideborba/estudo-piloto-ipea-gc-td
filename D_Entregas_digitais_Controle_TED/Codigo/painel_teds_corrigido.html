@@ -1,0 +1,801 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Painel TEDs — IPEA (Performance + Ordenação + Aferição de Finalização)</title>
+<style>
+:root{--bg:#f4f6f9;--card:#fff;--text:#182230;--muted:#475467;--line:#e4e7ec;--accent:#175cd3;--accent-hover:#124aab;--good:#12b76a;--warn:#f79009;--bad:#d92d20}
+*{box-sizing:border-box}
+body{margin:0;font-family:Inter,Segoe UI,Arial,sans-serif;background:var(--bg);color:var(--text);font-size:14px;overflow-x:hidden}
+header{background:#101828;color:#fff;padding:22px 28px;position:sticky;top:0;z-index:5;box-shadow:0 2px 10px #0002}
+header .wrap,.wrap{max-width:1500px;margin:auto}
+h1{margin:0;font-size:24px}
+header p{margin:5px 0 0;color:#cbd5e1;font-size:14px}
+main{padding:22px 28px}
+.toolbar,.card,.tablecard{background:var(--card);border:1px solid var(--line);border-radius:14px;box-shadow:0 1px 3px #0000000b}
+
+/* Toolbar */
+.toolbar{padding:14px;display:flex;flex-wrap:wrap;gap:10px;margin-bottom:18px;align-items:center}
+.toolbar > * {flex:1;min-width:160px}
+.toolbar .btn-group {flex:initial;display:flex;gap:10px;min-width:auto}
+
+input,select,button{height:40px;border:1px solid #d0d5dd;border-radius:9px;padding:0 12px;background:#fff;font-size:14px;font-family:inherit;color:var(--text);transition:border 0.2s}
+input:focus,select:focus{outline:none;border-color:var(--accent)}
+button{cursor:pointer;font-weight:600;display:inline-flex;align-items:center;justify-content:center;gap:6px}
+button:hover{background:#f9fafb}
+button:disabled{opacity:0.6;cursor:not-allowed}
+.primary{background:var(--accent);color:#fff;border-color:var(--accent)}
+.primary:hover:not(:disabled){background:var(--accent-hover)}
+
+.cards{display:grid;grid-template-columns:repeat(5,1fr);gap:14px;margin-bottom:18px}
+.card{padding:17px}
+.label{font-size:13px;color:var(--muted);font-weight:600}
+.value{font-size:28px;font-weight:750;margin-top:7px}
+.sub{font-size:12px;color:var(--muted);margin-top:5px}
+
+.grid{display:grid;grid-template-columns:1fr 1fr;gap:18px;margin-bottom:18px}
+.panel{padding:18px}
+.panel h2,.tablecard h2{font-size:17px;margin:0 0 15px}
+
+.bars{display:flex;align-items:end;gap:12px;height:190px;border-bottom:1px solid var(--line);padding:10px 5px}
+.barcol{flex:1;text-align:center}
+.bar{margin:auto;width:min(55px,70%);background:var(--accent);border-radius:7px 7px 0 0;min-height:4px;transition:height 0.3s}
+.barlabel{font-size:12px;color:var(--muted);margin-top:6px}
+.barvalue{font-size:12px;margin-bottom:4px;font-weight:600}
+
+.donutrow{display:grid;grid-template-columns:150px 1fr;gap:20px;align-items:center}
+.donut{width:145px;height:145px;border-radius:50%;background:conic-gradient(var(--good) 0 55%,var(--warn) 55% 78%,var(--bad) 78% 90%,#98a2b3 90% 100%);position:relative}
+.donut:after{content:"";position:absolute;inset:30px;background:#fff;border-radius:50%}
+.legend div{display:flex;justify-content:space-between;padding:8px 0;border-bottom:1px solid var(--line);font-size:14px}
+.dot{display:inline-block;width:10px;height:10px;border-radius:50%;margin-right:8px}
+.g{background:var(--good)}.y{background:var(--warn)}.r{background:var(--bad)}.n{background:#98a2b3}
+
+.tablecard{padding:18px;overflow:hidden}
+.tablewrap{overflow:auto}
+table{width:100%;border-collapse:collapse;font-size:13px}
+th,td{text-align:left;padding:12px 10px;border-bottom:1px solid var(--line);white-space:nowrap}
+th{font-size:12px;text-transform:uppercase;color:var(--muted);background:#f9fafb;font-weight:700}
+tr{transition:background 0.2s}
+tr:hover td{background:#f0f4f8}
+
+.status{padding:4px 10px;border-radius:20px;font-size:12px;font-weight:700}
+.ok{background:#ecfdf3;color:#027a48}
+.attention{background:#fffaeb;color:#b54708}
+.critical{background:#fef3f2;color:#b42318}
+.neutral{background:#f2f4f7;color:#344054}
+
+/* Gantt Principal */
+.gantt{overflow:auto}
+.ghead,.grow{display:grid;grid-template-columns:250px 1fr;min-width:900px}
+.months{display:grid;grid-template-columns:repeat(12,1fr);font-size:12px;color:var(--muted)}
+.months div{padding:8px;border-left:1px solid var(--line)}
+.grow{border-top:1px solid var(--line);min-height:45px}
+.name{padding:12px 10px;font-size:13px;overflow:hidden;text-overflow:ellipsis;position:sticky;left:0;background:#fff;z-index:2;border-right:1px solid var(--line)}
+.ghead .name{z-index:3;background:#fff}
+.timeline{position:relative;background:repeating-linear-gradient(to right,transparent 0,transparent calc(8.333% - 1px),#f4f6f9 calc(8.333% - 1px),#f4f6f9 8.333%)}
+.task{position:absolute;top:10px;height:25px;border-radius:7px;background:var(--accent);color:#fff;font-size:11px;line-height:25px;padding:0 9px;min-width:6px;overflow:hidden;white-space:nowrap}
+.task.warn{background:var(--warn)}
+.task.bad{background:var(--bad)}
+
+/* Side Panel com Redimensionamento */
+.side-overlay{display:none;position:fixed;inset:0;background:rgba(16,24,40,0.5);z-index:100;backdrop-filter:blur(2px);opacity:0;transition:opacity 0.3s}
+.side-overlay.open{display:block;opacity:1}
+
+.side-panel{position:fixed;top:0;right:0;width:600px;max-width:95vw;height:100vh;background:#fff;z-index:101;box-shadow:-4px 0 24px rgba(0,0,0,0.15);transform:translateX(100%);transition:transform 0.3s cubic-bezier(0.16, 1, 0.3, 1);display:flex;flex-direction:column}
+.side-panel.open{transform:translateX(0)}
+
+/* Alça de Resizer na borda esquerda */
+.resizer {position:absolute;top:0;left:0;width:6px;height:100%;cursor:ew-resize;background:transparent;z-index:10;transition:background 0.2s}
+.resizer:hover, .resizer.active {background:var(--accent);opacity:0.6}
+
+/* Cabeçalho do Painel Lateral */
+.side-header{padding:20px 24px;border-bottom:1px solid var(--line);display:flex;justify-content:space-between;align-items:center;background:#101828;color:#fff}
+.side-header h2{margin:0;font-size:18px;color:#fff}
+.side-close{all:unset;width:32px;height:32px;border-radius:8px;display:flex;align-items:center;justify-content:center;cursor:pointer;background:rgba(255,255,255,0.1);border:1px solid rgba(255,255,255,0.2);color:#fff;transition:background 0.2s}
+.side-close:hover{background:rgba(255,255,255,0.2)}
+.side-content{padding:24px;overflow-y:auto;flex:1}
+
+.detailgrid{display:grid;grid-template-columns:repeat(auto-fit, minmax(250px, 1fr));gap:16px}
+.detailitem{background:#f9fafb;border-radius:10px;padding:14px;border:1px solid var(--line)}
+.detailitem.full-width {grid-column: 1 / -1;}
+.detailitem b{display:block;font-size:12px;color:var(--muted);margin-bottom:6px;text-transform:uppercase;letter-spacing:0.5px}
+.progress{height:10px;background:#eaecf0;border-radius:10px;overflow:hidden;margin-top:6px}
+.progress span{display:block;height:100%;background:var(--accent);border-radius:10px}
+
+.metaslist{margin-top:12px;display:flex;flex-direction:column;gap:12px}
+.metaitem{background:#fff;border:1px solid var(--line);border-radius:10px;overflow:hidden}
+.metaitem h4{margin:0;font-size:14px;color:var(--text)}
+.metaitem .metameta{font-size:12px;color:var(--muted);margin-top:4px}
+.metahead{all:unset;display:flex;align-items:center;gap:12px;padding:14px;cursor:pointer;width:100%;box-sizing:border-box}
+.metahead:hover{background:#f9fafb}
+.metaheadtext{flex:1;min-width:0}
+.metacount{font-size:12px;color:var(--muted);white-space:nowrap;background:#f2f4f7;padding:4px 8px;border-radius:20px}
+.chev{display:inline-block;transition:transform .2s;color:var(--muted);font-size:14px}
+.metaitem.open .chev{transform:rotate(90deg)}
+.etapaslist{list-style:none;margin:0;padding:0 14px;max-height:0;overflow:hidden;transition:max-height .3s ease,padding .3s ease}
+.metaitem.open .etapaslist{max-height:5000px;padding:0 14px 14px}
+.etapaslist li{display:flex;justify-content:space-between;gap:12px;padding:10px 0;border-top:1px dashed var(--line);font-size:13px;color:var(--text)}
+.etapaslist li span{color:var(--muted);line-height:1.4}
+.etapaslist li b{white-space:nowrap;font-weight:600;display:flex;flex-direction:column;text-align:right}
+
+small.note{color:var(--muted);font-size:13px;line-height:1.5}
+.btn-action{height:32px;padding:0 12px;font-size:12px;background:#f2f4f7;border:1px solid var(--line);border-radius:6px;cursor:pointer;transition:all 0.2s;color:var(--text);display:inline-flex;align-items:center;justify-content:center}
+.btn-action:hover{background:#fff;border-color:var(--accent);color:var(--accent)}
+.btn-icon{padding:0;width:32px} 
+
+/* Toasts */
+#toast-container{position:fixed;top:24px;right:24px;z-index:9999;display:flex;flex-direction:column;gap:10px}
+.toast{background:#101828;color:#fff;padding:14px 20px;border-radius:10px;box-shadow:0 8px 24px rgba(0,0,0,0.15);font-size:14px;display:flex;align-items:center;justify-content:space-between;gap:16px;animation:slideIn 0.3s cubic-bezier(0.16, 1, 0.3, 1)}
+@keyframes slideIn { from{transform:translateX(100%);opacity:0} to{transform:translateX(0);opacity:1} }
+
+.modalbg{display:none;position:fixed;inset:0;background:#101828cc;z-index:200;padding:30px;overflow:auto;backdrop-filter:blur(3px)}
+.modalbg.open{display:flex;align-items:flex-start;justify-content:center}
+.modalcard{background:#fff;border-radius:14px;max-width:1100px;width:100%;padding:24px;box-shadow:0 12px 40px #0004}
+.modalcard header{all:unset;display:flex;justify-content:space-between;align-items:center;margin-bottom:8px}
+.modalcard h3{margin:0;font-size:20px}
+.modalclose{height:36px;width:36px;border-radius:9px;padding:0;font-size:16px;line-height:1}
+
+/* Cronograma (Gantt Secundário) */
+.cronoRow{display:grid;grid-template-columns:250px 1fr;min-width:820px;border-top:1px solid var(--line)}
+.cronoRow.head{border-top:none;font-size:12px;color:var(--muted);font-weight:700}
+.cronoName{padding:12px 10px;font-size:13px;overflow:hidden;text-overflow:ellipsis;position:sticky;left:0;background:#fff;z-index:2;border-right:1px solid var(--line)}
+.cronoRow.head .cronoName{background:#f9fafb;z-index:3}
+.cronoTrack{position:relative;min-height:42px}
+.cronoBar{position:absolute;top:10px;height:23px;border-radius:6px;font-size:11px;line-height:23px;padding:0 9px;color:#fff;white-space:nowrap;overflow:hidden;box-shadow:0 2px 4px rgba(0,0,0,0.1)}
+.cronoBar.meta{background:var(--accent)}.cronoBar.etapa{background:#667085}
+.cronoWrap{overflow:auto;border:1px solid var(--line);border-radius:10px;margin-top:16px;background:#f9fafb}
+
+/* Raio X Box */
+.raio-x-box { background: #fdfdfd; border-radius: 8px; padding: 12px; border: 1px dashed var(--line); font-size: 13px; }
+.raio-x-box ul { padding-left: 20px; margin: 5px 0 0; color: var(--text); }
+.raio-x-box li { margin-bottom: 4px; }
+
+@media(max-width:1000px){.cards{grid-template-columns:repeat(2,1fr)}.grid{grid-template-columns:1fr}}
+@media(max-width:600px){main{padding:12px}.cards{grid-template-columns:1fr}.donutrow{grid-template-columns:1fr}.toolbar{flex-direction:column;align-items:stretch}.toolbar .btn-group{flex-direction:column}}
+</style>
+</head>
+<body>
+<header>
+    <div class="wrap">
+        <h1>PAINEL DE TEDs — IPEA</h1>
+        <p>Monitoramento de vigência, execução e riscos dos Termos de Execução Descentralizada</p>
+    </div>
+</header>
+<main class="wrap">
+
+<div id="toast-container"></div>
+
+<section class="toolbar">
+    <input id="search" placeholder="🔎 Buscar por TED ou objeto..." oninput="renderDebounced()">
+    <select id="unidade" onchange="render()"><option value="">Todas as contrapartes</option></select>
+    <select id="status" onchange="render()"><option value="">Todas as situações</option></select>
+    <select id="year" onchange="render()"><option value="">Todos os anos</option></select>
+    <select id="risk" onchange="render()"><option value="">Todos os riscos</option><option value="ok">Normal</option><option value="attention">Atenção</option><option value="critical">Crítico</option></select>
+    <select id="papel" onchange="render()"><option value="">Todos os papéis</option><option value="saida">Só saída (IPEA descentraliza)</option><option value="entrada">Só entrada (IPEA executa)</option><option value="acompanhamento">Só acompanhamento (IPEA monitora)</option></select>
+    
+    <div class="btn-group">
+        <button onclick="clearFilters()" title="Limpar todos os filtros">✕ Limpar</button>
+        <button class="primary" onclick="loadApi()">↻ Atualizar API</button>
+        <button onclick="exportCSV()">⬇ Exportar CSV</button>
+    </div>
+</section>
+
+<section class="cards">
+    <div class="card"><div class="label">TEDs monitorados</div><div class="value" id="cTotal">—</div><div class="sub">após filtros</div></div>
+    <div class="card"><div class="label">Valor total</div><div class="value" id="cValue">—</div><div class="sub">planos de ação</div></div>
+    <div class="card"><div class="label">Não finalizados</div><div class="value" id="cExec">—</div><div class="sub">oficialmente em aberto</div></div>
+    <div class="card"><div class="label">Críticos</div><div class="value" id="cCritical">—</div><div class="sub">prazo × execução</div></div>
+    <div class="card"><div class="label">Próximos do fim</div><div class="value" id="cSoon">—</div><div class="sub">até 60 dias</div></div>
+</section>
+
+<section class="grid">
+    <div class="card panel">
+        <h2>Valor por ano</h2>
+        <small class="note"><span class="dot" style="background:var(--accent)"></span>Saída &nbsp; <span class="dot" style="background:var(--warn)"></span>Entrada &nbsp; <span class="dot" style="background:#98a2b3"></span>Acompanhamento</small>
+        <div class="bars" id="yearChart" style="margin-top:14px"></div>
+    </div>
+    <div class="card panel">
+        <h2>Situação dos TEDs</h2>
+        <div class="donutrow"><div class="donut"></div><div class="legend" id="legend"></div></div>
+    </div>
+</section>
+
+<section class="tablecard">
+    <h2>Gantt — vigência dos TEDs</h2>
+    <small class="note" style="display:block;margin-bottom:14px">A barra representa o período entre início e fim. O percentual exibido é uma estimativa do repasse financeiro. O risco combina prazo remanescente, situação e repasse.</small>
+    <div class="gantt" id="gantt"></div>
+</section>
+
+<section class="tablecard" style="margin-top:18px">
+    <h2>Listagem Geral</h2>
+    <div class="tablewrap">
+        <table>
+            <thead>
+                <tr>
+                    <th>Papel</th>
+                    <th>TED</th>
+                    <th>Contraparte</th>
+                    <th>Objeto</th>
+                    <th>Valor (R$)</th>
+                    <th>Fim</th>
+                    <th>Risco</th>
+                    <th>Situação</th>
+                    <th style="text-align:right">Ações</th>
+                </tr>
+            </thead>
+            <tbody id="tbody"></tbody>
+        </table>
+    </div>
+</section>
+
+<!-- Side Panel de Detalhes com Resizer -->
+<div class="side-overlay" id="sideOverlay" onclick="closePanel()"></div>
+<aside class="side-panel" id="sidePanel">
+    <div class="resizer" id="resizer"></div>
+    <header class="side-header">
+        <h2 id="detailTitle">Detalhes do TED</h2>
+        <button class="side-close" onclick="closePanel()">✕</button>
+    </header>
+    <div class="side-content">
+        <div style="margin-bottom:16px;text-align:right">
+            <a href="https://transferegov.sistema.gov.br/" target="_blank" class="btn-action" style="text-decoration:none">Acessar no Transferegov ↗</a>
+        </div>
+        <div class="detailgrid" id="detailGrid"></div>
+    </div>
+</aside>
+
+<!-- Modal do Cronograma -->
+<div class="modalbg" id="cronoModal" onclick="if(event.target===this)closeCronograma()">
+    <div class="modalcard">
+        <header>
+            <h3 id="cronoTitle">Cronograma de metas e etapas</h3>
+            <button class="modalclose" onclick="closeCronograma()">✕</button>
+        </header>
+        <small class="note">Barras azuis = metas · barras cinzas = etapas dentro de cada meta.</small>
+        <div class="cronoWrap"><div id="cronoBody"></div></div>
+    </div>
+</div>
+
+</main>
+
+<script>
+const API_BASE="https://api.transferegov.gestao.gov.br/ted";
+const SIGLA_UNIDADE="IPEA"; 
+let rows=[];
+
+/* Lógica do Resizer do Side Panel */
+const sidePanelEl = document.getElementById("sidePanel");
+const resizerEl = document.getElementById("resizer");
+let isResizing = false;
+
+resizerEl.addEventListener("mousedown", (e) => {
+    isResizing = true;
+    document.body.style.cursor = "ew-resize";
+    document.body.style.userSelect = "none";
+    resizerEl.classList.add("active");
+});
+
+document.addEventListener("mousemove", (e) => {
+    if (!isResizing) return;
+    let newWidth = window.innerWidth - e.clientX;
+    if (newWidth < 400) newWidth = 400; 
+    if (newWidth > window.innerWidth * 0.95) newWidth = window.innerWidth * 0.95;
+    sidePanelEl.style.width = newWidth + "px";
+});
+
+document.addEventListener("mouseup", () => {
+    if (isResizing) {
+        isResizing = false;
+        document.body.style.cursor = "";
+        document.body.style.userSelect = "";
+        resizerEl.classList.remove("active");
+    }
+});
+
+/* UX Functions */
+function showToast(msg) {
+    const tc = document.getElementById("toast-container");
+    const t = document.createElement("div");
+    t.className = "toast";
+    t.innerHTML = `<span>${msg}</span><button style="all:unset;cursor:pointer;font-size:16px" onclick="this.parentElement.remove()">✕</button>`;
+    tc.appendChild(t);
+    setTimeout(() => { t.style.opacity = '0'; t.style.transform = 'translateX(100%)'; setTimeout(() => t.remove(), 300); }, 5000);
+}
+function clearFilters(){
+    document.getElementById("search").value = "";
+    document.getElementById("unidade").value = "";
+    document.getElementById("status").value = "";
+    document.getElementById("year").value = "";
+    document.getElementById("risk").value = "";
+    document.getElementById("papel").value = "";
+    render();
+    showToast("Filtros limpos com sucesso.");
+}
+function openPanel(){ document.getElementById("sideOverlay").classList.add("open"); document.getElementById("sidePanel").classList.add("open"); }
+function closePanel(){ document.getElementById("sideOverlay").classList.remove("open"); document.getElementById("sidePanel").classList.remove("open"); }
+
+/* Formatação e Regras de Negócio */
+function fmt(v){return v.toLocaleString("pt-BR",{style:"currency",currency:"BRL",maximumFractionDigits:0})}
+function date(s){return new Date(s+"T12:00:00")}
+function pctTime(r){let a=date(r.start),b=date(r.end),n=new Date();return Math.max(0,Math.min(100,(n-a)/(b-a)*100))}
+const FINALIZADOS=["Concluído","Concluido","Cancelado","Extinto","Rescindido"];
+function esc(s){return String(s??"").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]))}
+function cmpEtapa(a,b){
+    let na=a.numero!=null?Number(a.numero):null, nb=b.numero!=null?Number(b.numero):null;
+    if(na!=null&&nb!=null&&na!==nb)return na-nb;
+    if(na!=null&&nb==null)return -1;
+    if(na==null&&nb!=null)return 1;
+    return (a.inicio||"").localeCompare(b.inicio||"");
+}
+function finalizacaoOf(r){
+    if(FINALIZADOS.includes(r.status))return{classe:"ok",label:"Finalizado (oficial)"};
+    if(r.repasse!=null&&r.repasse>=100)return{classe:"ok",label:"Provável finalizado (repasse 100%)"};
+    if((date(r.end)-new Date())/864e5<0)return{classe:"bad",label:"Vencido — finalização não registrada"};
+    return null;
+}
+function riskOf(r){
+    if(FINALIZADOS.includes(r.status))return"ok";
+    let diasRestantes=(date(r.end)-new Date())/864e5;
+    if(diasRestantes<0){
+        if(r.repasse!=null&&r.repasse>=100)return"attention";
+        return"critical";
+    }
+    if(r.repasse!=null&&r.repasse<30&&diasRestantes<=90)return"critical";
+    if(diasRestantes<=60)return"attention";
+    if(r.repasse!=null&&r.repasse<50&&pctTime(r)>70)return"attention";
+    return"ok"
+}
+function riskLabel(x){return x==="critical"?"Crítico":x==="attention"?"Atenção":"Normal"}
+function roleLabel(x){return x==="entrada"?"Entrada":x==="acompanhamento"?"Acompanhamento":"Saída"}
+
+let debTimer=null;
+function renderDebounced(){clearTimeout(debTimer);debTimer=setTimeout(render,250)}
+
+/* Filtros */
+function filtered(){
+    let q=document.getElementById("search").value.toLowerCase(),
+        u=document.getElementById("unidade").value,
+        s=document.getElementById("status").value,
+        y=document.getElementById("year").value,
+        k=document.getElementById("risk").value,
+        p=document.getElementById("papel").value;
+    return rows.filter(r=>(!q||[r.ted,r.obj].join(" ").toLowerCase().includes(q))&&
+                        (!u||r.unit===u)&&
+                        (!s||r.status===s)&&
+                        (!y||r.start.slice(0,4)===y)&&
+                        (!k||riskOf(r)===k)&&
+                        (!p||r.role===p))
+}
+
+/* Renderização Geral */
+function render(){
+    let data=filtered(); 
+    document.getElementById("cTotal").textContent=data.length;
+    document.getElementById("cValue").textContent=fmt(data.reduce((a,r)=>a+r.value,0));
+    
+    let vSaida=data.filter(r=>r.role==="saida").reduce((a,r)=>a+r.value,0),
+        vEntrada=data.filter(r=>r.role==="entrada").reduce((a,r)=>a+r.value,0),
+        vAcomp=data.filter(r=>r.role==="acompanhamento").reduce((a,r)=>a+r.value,0);
+    
+    document.getElementById("cValue").nextElementSibling.textContent=`Saída ${fmt(vSaida)} · Entrada ${fmt(vEntrada)}${vAcomp?` · Acomp. ${fmt(vAcomp)}`:""}`;
+    document.getElementById("cExec").textContent=data.filter(r=>!FINALIZADOS.includes(r.status)).length;
+    document.getElementById("cCritical").textContent=data.filter(r=>riskOf(r)==="critical").length;
+    let n=new Date();
+    document.getElementById("cSoon").textContent=data.filter(r=>(date(r.end)-n)/864e5>=0&&(date(r.end)-n)/864e5<=60).length;
+    
+    renderYears(data); renderLegend(data); renderGantt(data); renderTable(data);
+}
+
+function renderYears(data){
+    let m={};data.forEach(r=>{m[r.start.slice(0,4)]=m[r.start.slice(0,4)]||{saida:0,entrada:0,acompanhamento:0};m[r.start.slice(0,4)][r.role]+=r.value});
+    let years=Object.keys(m).sort(),max=Math.max(...years.flatMap(y=>[m[y].saida,m[y].entrada,m[y].acompanhamento]),1);
+    let cores={saida:"var(--accent)",entrada:"var(--warn)",acompanhamento:"#98a2b3"};
+    document.getElementById("yearChart").innerHTML=years.map(y=>{
+        let v=m[y];
+        let bars=["saida","entrada","acompanhamento"].map(k=>`<div class="bar" style="height:${Math.max(4,(v[k]||0)/max*140)}px;width:18px;background:${cores[k]}" title="${roleLabel(k)}: ${fmt(v[k]||0)}"></div>`).join("");
+        return `<div class="barcol"><div class="barvalue">${fmt(v.saida+v.entrada+v.acompanhamento)}</div><div style="display:flex;gap:4px;align-items:end;justify-content:center;height:140px">${bars}</div><div class="barlabel">${y}</div></div>`
+    }).join("")||"<small style='padding:20px;color:var(--muted)'>Nenhum dado para o filtro selecionado.</small>"
+}
+
+function renderLegend(data){
+    let c={};data.forEach(r=>c[r.status]=(c[r.status]||0)+1);
+    let palette=["#12b76a","#f79009","#d92d20","#98a2b3","#175cd3","#7a5af8","#0e9384","#ee46bc"];
+    let entries=Object.entries(c), total=entries.reduce((a,[,v])=>a+v,0)||1;
+    let donut=document.querySelector(".donut");
+    if(entries.length){
+        let acc=0;
+        let segs=entries.map(([k,v],i)=>{let from=acc/total*100;acc+=v;return `${palette[i%palette.length]} ${from.toFixed(2)}% ${(acc/total*100).toFixed(2)}%`});
+        donut.style.background=`conic-gradient(${segs.join(",")})`;
+    }else{
+        donut.style.background="";
+    }
+    document.getElementById("legend").innerHTML=entries.map(([k,v],i)=>`<div><span><i class="dot" style="background:${palette[i%palette.length]}"></i>${esc(k)}</span><b>${v}</b></div>`).join("")||"<small style='color:var(--muted)'>Nenhum dado.</small>"
+}
+
+function renderGantt(data){
+    if(!data.length){document.getElementById("gantt").innerHTML="<p style='color:var(--muted)'>Sem dados para os filtros atuais.</p>";return}
+    let min=new Date(Math.min(...data.map(r=>date(r.start)))),max=new Date(Math.max(...data.map(r=>date(r.end))));min.setMonth(0,1);max.setMonth(11,31);
+    let mesesNomes=["Jan","Fev","Mar","Abr","Mai","Jun","Jul","Ago","Set","Out","Nov","Dez"];
+    let meses=[],cursor=new Date(min);
+    while(cursor<=max){meses.push({label:mesesNomes[cursor.getMonth()],ano:cursor.getFullYear(),virada:cursor.getMonth()===0});cursor.setMonth(cursor.getMonth()+1)}
+    let n=meses.length,colPct=100/n;
+    let minWidth=Math.max(900,250+n*36);
+    let monthsHtml=meses.map(m=>`<div style="${m.virada?"border-left:2px solid var(--accent);font-weight:700;color:var(--text)":""}">${m.label}${m.virada?"/"+String(m.ano).slice(2):""}</div>`).join("");
+    let head=`<div class="ghead" style="min-width:${minWidth}px"><div class="name"><b>TED / Unidade</b></div><div class="months" style="grid-template-columns:repeat(${n},1fr)">${monthsHtml}</div></div>`;
+    let gridBg=`repeating-linear-gradient(to right,transparent 0,transparent calc(${colPct}% - 1px),#eef2f6 calc(${colPct}% - 1px),#eef2f6 ${colPct}%)`;
+    let body=data.map(r=>{
+        let left=(date(r.start)-min)/(max-min)*100,w=(date(r.end)-date(r.start))/(max-min)*100,cl=riskOf(r),lbl=r.repasse!=null?r.repasse+"%":Math.round(pctTime(r))+"%",icone=r.role==='entrada'?'⬇':r.role==='acompanhamento'?'🔎':'⬆';
+        return `<div class="grow" style="min-width:${minWidth}px"><div class="name" title="${roleLabel(r.role)}">${icone} <b>${esc(r.ted)}</b><br><small style="color:var(--muted)">${esc(r.unit)}</small></div><div class="timeline" style="background:${gridBg}"><div class="task ${cl==='critical'?'bad':cl==='attention'?'warn':''}" style="left:${left}%;width:${Math.max(w,1)}%"> ${lbl}</div></div></div>`
+    }).join("");
+    document.getElementById("gantt").innerHTML=head+body
+}
+
+function renderTable(data){
+    document.getElementById("tbody").innerHTML=data.map((r,i)=>{
+        let k=riskOf(r),badge=r.role==='entrada'?'attention':r.role==='acompanhamento'?'ok':'neutral';
+        return `<tr style="cursor:pointer" onclick="showDetail(${r.idPlanoAcao})">
+            <td><span class="status ${badge}">${roleLabel(r.role)}</span></td>
+            <td><b>${esc(r.ted)}</b></td>
+            <td>${esc(r.unit)}</td>
+            <td style="max-width:280px;overflow:hidden;text-overflow:ellipsis" title="${esc(r.obj)}">${esc(r.obj)}</td>
+            <td>${fmt(r.value)}</td>
+            <td>${date(r.end).toLocaleDateString("pt-BR")}</td>
+            <td><span class="status ${k}">${riskLabel(k)}</span></td>
+            <td>${esc(r.status)}</td>
+            <td style="text-align:right">
+                <button class="btn-action btn-icon" title="Ver detalhes">
+                    <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M2 12s3-7 10-7 10 7 10 7-3 7-10 7-10-7-10-7Z"/><circle cx="12" cy="12" r="3"/></svg>
+                </button>
+            </td>
+        </tr>`
+    }).join("")
+}
+
+/* Detalhes e UX Secundária */
+function fmtDate(s){return s?date(s).toLocaleDateString("pt-BR"):"—"}
+
+function metasHtml(r){
+    let metas=r.metas||[];
+    if(!metas.length)return `<div class="detailitem full-width" style="text-transform:none">Nenhuma meta cadastrada na API para este TED.</div>`;
+    let hoje=new Date();
+    let blocks=metas.map((m,idx)=>{
+        let sub=m.quantidade!=null?` · ${m.quantidade}${m.unidade?" "+m.unidade:""}`:"";
+        
+        /* Ordenação por número da etapa (fallback: data de início) */
+        let etapasOrdenadas = (m.etapas||[]).slice().sort(cmpEtapa);
+
+        let qtdEtapas=etapasOrdenadas.length;
+        let etapasHtml=qtdEtapas?etapasOrdenadas.map(e=>{
+            let dFim = date(e.fim);
+            let diasRestantes = (dFim - hoje) / 864e5;
+            let isFinalizado = FINALIZADOS.includes(r.status);
+            
+            let htmlMsg = "";
+            let cor = "";
+
+            if (diasRestantes < 0 && !isFinalizado) {
+                cor = 'color:var(--bad)';
+                htmlMsg = '<br><small>⚠️ Possivelmente em atraso</small>';
+            } else if (diasRestantes >= 0 && diasRestantes < 15 && !isFinalizado) {
+                cor = 'color:var(--warn)';
+                htmlMsg = '<br><small>⚠️ Atenção: faltam menos de 15 dias para o prazo final.</small>';
+            }
+
+            return `<li><span>${esc(e.nome)}${e.descricao?` — ${esc(e.descricao)}`:""}</span><b style="${cor}">${fmtDate(e.inicio)} → ${fmtDate(e.fim)} ${htmlMsg}</b></li>`
+        }).join(""):'<li><span>Sem etapas cadastradas</span></li>';
+        
+        return `<div class="metaitem"><button class="metahead" onclick="this.closest('.metaitem').classList.toggle('open')"><span class="chev">▸</span><span class="metaheadtext"><h4>${esc(m.nome)}</h4><div class="metameta">${fmtDate(m.inicio)} → ${fmtDate(m.fim)}${sub}</div></span><span class="metacount">${qtdEtapas} etapa${qtdEtapas===1?"":"s"}</span></button><ul class="etapaslist">${etapasHtml}</ul></div>`;
+    }).join("");
+    return `<div class="detailitem full-width" style="border:none;background:transparent;padding:0"><div style="display:flex;justify-content:space-between;align-items:center;margin-top:10px"><b>Metas e etapas (${metas.length})</b><div style="display:flex;gap:8px"><button class="btn-action" onclick="toggleAllMetas(this)" data-open="0">Expandir todas</button><button class="btn-action" onclick="openCronograma(${r.idPlanoAcao})">📅 Gantt Metas</button></div></div><div class="metaslist">${blocks}</div></div>`;
+}
+
+function toggleAllMetas(btn){
+    let abrir=btn.dataset.open==="0";
+    document.querySelectorAll("#detailGrid .metaitem").forEach(el=>el.classList.toggle("open",abrir));
+    btn.dataset.open=abrir?"1":"0";
+    btn.textContent=abrir?"Recolher todas":"Expandir todas";
+}
+
+function showDetail(id){
+    let r=rows.find(x=>x.idPlanoAcao===id);
+    if(!r)return;
+    let k=riskOf(r);
+    document.getElementById("detailTitle").textContent=`TED ${r.ted}`;
+    document.getElementById("detailGrid").innerHTML=`
+        <div class="detailitem full-width"><b>Objeto</b><span style="font-size:14px;color:var(--text);line-height:1.5">${esc(r.obj)}</span></div>
+        
+        <!-- Seção de Raio-X com Lazy Loading -->
+        <div class="detailitem full-width" style="background:#fff; border-color:var(--accent);">
+            <div style="display:flex; justify-content:space-between; align-items:center">
+                <b style="margin:0; color:var(--accent)">Raio-X Gerencial</b>
+                <button class="btn-action" style="border-color:var(--accent); color:var(--accent)" onclick="fetchExtraData(${r.idPlanoAcao}, this)">⚡ Buscar Aditivos e Empenhos</button>
+            </div>
+            <div id="extraDataBox-${r.idPlanoAcao}" class="raio-x-box" style="display:none; margin-top:12px;"></div>
+        </div>
+
+        <div class="detailitem"><b>Papel do IPEA</b>${r.role==='entrada'?'Executor (Recebe recurso)':r.role==='acompanhamento'?'Monitoramento':'Descentralizador (Repassa recurso)'}</div>
+        <div class="detailitem"><b>Contraparte</b>${esc(r.unit)}</div>
+        <div class="detailitem"><b>Valor Total</b><span style="font-size:16px;font-weight:600">${fmt(r.value)}</span></div>
+        <div class="detailitem"><b>Situação</b>${esc(r.status)}</div>
+        <div class="detailitem"><b>Aferição de Finalização</b>${(()=>{let f=finalizacaoOf(r);return f?`<span class="status ${f.classe==="bad"?"critical":f.classe}" style="margin-top:4px;display:inline-block">${f.label}</span>`:"Em andamento dentro da vigência"})()}</div>
+        <div class="detailitem"><b>Vigência</b>${fmtDate(r.start)} → ${fmtDate(r.end)}</div>
+        <div class="detailitem"><b>Risco Calculado</b><span class="status ${k}" style="margin-top:4px;display:inline-block">${riskLabel(k)}</span></div>
+        <div class="detailitem full-width"><b>Repasse (Proxy Financeiro via N.C.)</b>${r.repasse!=null?r.repasse+"%":"Dado não disponível"}<div class="progress"><span style="width:${r.repasse??0}%"></span></div></div>
+        ${metasHtml(r)}
+    `;
+    openPanel();
+}
+
+async function fetchExtraData(idPlanoAcao, btnElement) {
+    btnElement.textContent = "Consultando API...";
+    btnElement.disabled = true;
+    let box = document.getElementById(`extraDataBox-${idPlanoAcao}`);
+    box.style.display = "block";
+    box.innerHTML = `<span style="color:var(--muted)">Acessando Transferegov...</span>`;
+
+    let aditivos = [], empenhos = [], falhas = [];
+    try {
+        aditivos = await pgFetchAll(`/termo_aditivo?id_plano_acao=eq.${idPlanoAcao}`);
+    } catch(e) { falhas.push("termos aditivos"); }
+    try {
+        empenhos = await pgFetchAll(`/empenho?id_plano_acao=eq.${idPlanoAcao}`);
+    } catch(e) { falhas.push("empenhos"); }
+
+    try {
+        let avisoFalha = falhas.length ? `<div style="grid-column:1/-1;color:var(--warn)">⚠️ Falha ao consultar: ${falhas.join(" e ")}. Os dados abaixo podem estar incompletos.</div>` : "";
+
+        let html = `<div style="display:grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap:16px">${avisoFalha}`;
+
+        // Bloco Termos Aditivos
+        html += `<div><strong>Termos Aditivos: ${aditivos.length}</strong>`;
+        if(aditivos.length > 0) {
+            html += `<ul>`;
+            aditivos.forEach(a => {
+                let num = a.nr_termo_aditivo || a.numero || "S/N";
+                let dt = a.dt_assinatura || a.data_assinatura;
+                html += `<li>Aditivo nº ${esc(num)} <br><small style="color:var(--muted)">Assinatura: ${dt ? fmtDate(dt) : "N/I"}</small></li>`;
+            });
+            html += `</ul>`;
+        } else {
+            html += `<div style="margin-top:4px; color:var(--muted)">Nenhum aditivo registrado.</div>`;
+        }
+        html += `</div>`;
+
+        // Bloco Execução Financeira (Empenhos)
+        html += `<div><strong>Empenhos Lançados: ${empenhos.length}</strong>`;
+        if(empenhos.length > 0) {
+            let temColuna = Object.prototype.hasOwnProperty.call(empenhos[0],"vl_empenho") || Object.prototype.hasOwnProperty.call(empenhos[0],"valor");
+            if(temColuna) {
+                let total = empenhos.reduce((acc, e) => acc + Number(e.vl_empenho || e.valor || 0), 0);
+                html += `<div style="margin-top:8px; font-size:15px; font-weight:700; color:var(--good)">${fmt(total)}</div>`;
+            } else {
+                html += `<div style="margin-top:4px; color:var(--warn)">${empenhos.length} empenho(s) encontrados, mas a coluna de valor não foi reconhecida no schema atual da API.</div>`;
+            }
+        } else {
+            html += `<div style="margin-top:4px; color:var(--muted)">Nenhum empenho direto encontrado.</div>`;
+        }
+        html += `</div></div>`;
+
+        box.innerHTML = html;
+        btnElement.style.display = 'none'; 
+    } catch (e) {
+        box.innerHTML = `<span style="color:var(--bad)">Não foi possível carregar os dados extras neste momento.</span>`;
+        btnElement.textContent = "Tentar Novamente";
+        btnElement.disabled = false;
+    }
+}
+
+function openCronograma(id){
+    let r=rows.find(x=>x.idPlanoAcao===id);
+    if(!r)return;
+    let metas=r.metas||[];
+    if(!metas.length)return;
+    document.getElementById("cronoTitle").textContent=`Cronograma — TED ${r.ted}`;
+    let todasDatas=[];
+    metas.forEach(m=>{if(m.inicio)todasDatas.push(date(m.inicio));if(m.fim)todasDatas.push(date(m.fim));
+    (m.etapas||[]).forEach(e=>{if(e.inicio)todasDatas.push(date(e.inicio));if(e.fim)todasDatas.push(date(e.fim))})});
+    if(!todasDatas.length)return;
+    let min=new Date(Math.min(...todasDatas)),max=new Date(Math.max(...todasDatas));min.setMonth(0,1);max.setMonth(11,31);
+    let mesesNomes=["Jan","Fev","Mar","Abr","Mai","Jun","Jul","Ago","Set","Out","Nov","Dez"];
+    let meses=[],cursor=new Date(min);
+    while(cursor<=max){meses.push({label:mesesNomes[cursor.getMonth()],ano:cursor.getFullYear(),virada:cursor.getMonth()===0});cursor.setMonth(cursor.getMonth()+1)}
+    let n=meses.length,minWidth=Math.max(820,250+n*36);
+    let monthsHtml=meses.map(m=>`<div style="padding:8px;border-left:1px solid var(--line);${m.virada?"border-left:2px solid var(--accent);font-weight:700;color:var(--text)":""}">${m.label}${m.virada?"/"+String(m.ano).slice(2):""}</div>`).join("");
+    let head=`<div class="cronoRow head" style="min-width:${minWidth}px"><div class="cronoName">Meta / Etapa</div><div style="display:grid;grid-template-columns:repeat(${n},1fr)">${monthsHtml}</div></div>`;
+    let barra=(ini,fim,label,cls)=>{if(!ini||!fim)return "";let left=(date(ini)-min)/(max-min)*100,w=(date(fim)-date(ini))/(max-min)*100;return `<div class="cronoBar ${cls}" style="left:${left}%;width:${Math.max(w,0.6)}%" title="${label}: ${fmtDate(ini)} → ${fmtDate(fim)}">${label}</div>`};
+    
+    let linhas=metas.map((m,idx)=>{
+        let metaRow=`<div class="cronoRow" style="min-width:${minWidth}px;background:#fff"><div class="cronoName"><b>M${idx+1}.</b> ${esc(m.nome)}</div><div class="cronoTrack">${barra(m.inicio,m.fim,"Meta","meta")}</div></div>`;
+        
+        /* Ordenação por número da etapa (fallback: data de início) */
+        let etapasOrdenadas = (m.etapas || []).slice().sort(cmpEtapa);
+
+        let etapaRows=etapasOrdenadas.map((e,ei)=>`<div class="cronoRow" style="min-width:${minWidth}px"><div class="cronoName" style="padding-left:24px;color:var(--muted)" title="${esc(e.nome||"Etapa "+(ei+1))}">↳ ${esc(e.nome||"Etapa "+(ei+1))}</div><div class="cronoTrack">${barra(e.inicio,e.fim,"Etapa","etapa")}</div></div>`).join("");
+        return metaRow+etapaRows;
+    }).join("");
+
+    document.getElementById("cronoBody").innerHTML=head+linhas;
+    document.getElementById("cronoModal").classList.add("open");
+}
+function closeCronograma(){document.getElementById("cronoModal").classList.remove("open")}
+
+/* Exportação */
+function toCSVField(v){let s=String(v??"");if(/["\n,;]/.test(s))s='"'+s.replace(/"/g,'""')+'"';return s}
+function exportCSV(){
+    let data=filtered();
+    if(!data.length){showToast("Nenhum TED para exportar com os filtros atuais.");return}
+    let hoje=new Date();
+    let linhas=data.slice().sort((a,b)=>date(a.end)-date(b.end)).map(r=>{
+        let dias=Math.round((date(r.end)-hoje)/86400000);
+        return[
+            r.idPlanoAcao,roleLabel(r.role),r.ted,r.unit,r.obj.replace(/\s+/g," ").trim(),
+            r.value,r.start,r.end,dias,r.status,riskLabel(riskOf(r)),r.repasse!=null?r.repasse:"",
+            "","","",""
+        ].map(toCSVField).join(",")
+    });
+    let header=["ID Plano de Ação","Papel do IPEA","TED","Contraparte","Objeto","Valor Total (R$)","Início Vigência","Fim Vigência","Dias Restantes","Situação","Risco","Repasse Financeiro (%)","Coordenador (Preencher)","Fiscal (Preencher)","Última Cobrança","Observações"].map(toCSVField).join(",");
+    let csv="\uFEFF"+[header,...linhas].join("\r\n");
+    let blob=new Blob([csv],{type:"text/csv;charset=utf-8;"});
+    let url=URL.createObjectURL(blob);
+    let a=document.createElement("a");
+    a.href=url;a.download=`teds_ipea_cobranca_fiscais_${new Date().toISOString().slice(0,10)}.csv`;
+    document.body.appendChild(a);a.click();document.body.removeChild(a);
+    URL.revokeObjectURL(url);
+    showToast("Planilha CSV baixada com sucesso!");
+}
+
+/* API Fetchers */
+async function pgFetch(path){
+    let res=await fetch(API_BASE+path);
+    if(!res.ok&&res.status!==206)throw Error("HTTP "+res.status+" em "+path);
+    return res.json();
+}
+async function pgFetchAll(path){
+    let pageSize=1000, offset=0, all=[], guard=0;
+    while(true){
+        let sep=path.includes("?")?"&":"?";
+        let page=await pgFetch(`${path}${sep}limit=${pageSize}&offset=${offset}`);
+        if(!Array.isArray(page)||!page.length)break;
+        all=all.concat(page);
+        if(page.length<pageSize)break;
+        offset+=pageSize;
+        if(++guard>50)break;
+    }
+    return all;
+}
+async function fetchInChunks(ids,makePath,chunkSize=200){
+    let lotes=[];
+    for(let i=0;i<ids.length;i+=chunkSize)lotes.push(ids.slice(i,i+chunkSize));
+    if(!lotes.length)return[];
+    let partes=await Promise.all(lotes.map(l=>pgFetchAll(makePath(l))));
+    return partes.flat();
+}
+
+async function loadSaidaRows(){
+    let progs=await pgFetchAll(`/programa?or=(sigla_unidade_descentralizadora.eq.${SIGLA_UNIDADE},unidade_descentralizadora.ilike.*${SIGLA_UNIDADE}*)&select=id_programa,tx_nome_programa,unidade_descentralizadora&order=id_programa.asc`);
+    if(!Array.isArray(progs)||!progs.length)return [];
+    let idsPrograma=progs.map(p=>p.id_programa);
+    let cols="id_plano_acao,id_programa,sq_instrumento,aa_instrumento,unidade_descentralizada,unidade_responsavel_execucao,vl_total_plano_acao,dt_inicio_vigencia,dt_fim_vigencia,tx_objeto_plano_acao,tx_situacao_plano_acao";
+    let planos=await pgFetchAll(`/plano_acao?id_programa=in.(${idsPrograma.join(",")})&select=${cols}&order=id_plano_acao.asc`);
+    return planos.filter(x=>x.dt_inicio_vigencia&&x.dt_fim_vigencia).map(x=>({
+        idPlanoAcao:x.id_plano_acao,role:"saida",ted:x.sq_instrumento?`${x.sq_instrumento}/${x.aa_instrumento??""}`:`PA ${x.id_plano_acao}`,
+        unit:x.unidade_responsavel_execucao??x.unidade_descentralizada??"—",obj:x.tx_objeto_plano_acao??"—",value:Number(x.vl_total_plano_acao??0),
+        start:String(x.dt_inicio_vigencia).slice(0,10),end:String(x.dt_fim_vigencia).slice(0,10),status:x.tx_situacao_plano_acao??"—",repasse:null
+    }));
+}
+async function loadEntradaRows(){
+    let cols="id_plano_acao,id_programa,sq_instrumento,aa_instrumento,unidade_descentralizada,sigla_unidade_descentralizada,unidade_responsavel_execucao,sigla_unidade_responsavel_execucao,vl_total_plano_acao,dt_inicio_vigencia,dt_fim_vigencia,tx_objeto_plano_acao,tx_situacao_plano_acao";
+    let planos=await pgFetchAll(`/plano_acao?or=(sigla_unidade_descentralizada.eq.${SIGLA_UNIDADE},sigla_unidade_responsavel_execucao.eq.${SIGLA_UNIDADE})&select=${cols}&order=id_plano_acao.asc`);
+    if(!Array.isArray(planos)||!planos.length)return [];
+    let idsPrograma=[...new Set(planos.map(p=>p.id_programa).filter(Boolean))];
+    let progMap={};
+    if(idsPrograma.length){
+        let progs=await pgFetchAll(`/programa?id_programa=in.(${idsPrograma.join(",")})&select=id_programa,tx_nome_programa,sigla_unidade_descentralizadora,unidade_descentralizadora`);
+        progs.forEach(p=>progMap[p.id_programa]=p);
+    }
+    return planos.filter(x=>x.dt_inicio_vigencia&&x.dt_fim_vigencia).map(x=>{
+        let prog=progMap[x.id_programa]||{};
+        return{
+            idPlanoAcao:x.id_plano_acao,role:"entrada",ted:x.sq_instrumento?`${x.sq_instrumento}/${x.aa_instrumento??""}`:`PA ${x.id_plano_acao}`,
+            unit:prog.unidade_descentralizadora??prog.sigla_unidade_descentralizadora??"—",obj:x.tx_objeto_plano_acao??"—",
+            value:Number(x.vl_total_plano_acao??0),start:String(x.dt_inicio_vigencia).slice(0,10),end:String(x.dt_fim_vigencia).slice(0,10),
+            status:x.tx_situacao_plano_acao??"—",repasse:null
+        }
+    });
+}
+async function loadAcompanhamentoRows(jaVistos){
+    let progs=await pgFetchAll(`/programa?or=(sigla_unidade_responsavel_acompanhamento.eq.${SIGLA_UNIDADE},unidade_responsavel_acompanhamento.ilike.*${SIGLA_UNIDADE}*)&select=id_programa,tx_nome_programa,sigla_unidade_descentralizadora,unidade_descentralizadora`);
+    if(!Array.isArray(progs)||!progs.length)return [];
+    let idsPrograma=progs.map(p=>p.id_programa);
+    let progMap={};progs.forEach(p=>progMap[p.id_programa]=p);
+    let cols="id_plano_acao,id_programa,sq_instrumento,aa_instrumento,unidade_descentralizada,unidade_responsavel_execucao,vl_total_plano_acao,dt_inicio_vigencia,dt_fim_vigencia,tx_objeto_plano_acao,tx_situacao_plano_acao";
+    let planos=await pgFetchAll(`/plano_acao?id_programa=in.(${idsPrograma.join(",")})&select=${cols}&order=id_plano_acao.asc`);
+    return planos.filter(x=>x.dt_inicio_vigencia&&x.dt_fim_vigencia&&!jaVistos.has(x.id_plano_acao)).map(x=>{
+        let prog=progMap[x.id_programa]||{};
+        return{
+            idPlanoAcao:x.id_plano_acao,role:"acompanhamento",ted:x.sq_instrumento?`${x.sq_instrumento}/${x.aa_instrumento??""}`:`PA ${x.id_plano_acao}`,
+            unit:prog.unidade_descentralizadora??prog.sigla_unidade_descentralizadora??x.unidade_responsavel_execucao??"—",
+            obj:x.tx_objeto_plano_acao??"—",value:Number(x.vl_total_plano_acao??0),start:String(x.dt_inicio_vigencia).slice(0,10),
+            end:String(x.dt_fim_vigencia).slice(0,10),status:x.tx_situacao_plano_acao??"—",repasse:null
+        }
+    });
+}
+
+async function loadApi(){
+    showToast("Carregando dados da API do Transferegov, aguarde...");
+    try{
+        let[saidaRows,entradaRows]=await Promise.all([
+            loadSaidaRows().catch(e=>{console.warn("Falha saída:",e);return[]}),
+            loadEntradaRows().catch(e=>{console.warn("Falha entrada:",e);return[]})
+        ]);
+        let jaVistos=new Set([...saidaRows,...entradaRows].map(r=>r.idPlanoAcao));
+        let acompRows=await loadAcompanhamentoRows(jaVistos).catch(e=>{console.warn("Falha acomp:",e);return[]});
+        
+        if(!saidaRows.length&&!entradaRows.length&&!acompRows.length) throw Error(`Nenhum TED encontrado para ${SIGLA_UNIDADE}.`);
+        let novasRows=[...saidaRows,...entradaRows,...acompRows];
+
+        // Calculo de Repasse (Proxy via Nota Credito)
+        try{
+            let planoIds=novasRows.map(r=>r.idPlanoAcao);
+            let notas=await fetchInChunks(planoIds,l=>`/nota_credito?id_plano_acao=in.(${l.join(",")})&select=id_nota,id_plano_acao`);
+            if(notas.length){
+                let notaIds=[...new Set(notas.map(n=>n.id_nota))];
+                let eventos=await fetchInChunks(notaIds,l=>`/evento?id_nota=in.(${l.join(",")})&select=id_nota,vl_evento`);
+                let somaPorNota={}, somaPorPlano={};
+                eventos.forEach(e=>{somaPorNota[e.id_nota]=(somaPorNota[e.id_nota]||0)+Number(e.vl_evento||0)});
+                notas.forEach(n=>{somaPorPlano[n.id_plano_acao]=(somaPorPlano[n.id_plano_acao]||0)+(somaPorNota[n.id_nota]||0)});
+                novasRows.forEach(r=>{if(somaPorPlano[r.idPlanoAcao]!=null&&r.value>0){r.repasse=Math.round(Math.min(100,somaPorPlano[r.idPlanoAcao]/r.value*100))}});
+            }
+        }catch(e){console.warn("Falha ao calcular repasse financeiro:",e);}
+
+        // Metas e Etapas
+        try{
+            let planoIds=novasRows.map(r=>r.idPlanoAcao);
+            let metas=await fetchInChunks(planoIds,l=>`/plano_acao_meta?id_plano_acao=in.(${l.join(",")})&select=id_plano_acao,id_meta,nr_numero_meta,tx_nome_meta,tx_descricao_meta,tp_unidade_meta,nr_quantidade_meta,vl_valor_unitario_meta,dt_inicio_vigencia_meta,dt_fim_vigencia_meta`);
+            let etapas=[];
+            if(metas.length){
+                let metaIds=[...new Set(metas.map(m=>m.id_meta))];
+                etapas=await fetchInChunks(metaIds,l=>`/plano_acao_etapa?id_meta=in.(${l.join(",")})&select=id_etapa,id_meta,nr_numero_etapa,tx_nome_etapa,tx_descricao_etapa,nr_quantidade_etapa,vl_valor_unitario_etapa,dt_inicio_vigencia_etapa,dt_fim_vigencia_etapa,unidade_medida_etapa`);
+            }
+            let etapasPorMeta={};
+            etapas.forEach(e=>{(etapasPorMeta[e.id_meta]=etapasPorMeta[e.id_meta]||[]).push({numero:e.nr_numero_etapa,nome:e.tx_nome_etapa??`Etapa ${e.nr_numero_etapa??""}`,descricao:e.tx_descricao_etapa??"",quantidade:e.nr_quantidade_etapa,unidade:e.unidade_medida_etapa??"",inicio:String(e.dt_inicio_vigencia_etapa??"").slice(0,10),fim:String(e.dt_fim_vigencia_etapa??"").slice(0,10)})});
+            
+            Object.values(etapasPorMeta).forEach(list=>list.sort(cmpEtapa));
+            let metasPorPlano={};
+            metas.forEach(m=>{(metasPorPlano[m.id_plano_acao]=metasPorPlano[m.id_plano_acao]||[]).push({numero:m.nr_numero_meta,nome:m.tx_nome_meta??`Meta ${m.nr_numero_meta??""}`,descricao:m.tx_descricao_meta??"",quantidade:m.nr_quantidade_meta,unidade:m.tp_unidade_meta??"",inicio:String(m.dt_inicio_vigencia_meta??"").slice(0,10),fim:String(m.dt_fim_vigencia_meta??"").slice(0,10),etapas:etapasPorMeta[m.id_meta]||[]})});
+            novasRows.forEach(r=>{r.metas=(metasPorPlano[r.idPlanoAcao]||[]).sort(cmpEtapa)});
+        }catch(e){console.warn("Falha metas/etapas:",e);}
+
+        novasRows.sort((a,b)=>date(b.end)-date(a.end));
+        rows=novasRows;
+        populateFilters();
+        render();
+        showToast(`Carregamento concluído: ${rows.length} TEDs sincronizados.`);
+    }catch(e){
+        showToast(`Erro na API: ${e.message}`);
+    }
+}
+
+function populateFilters(){
+    let ys=[...new Set(rows.map(r=>r.start.slice(0,4)).filter(Boolean))].sort();
+    document.getElementById("year").innerHTML='<option value="">Todos os anos</option>'+ys.map(y=>`<option>${y}</option>`).join("");
+    
+    let sts=[...new Set(rows.map(r=>r.status).filter(Boolean))].sort();
+    document.getElementById("status").innerHTML='<option value="">Todas as situações</option>'+sts.map(s=>`<option>${s}</option>`).join("");
+
+    let unds=[...new Set(rows.map(r=>r.unit).filter(Boolean))].sort();
+    document.getElementById("unidade").innerHTML='<option value="">Todas as contrapartes</option>'+unds.map(u=>`<option>${u}</option>`).join("");
+}
+
+// Init
+render();
+loadApi();
+
+// Events
+document.addEventListener("keydown",e=>{
+    if(e.key==="Escape") { closeCronograma(); closePanel(); }
+});
+</script>
+</body>
+</html>
