@@ -1,0 +1,811 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap');
+
+/* =========================================================
+   1. TOKENS VISUAIS
+   ========================================================= */
+
+:root {
+    --ipea-bg: #f4f6f9;
+    --ipea-card: #ffffff;
+    --ipea-header: #101828;
+    --ipea-text: #182230;
+    --ipea-muted: #667085;
+    --ipea-line: #e4e7ec;
+    --ipea-primary: #175cd3;
+    --ipea-primary-dark: #124aa8;
+    --ipea-primary-light: #eff8ff;
+    --ipea-success: #12b76a;
+    --ipea-success-bg: #ecfdf3;
+    --ipea-warning: #f79009;
+    --ipea-warning-bg: #fffaeb;
+    --ipea-danger: #f04438;
+    --ipea-danger-bg: #fef3f2;
+    --ipea-neutral: #98a2b3;
+    --ipea-neutral-bg: #f2f4f7;
+}
+
+/* =========================================================
+   2. RESET E BASE DO DASHBOARD
+   ========================================================= */
+
+html,
+body,
+#app,
+.dashboard-container,
+.dashboard,
+.dashboard-content {
+    font-family: 'Inter', 'Segoe UI', Arial, sans-serif !important;
+    color: var(--ipea-text) !important;
+}
+
+html,
+body {
+    background: var(--ipea-bg) !important;
+}
+
+body {
+    margin: 0 !important;
+    overflow-x: hidden !important;
+}
+
+/* Remove fundo animado e gradientes herdados */
+body,
+.dashboard,
+.dashboard-bg,
+.dashboard-container,
+.dashboard-content,
+.ant-layout,
+.ant-layout-content {
+    background: var(--ipea-bg) !important;
+    background-image: none !important;
+    animation: none !important;
+}
+
+/* =========================================================
+   3. CABEÇALHO SUPERSET
+   ========================================================= */
+
+/* Barra superior principal */
+.ant-layout-header,
+header,
+.dashboard-header,
+[data-test="dashboard-header"] {
+    background: var(--ipea-header) !important;
+    background-image: none !important;
+    color: #ffffff !important;
+    border: none !important;
+    box-shadow: 0 2px 10px rgba(16, 24, 40, 0.15) !important;
+}
+
+/* Título do dashboard */
+.dashboard-header h1,
+.dashboard-header h2,
+.dashboard-header h3,
+.dashboard-header span,
+.dashboard-header a,
+[data-test="dashboard-header"] h1,
+[data-test="dashboard-header"] span {
+    color: #ffffff !important;
+}
+
+/* Título principal quando exibido na área do dashboard */
+.dashboard-title,
+.dashboard-header .dashboard-title,
+[data-test="dashboard-title"] {
+    color: #ffffff !important;
+    font-size: 24px !important;
+    font-weight: 700 !important;
+    letter-spacing: -0.4px !important;
+}
+
+/* Subtítulos */
+.dashboard-header p,
+.dashboard-header small,
+.dashboard-header .ant-typography-secondary {
+    color: #cbd5e1 !important;
+}
+
+/* Botões e ícones da barra superior */
+.dashboard-header button,
+.dashboard-header svg,
+.dashboard-header .anticon,
+[data-test="dashboard-header"] button,
+[data-test="dashboard-header"] svg {
+    color: #ffffff !important;
+}
+
+/* =========================================================
+   4. ÁREA PRINCIPAL
+   ========================================================= */
+
+.dashboard-content,
+.dashboard-grid,
+.dashboard-component {
+    background: transparent !important;
+}
+
+/* Espaçamento geral */
+.dashboard-content {
+    padding: 22px 28px !important;
+}
+
+/* Garante que as linhas do Superset não criem fundos indesejados */
+.dashboard-row,
+.grid-row,
+.dashboard-component-row {
+    background: transparent !important;
+}
+
+/* =========================================================
+   5. CARDS E CONTAINERS DOS GRÁFICOS
+   ========================================================= */
+
+.dashboard-component-chart-holder,
+.dashboard-component-chart-holder > div,
+.dashboard-chart,
+.chart-container,
+.slice_container,
+.dashboard-component {
+    border-radius: 14px !important;
+}
+
+/* Card principal dos gráficos */
+.dashboard-component-chart-holder {
+    background: var(--ipea-card) !important;
+    background-image: none !important;
+    border: 1px solid var(--ipea-line) !important;
+    box-shadow: 0 1px 3px rgba(16, 24, 40, 0.04) !important;
+    margin-bottom: 18px !important;
+    overflow: hidden !important;
+    transition: border-color 0.2s ease, box-shadow 0.2s ease !important;
+    backdrop-filter: none !important;
+    -webkit-backdrop-filter: none !important;
+    transform: none !important;
+    will-change: auto !important;
+}
+
+/* Hover discreto, sem levantar o card */
+.dashboard-component-chart-holder:hover {
+    background: var(--ipea-card) !important;
+    border-color: #cfd5df !important;
+    box-shadow: 0 3px 10px rgba(16, 24, 40, 0.07) !important;
+    transform: none !important;
+}
+
+/* Remove possíveis fundos translúcidos internos */
+.dashboard-component-chart-holder *,
+.dashboard-component-chart-holder::before,
+.dashboard-component-chart-holder::after {
+    backdrop-filter: none !important;
+}
+
+/* Espaçamento interno */
+.dashboard-component-chart-holder .chart-header,
+.dashboard-component-chart-holder .slice-header,
+.dashboard-component-chart-holder .chart-container {
+    background: transparent !important;
+}
+
+/* =========================================================
+   6. TÍTULOS DOS GRÁFICOS
+   ========================================================= */
+
+.chart-header,
+.slice-header,
+.header-title {
+    background: transparent !important;
+    background-image: none !important;
+}
+
+.chart-header {
+    width: 100% !important;
+    padding: 17px 18px 7px !important;
+    margin: 0 !important;
+    text-align: left !important;
+}
+
+.chart-header .header,
+.chart-header .header span,
+.header-title,
+.slice-header .header-title {
+    display: block !important;
+    width: 100% !important;
+    color: var(--ipea-text) !important;
+    background: none !important;
+    -webkit-background-clip: initial !important;
+    -webkit-text-fill-color: initial !important;
+    font-size: 16px !important;
+    font-weight: 700 !important;
+    line-height: 1.35 !important;
+    letter-spacing: -0.1px !important;
+    text-transform: none !important;
+}
+
+/* Subtítulos e descrições */
+.chart-header small,
+.chart-header .description,
+.slice-header .description,
+.dashboard-component-chart-holder .ant-typography-secondary {
+    color: var(--ipea-muted) !important;
+    font-size: 12px !important;
+}
+
+/* Menu de ações do gráfico */
+.chart-header .header-controls,
+.slice-header .header-controls,
+.chart-header button,
+.slice-header button {
+    color: var(--ipea-muted) !important;
+}
+
+.chart-header button:hover,
+.slice-header button:hover {
+    color: var(--ipea-primary) !important;
+    background: var(--ipea-primary-light) !important;
+}
+
+/* =========================================================
+   7. BIG NUMBERS
+   ========================================================= */
+
+.superset-legacy-chart-big-number,
+.echarts-big-number,
+.big-number-chart,
+[data-test="big-number-chart"] {
+    background: transparent !important;
+    color: var(--ipea-text) !important;
+}
+
+/* Valor principal */
+.superset-legacy-chart-big-number .header-line,
+.echarts-big-number .header-line,
+.big-number-chart .header-line {
+    display: block !important;
+    color: var(--ipea-text) !important;
+    background: none !important;
+    -webkit-background-clip: initial !important;
+    -webkit-text-fill-color: initial !important;
+    font-size: 32px !important;
+    font-weight: 800 !important;
+    line-height: 1.15 !important;
+    letter-spacing: -0.8px !important;
+    filter: none !important;
+    text-shadow: none !important;
+}
+
+/* Subtítulo do indicador */
+.superset-legacy-chart-big-number .subheader-line,
+.echarts-big-number .subheader-line,
+.big-number-chart .subheader-line {
+    display: block !important;
+    color: var(--ipea-muted) !important;
+    font-size: 12px !important;
+    font-weight: 500 !important;
+    letter-spacing: 0 !important;
+    text-transform: none !important;
+    margin-top: 6px !important;
+}
+
+/* Layout do indicador */
+.superset-legacy-chart-big-number,
+.echarts-big-number {
+    display: flex !important;
+    flex-direction: column !important;
+    justify-content: center !important;
+    align-items: flex-start !important;
+    padding: 17px !important;
+    min-height: 110px !important;
+    width: 100% !important;
+}
+
+/* =========================================================
+   8. FILTROS E CONTROLES
+   ========================================================= */
+
+/* Área dos filtros */
+.dashboard-filters-container,
+.native-filters,
+.native-filter-control {
+    background: var(--ipea-card) !important;
+    background-image: none !important;
+    border: 1px solid var(--ipea-line) !important;
+    border-radius: 14px !important;
+    box-shadow: 0 1px 3px rgba(16, 24, 40, 0.04) !important;
+    backdrop-filter: none !important;
+    -webkit-backdrop-filter: none !important;
+}
+
+/* Painel lateral de filtros */
+.dashboard-filters-container {
+    border-right: 1px solid var(--ipea-line) !important;
+}
+
+/* Rótulos dos filtros */
+.dashboard-filters-container label,
+.native-filter-control label,
+.ant-form-item-label > label {
+    color: var(--ipea-muted) !important;
+    font-size: 12px !important;
+    font-weight: 600 !important;
+}
+
+/* Inputs, selects e controles */
+.dashboard-filters-container input,
+.dashboard-filters-container select,
+.native-filter-control input,
+.native-filter-control select,
+.ant-select-selector,
+.ant-input,
+input.form-control,
+select.form-control {
+    height: 40px !important;
+    min-height: 40px !important;
+    background: #ffffff !important;
+    color: var(--ipea-text) !important;
+    border: 1px solid #d0d5dd !important;
+    border-radius: 9px !important;
+    box-shadow: none !important;
+    font-family: 'Inter', 'Segoe UI', Arial, sans-serif !important;
+    font-size: 13px !important;
+}
+
+/* Estado de foco */
+.dashboard-filters-container input:focus,
+.dashboard-filters-container select:focus,
+.native-filter-control input:focus,
+.native-filter-control select:focus,
+.ant-select-focused .ant-select-selector,
+.ant-input:focus {
+    border-color: var(--ipea-primary) !important;
+    box-shadow: 0 0 0 3px rgba(23, 92, 211, 0.12) !important;
+    outline: none !important;
+}
+
+/* Botões */
+button,
+.ant-btn {
+    min-height: 40px !important;
+    border-radius: 9px !important;
+    border: 1px solid #d0d5dd !important;
+    background: #ffffff !important;
+    color: var(--ipea-text) !important;
+    font-family: 'Inter', 'Segoe UI', Arial, sans-serif !important;
+    font-size: 13px !important;
+    font-weight: 600 !important;
+    box-shadow: none !important;
+    transition: background 0.2s ease, border-color 0.2s ease, color 0.2s ease !important;
+}
+
+button:hover,
+.ant-btn:hover {
+    color: var(--ipea-primary) !important;
+    border-color: var(--ipea-primary) !important;
+    background: var(--ipea-primary-light) !important;
+}
+
+/* Botão primário */
+button.primary,
+.ant-btn-primary,
+button[class*="primary"],
+[data-test="refresh-dashboard-button"] {
+    color: #ffffff !important;
+    background: var(--ipea-primary) !important;
+    border-color: var(--ipea-primary) !important;
+}
+
+button.primary:hover,
+.ant-btn-primary:hover,
+button[class*="primary"]:hover,
+[data-test="refresh-dashboard-button"]:hover {
+    color: #ffffff !important;
+    background: var(--ipea-primary-dark) !important;
+    border-color: var(--ipea-primary-dark) !important;
+}
+
+/* =========================================================
+   9. TABELAS
+   ========================================================= */
+
+.table,
+table,
+.ant-table {
+    width: 100% !important;
+    background: transparent !important;
+    border-collapse: collapse !important;
+    color: var(--ipea-text) !important;
+    font-size: 13px !important;
+}
+
+/* Cabeçalho */
+.table thead th,
+table thead th,
+.ant-table-thead > tr > th {
+    background: #f9fafb !important;
+    color: var(--ipea-muted) !important;
+    border-bottom: 1px solid var(--ipea-line) !important;
+    padding: 11px 9px !important;
+    font-size: 11px !important;
+    font-weight: 700 !important;
+    letter-spacing: 0.3px !important;
+    text-transform: uppercase !important;
+    white-space: nowrap !important;
+}
+
+/* Células */
+.table tbody td,
+table tbody td,
+.ant-table-tbody > tr > td {
+    color: var(--ipea-text) !important;
+    background: transparent !important;
+    border-bottom: 1px solid var(--ipea-line) !important;
+    padding: 11px 9px !important;
+    font-weight: 400 !important;
+}
+
+/* Linhas */
+.table tbody tr:hover td,
+table tbody tr:hover td,
+.ant-table-tbody > tr:hover > td {
+    background: #f9fafb !important;
+}
+
+/* Texto secundário */
+.table small,
+table small,
+.ant-table td small {
+    color: var(--ipea-muted) !important;
+}
+
+/* =========================================================
+   10. BADGES DE STATUS E RISCO
+   ========================================================= */
+
+.status,
+.badge,
+.ant-tag {
+    display: inline-flex !important;
+    align-items: center !important;
+    min-height: 24px !important;
+    padding: 4px 8px !important;
+    border-radius: 20px !important;
+    border: none !important;
+    font-size: 11px !important;
+    font-weight: 700 !important;
+    line-height: 1 !important;
+}
+
+/* Normal / sucesso */
+.status.ok,
+.badge.ok,
+.ant-tag-green {
+    color: #027a48 !important;
+    background: var(--ipea-success-bg) !important;
+}
+
+/* Atenção */
+.status.attention,
+.badge.attention,
+.ant-tag-orange,
+.ant-tag-gold {
+    color: #b54708 !important;
+    background: var(--ipea-warning-bg) !important;
+}
+
+/* Crítico */
+.status.critical,
+.badge.critical,
+.ant-tag-red {
+    color: #b42318 !important;
+    background: var(--ipea-danger-bg) !important;
+}
+
+/* Neutro */
+.status.neutral,
+.badge.neutral,
+.ant-tag-default {
+    color: #344054 !important;
+    background: var(--ipea-neutral-bg) !important;
+}
+
+/* =========================================================
+   11. GRÁFICOS ECHARTS
+   ========================================================= */
+
+.echarts,
+.echarts-for-react,
+svg {
+    font-family: 'Inter', 'Segoe UI', Arial, sans-serif !important;
+}
+
+/* Textos dos gráficos */
+.echarts text,
+.echarts-for-react text {
+    fill: var(--ipea-muted) !important;
+    font-family: 'Inter', 'Segoe UI', Arial, sans-serif !important;
+    font-size: 11px !important;
+}
+
+/* Linhas de grade */
+.echarts .grid-line,
+.echarts [class*="splitLine"] {
+    stroke: #eef2f6 !important;
+}
+
+/* Links e valores destacados */
+.echarts a,
+.echarts .value {
+    color: var(--ipea-primary) !important;
+}
+
+/* =========================================================
+   12. GRÁFICOS DE BARRAS E ELEMENTOS VISUAIS
+   ========================================================= */
+
+.bar,
+[class*="bar"] {
+    transition: opacity 0.2s ease !important;
+}
+
+.bar:hover,
+[class*="bar"]:hover {
+    opacity: 0.82 !important;
+}
+
+/* Barras principais */
+.bar,
+.echarts .series-0 rect {
+    background: var(--ipea-primary) !important;
+}
+
+/* =========================================================
+   13. GANTT E CRONOGRAMAS
+   ========================================================= */
+
+.gantt,
+.cronoWrap,
+[class*="gantt"],
+[class*="timeline"] {
+    background: #ffffff !important;
+    color: var(--ipea-text) !important;
+}
+
+.ghead,
+.grow,
+.cronoRow {
+    border-top: 1px solid var(--ipea-line) !important;
+}
+
+.months,
+.cronoRow.head {
+    color: var(--ipea-muted) !important;
+    background: #f9fafb !important;
+    font-size: 10px !important;
+}
+
+.months div,
+.cronoName,
+.name {
+    border-left-color: var(--ipea-line) !important;
+    color: var(--ipea-text) !important;
+}
+
+.timeline,
+.cronoTrack {
+    background-color: #ffffff !important;
+}
+
+.task,
+.cronoBar.meta {
+    background: var(--ipea-primary) !important;
+    border-radius: 6px !important;
+}
+
+.task.warn {
+    background: var(--ipea-warning) !important;
+}
+
+.task.bad {
+    background: var(--ipea-danger) !important;
+}
+
+.cronoBar.etapa {
+    background: var(--ipea-neutral) !important;
+}
+
+/* =========================================================
+   14. DETALHES E PAINÉIS EXPANDIDOS
+   ========================================================= */
+
+.detail,
+.detailitem,
+.modalcard,
+.metaitem {
+    background: var(--ipea-card) !important;
+    color: var(--ipea-text) !important;
+    border: 1px solid var(--ipea-line) !important;
+    border-radius: 10px !important;
+    box-shadow: none !important;
+}
+
+.detail {
+    padding: 20px !important;
+}
+
+.detailitem {
+    background: #f9fafb !important;
+    padding: 12px !important;
+}
+
+.detailitem b,
+.metaitem .metameta,
+small.note {
+    color: var(--ipea-muted) !important;
+}
+
+.metahead:hover,
+.metaitem.open .metahead {
+    background: #f9fafb !important;
+}
+
+.chev {
+    color: var(--ipea-muted) !important;
+}
+
+/* Barra de progresso */
+.progress {
+    height: 9px !important;
+    background: #eaecf0 !important;
+    border-radius: 9px !important;
+}
+
+.progress span {
+    background: var(--ipea-primary) !important;
+}
+
+/* =========================================================
+   15. MODAIS
+   ========================================================= */
+
+.modalbg,
+.ant-modal-mask {
+    background: rgba(16, 24, 40, 0.60) !important;
+}
+
+.modalcard,
+.ant-modal-content {
+    background: #ffffff !important;
+    border-radius: 14px !important;
+    border: 1px solid var(--ipea-line) !important;
+    box-shadow: 0 12px 40px rgba(16, 24, 40, 0.20) !important;
+}
+
+.modalcard h3,
+.ant-modal-title {
+    color: var(--ipea-text) !important;
+    font-size: 17px !important;
+    font-weight: 700 !important;
+}
+
+.modalclose {
+    width: 34px !important;
+    min-width: 34px !important;
+    height: 34px !important;
+    min-height: 34px !important;
+    padding: 0 !important;
+}
+
+/* =========================================================
+   16. LINKS, ÍCONES E TEXTOS AUXILIARES
+   ========================================================= */
+
+a {
+    color: var(--ipea-primary) !important;
+}
+
+a:hover {
+    color: var(--ipea-primary-dark) !important;
+}
+
+.text-muted,
+.muted,
+.secondary,
+.ant-typography-secondary {
+    color: var(--ipea-muted) !important;
+}
+
+svg {
+    color: currentColor;
+}
+
+/* =========================================================
+   17. SCROLLBARS
+   ========================================================= */
+
+* {
+    scrollbar-width: thin;
+    scrollbar-color: #cbd5e1 transparent;
+}
+
+*::-webkit-scrollbar {
+    width: 8px;
+    height: 8px;
+}
+
+*::-webkit-scrollbar-track {
+    background: transparent;
+}
+
+*::-webkit-scrollbar-thumb {
+    background: #cbd5e1;
+    border-radius: 8px;
+}
+
+*::-webkit-scrollbar-thumb:hover {
+    background: #98a2b3;
+}
+
+/* =========================================================
+   18. RESPONSIVIDADE
+   ========================================================= */
+
+@media (max-width: 1000px) {
+    .dashboard-content {
+        padding: 16px !important;
+    }
+
+    .dashboard-component-chart-holder {
+        border-radius: 12px !important;
+        margin-bottom: 14px !important;
+    }
+
+    .chart-header {
+        padding: 14px 15px 6px !important;
+    }
+
+    .superset-legacy-chart-big-number .header-line,
+    .echarts-big-number .header-line,
+    .big-number-chart .header-line {
+        font-size: 28px !important;
+    }
+}
+
+@media (max-width: 600px) {
+    .dashboard-content {
+        padding: 12px !important;
+    }
+
+    .dashboard-component-chart-holder {
+        border-radius: 10px !important;
+    }
+
+    .chart-header .header,
+    .chart-header .header span,
+    .header-title {
+        font-size: 14px !important;
+    }
+
+    .superset-legacy-chart-big-number,
+    .echarts-big-number {
+        padding: 14px !important;
+        min-height: 95px !important;
+    }
+
+    .superset-legacy-chart-big-number .header-line,
+    .echarts-big-number .header-line,
+    .big-number-chart .header-line {
+        font-size: 25px !important;
+    }
+
+    .table,
+    table,
+    .ant-table {
+        font-size: 12px !important;
+    }
+
+    .table thead th,
+    .table tbody td,
+    table thead th,
+    table tbody td {
+        padding: 9px 7px !important;
+    }
+}
